@@ -1,18 +1,63 @@
 [
   {
+    "id": "0da7b7e8b85cb32e",
+    "categorie": "crypto",
+    "titre_affiche": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
+    "horodatage_utc": "2026-11-28T19:06:11+00:00",
+    "source_nom": "CoinDesk",
+    "url_source": "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par CoinDesk. Elle mentionne : BTC. Le cours de BTC varie de 0.60492 % sur les dernières 24 heures.",
+    "tickers_ou_themes_lies": [
+      "BTC"
+    ],
+    "portee": "actif_direct",
+    "nouveaute": true
+  },
+  {
+    "id": "e7820a37b68d08cb",
+    "categorie": "crypto",
+    "titre_affiche": "Tether adds $10 million in Bitdeer stock after holding through an 87% drop",
+    "horodatage_utc": "2026-11-28T16:01:54+00:00",
+    "source_nom": "CoinDesk",
+    "url_source": "https://www.coindesk.com/business/2026/11/28/tether-adds-usd10-million-in-bitdeer-stock-after-holding-through-an-87-drop",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par CoinDesk. Elle mentionne : ETH. Le cours de ETH varie de 2.65315 % sur les dernières 24 heures.",
+    "tickers_ou_themes_lies": [
+      "ETH"
+    ],
+    "portee": "actif_direct",
+    "nouveaute": true
+  },
+  {
+    "id": "15470f2f6968e2ae",
+    "categorie": "crypto",
+    "titre_affiche": "Bitcoin not delivering: The bear market has digital asset veteran questioning BTC's value",
+    "horodatage_utc": "2026-11-28T13:02:18+00:00",
+    "source_nom": "CoinDesk",
+    "url_source": "https://www.coindesk.com/markets/2026/11/28/bitcoin-not-delivering-the-bear-market-has-digital-asset-veteran-questioning-btc-s-value",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par CoinDesk. Elle mentionne : BTC. Le cours de BTC varie de 0.60492 % sur les dernières 24 heures.",
+    "tickers_ou_themes_lies": [
+      "BTC"
+    ],
+    "portee": "actif_direct",
+    "nouveaute": true
+  },
+  {
     "id": "828de9a0285a79b2",
     "categorie": "crypto",
     "titre_affiche": "Bitcoin recovery needs USDT supply growth: CryptoQuant, K33 weighs AI threat to Bitcoin, and more",
     "horodatage_utc": "2026-11-28T04:11:00+00:00",
     "source_nom": "The Block",
     "url_source": "https://www.theblock.co/newsletters/the-daily/2026-11-27-bitcoin-recovery-usdt-supply-ai-threat-bitcoin-more-crypto-news-447571",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par The Block. Elle mentionne : BTC. Le cours de BTC varie de 0.60492 % sur les dernières 24 heures.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "BTC"
     ],
     "portee": "actif_direct",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "ad7ddef6a1d5f9b1",
@@ -1760,53 +1805,5 @@
     ],
     "portee": "actif_direct",
     "nouveaute": false
-  },
-  {
-    "id": "00b123b631433e13",
-    "categorie": "crypto",
-    "titre_affiche": "VanEck drops Gemini as custodian of its bitcoin, ether and SOL ETFs",
-    "horodatage_utc": "2026-11-20T04:28:52+00:00",
-    "source_nom": "CoinDesk",
-    "url_source": "https://www.coindesk.com/markets/2026/11/20/vaneck-drops-gemini-as-custodian-of-its-bitcoin-ether-and-sol-etfs",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "BTC",
-      "ETH"
-    ],
-    "portee": "actif_direct",
-    "nouveaute": false
-  },
-  {
-    "id": "9c9edcf025721d95",
-    "categorie": "crypto",
-    "titre_affiche": "IOSCO quantum warning names Ethereum and Solana , not bitcoin",
-    "horodatage_utc": "2026-11-20T03:45:00+00:00",
-    "source_nom": "GDELT/insidebitcoins.com",
-    "url_source": "https://insidebitcoins.com/news/iosco-quantum-warning-bitcoin-exposed-keys",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par GDELT/insidebitcoins.com. Elle mentionne : BTC, ETH, SOL. Le cours de BTC varie de 0.60492 % sur les dernières 24 heures.",
-    "tickers_ou_themes_lies": [
-      "BTC",
-      "ETH",
-      "SOL"
-    ],
-    "portee": "actif_direct",
-    "nouveaute": true
-  },
-  {
-    "id": "a030f2a02c3c90d7",
-    "categorie": "crypto",
-    "titre_affiche": "PSP investigating $10 , 000 Bitcoin scam targeting Susquehanna Co . man",
-    "horodatage_utc": "2026-11-20T03:45:00+00:00",
-    "source_nom": "GDELT/fox56.com",
-    "url_source": "https://fox56.com/news/local/psp-investigating-10000-bitcoin-scam-targeting-susquehanna-co-man",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par GDELT/fox56.com. Elle mentionne : BTC. Le cours de BTC varie de 0.60492 % sur les dernières 24 heures.",
-    "tickers_ou_themes_lies": [
-      "BTC"
-    ],
-    "portee": "actif_direct",
-    "nouveaute": true
   }
 ]
