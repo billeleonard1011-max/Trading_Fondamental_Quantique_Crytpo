@@ -1,5 +1,35 @@
 [
   {
+    "id": "414371893d5e218a",
+    "categorie": "quantique",
+    "titre_affiche": "BlueQubit Releases AI-Engineered State-Vector Simulator Outperforming NVIDIA cuStateVec Benchmarks",
+    "horodatage_utc": "2026-11-28T04:44:48+00:00",
+    "source_nom": "Quantum Computing Report",
+    "url_source": "https://quantumcomputingreport.com/bluequbit-releases-ai-engineered-state-vector-simulator-outperforming-nvidia-custatevec-benchmarks/",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Quantum Computing Report. Elle mentionne : Nvidia. Aucun mouvement de cours notable n'accompagne cette actualité parmi les valeurs suivies.",
+    "tickers_ou_themes_lies": [
+      "Nvidia"
+    ],
+    "portee": "actif_direct",
+    "nouveaute": true
+  },
+  {
+    "id": "5a23d028d81f7c15",
+    "categorie": "quantique",
+    "titre_affiche": "Algorithmiq and IBM Quantum Execute 40-Qubit Discrete-Time Quantum Walks on Biological Networks",
+    "horodatage_utc": "2026-11-28T04:02:59+00:00",
+    "source_nom": "Quantum Computing Report",
+    "url_source": "https://quantumcomputingreport.com/algorithmiq-and-ibm-quantum-execute-40-qubit-discrete-time-quantum-walks-on-biological-networks/",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Quantum Computing Report. Elle mentionne : IBM. Aucun mouvement de cours notable n'accompagne cette actualité parmi les valeurs suivies.",
+    "tickers_ou_themes_lies": [
+      "IBM"
+    ],
+    "portee": "actif_direct",
+    "nouveaute": true
+  },
+  {
     "id": "fbf9b1baa53cc430",
     "categorie": "quantique",
     "titre_affiche": "Who’s News: Strategic Appointments at IonQ and Quantum Art",
@@ -1772,36 +1802,6 @@
     "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "IONQ"
-    ],
-    "portee": "actif_direct",
-    "nouveaute": false
-  },
-  {
-    "id": "63029a4f0d42d34f",
-    "categorie": "quantique",
-    "titre_affiche": "IonQ Partners with QuantumCT to Provide Trapped-Ion Cloud Access Across Connecticut",
-    "horodatage_utc": "2026-11-04T15:49:28+00:00",
-    "source_nom": "Quantum Computing Report",
-    "url_source": "https://quantumcomputingreport.com/ionq-partners-with-quantumct-to-provide-trapped-ion-cloud-access-across-connecticut/",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "IONQ"
-    ],
-    "portee": "actif_direct",
-    "nouveaute": false
-  },
-  {
-    "id": "d92c920e62752a1c",
-    "categorie": "quantique",
-    "titre_affiche": "D-Wave Enhances Stride Hybrid Solver and Releases Applied Optimization Learning Path",
-    "horodatage_utc": "2026-11-04T15:40:21+00:00",
-    "source_nom": "Quantum Computing Report",
-    "url_source": "https://quantumcomputingreport.com/d-wave-enhances-stride-hybrid-solver-and-releases-applied-optimization-learning-path/",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "QBTS"
     ],
     "portee": "actif_direct",
     "nouveaute": false

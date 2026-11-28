@@ -1,5 +1,36 @@
 [
   {
+    "id": "88e0d41d48abd8ac",
+    "categorie": "geopolitique",
+    "titre_affiche": "Iran hitting same ships twice to deter traffic from Strait of Hormuz",
+    "horodatage_utc": "2026-11-28T05:00:41+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/f9c4da80-cc2c-4b0b-b083-b7acd0337790?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Iran - États-Unis, Tensions énergétiques. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Iran - États-Unis",
+      "Tensions énergétiques"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "76a36ddc56d03730",
+    "categorie": "geopolitique",
+    "titre_affiche": "US military repelled drones at RAF base",
+    "horodatage_utc": "2026-11-28T05:00:41+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/57795d58-2b9e-45cb-81e3-6c63aee434a4?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Conflits et sécurité. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Conflits et sécurité"
+    ],
+    "portee": "contexte",
+    "nouveaute": true
+  },
+  {
     "id": "140051b47119c418",
     "categorie": "geopolitique",
     "titre_affiche": "US tech stocks rise in latest market swing",
@@ -69,13 +100,13 @@
     "horodatage_utc": "2026-11-27T18:16:51+00:00",
     "source_nom": "Financial Times",
     "url_source": "https://www.ft.com/content/1a29e62d-b18d-4bad-937d-34f3eae0587a?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Banques, crédit et appétit pour le risque. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Banques, crédit et appétit pour le risque"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "06a6d5d0cd540e59",
@@ -1800,36 +1831,6 @@
       "Conflits et sécurité"
     ],
     "portee": "contexte",
-    "nouveaute": true
-  },
-  {
-    "id": "b708617a555aa7a8",
-    "categorie": "geopolitique",
-    "titre_affiche": "Three teens charged as adults in violent Chandler home invasion , rideshare robbery",
-    "horodatage_utc": "2026-11-25T05:15:00+00:00",
-    "source_nom": "GDELT/fox10phoenix.com",
-    "url_source": "https://www.fox10phoenix.com/news/three-teens-charged-adults-violent-chandler-home-invasion-rideshare-robbery",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Conflits et sécurité"
-    ],
-    "portee": "contexte",
-    "nouveaute": true
-  },
-  {
-    "id": "2b155794dace380c",
-    "categorie": "geopolitique",
-    "titre_affiche": "Israel destruye las condiciones para concebir nuevas vidas en Gaza : Lo he perdido todo , hasta la esperanza | Internacional",
-    "horodatage_utc": "2026-11-25T05:15:00+00:00",
-    "source_nom": "GDELT/elpais.com",
-    "url_source": "https://elpais.com/internacional/2026-11-25/israel-destruye-las-condiciones-para-concebir-nuevas-vidas-en-gaza-lo-he-perdido-todo-hasta-la-esperanza.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Israël - Gaza"
-    ],
-    "portee": "influence",
     "nouveaute": true
   }
 ]

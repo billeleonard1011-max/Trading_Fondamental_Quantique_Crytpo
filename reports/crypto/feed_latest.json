@@ -1,5 +1,20 @@
 [
   {
+    "id": "828de9a0285a79b2",
+    "categorie": "crypto",
+    "titre_affiche": "Bitcoin recovery needs USDT supply growth: CryptoQuant, K33 weighs AI threat to Bitcoin, and more",
+    "horodatage_utc": "2026-11-28T04:11:00+00:00",
+    "source_nom": "The Block",
+    "url_source": "https://www.theblock.co/newsletters/the-daily/2026-11-27-bitcoin-recovery-usdt-supply-ai-threat-bitcoin-more-crypto-news-447571",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par The Block. Elle mentionne : BTC. Le cours de BTC varie de 0.60492 % sur les dernières 24 heures.",
+    "tickers_ou_themes_lies": [
+      "BTC"
+    ],
+    "portee": "actif_direct",
+    "nouveaute": true
+  },
+  {
     "id": "ad7ddef6a1d5f9b1",
     "categorie": "crypto",
     "titre_affiche": "CryptoQuant says bitcoin price recovery needs USDT supply growth",
@@ -1793,20 +1808,5 @@
     ],
     "portee": "actif_direct",
     "nouveaute": true
-  },
-  {
-    "id": "225712acea232ced",
-    "categorie": "crypto",
-    "titre_affiche": "Bitcoin hits four-month low after Anthropic's IPO as tech stocks wilt",
-    "horodatage_utc": "2026-11-20T03:32:30+00:00",
-    "source_nom": "CoinDesk",
-    "url_source": "https://www.coindesk.com/markets/2026/11/20/bitcoin-hits-four-month-low-after-anthropic-s-ipo-as-tech-stocks-wilt",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "BTC"
-    ],
-    "portee": "actif_direct",
-    "nouveaute": false
   }
 ]
