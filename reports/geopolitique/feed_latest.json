@@ -1,18 +1,64 @@
 [
   {
+    "id": "c9969924e7c4f292",
+    "categorie": "geopolitique",
+    "titre_affiche": "Spain’s far right edges towards power as voters go to the polls",
+    "horodatage_utc": "2026-11-29T05:00:18+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/f795cbde-b564-4956-a537-cbef747bd0e8?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Élections et politique intérieure. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Élections et politique intérieure"
+    ],
+    "portee": "contexte",
+    "nouveaute": true
+  },
+  {
+    "id": "8e9a3d7ef8326530",
+    "categorie": "geopolitique",
+    "titre_affiche": "Back when Big Tech was good",
+    "horodatage_utc": "2026-11-29T05:00:11+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/3abe586a-1fc0-4f8d-8509-a29928c5b8da",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Actions et technologie. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Actions et technologie"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "1c0ef956f899e96f",
+    "categorie": "geopolitique",
+    "titre_affiche": "Russian attacks on Ukraine’s steel plants prompt fears of ‘zombie cities’",
+    "horodatage_utc": "2026-11-29T05:00:11+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/f58be509-0b9a-48b2-abc3-afe88b876c6a",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Russie - Ukraine, Matières premières (précieux, cuivre, pétrole). Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Russie - Ukraine",
+      "Matières premières (précieux, cuivre, pétrole)"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
     "id": "f620dc0b0fad66a2",
     "categorie": "geopolitique",
     "titre_affiche": "China’s green energy trading revolution",
     "horodatage_utc": "2026-11-29T01:16:40+00:00",
     "source_nom": "Financial Times",
     "url_source": "https://www.ft.com/content/7b8a9115-6d0a-4678-ac78-7fda5b8b7217?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Transition énergétique. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Transition énergétique"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "6b760738983f7f65",
@@ -1784,52 +1830,5 @@
     ],
     "portee": "influence",
     "nouveaute": true
-  },
-  {
-    "id": "7d60495f007a2d91",
-    "categorie": "geopolitique",
-    "titre_affiche": "Israeli Defense Minister Warns Iran Developing Chemical Weapons – Chennaionline",
-    "horodatage_utc": "2026-11-25T05:45:00+00:00",
-    "source_nom": "GDELT/chennaionline.com",
-    "url_source": "https://www.chennaionline.com/news/israeli-defense-minister-warns-iran-developing-chemical-weapons/",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Israël - Gaza",
-      "Iran - États-Unis"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "87c112d4cf50d6e0",
-    "categorie": "geopolitique",
-    "titre_affiche": "Singapore , US work on mechanism for chip export control",
-    "horodatage_utc": "2026-11-25T05:45:00+00:00",
-    "source_nom": "GDELT/sbr.com.sg",
-    "url_source": "https://sbr.com.sg/information-technology/news/singapore-us-work-mechanism-chip-export-control",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Semi-conducteurs et IA (contrôles à l'export)"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "24394ce38e241fc6",
-    "categorie": "geopolitique",
-    "titre_affiche": "​Jensen Huang Denies Trump Pressured Nvidia Board to Reinstate Him , Apologises to Staff Over Code of Conduct Breach",
-    "horodatage_utc": "2026-11-25T05:45:00+00:00",
-    "source_nom": "GDELT/pragativadi.com",
-    "url_source": "https://pragativadi.com/jensen-huang-denies-trump-pressured-nvidia-board-to-reinstate-him-apologises-to-staff-over-code-of-conduct-breach/",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Actions et technologie",
-      "Élections et politique intérieure"
-    ],
-    "portee": "influence",
-    "nouveaute": false
   }
 ]
