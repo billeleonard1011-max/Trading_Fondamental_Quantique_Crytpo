@@ -1,18 +1,33 @@
 [
   {
+    "id": "f620dc0b0fad66a2",
+    "categorie": "geopolitique",
+    "titre_affiche": "China’s green energy trading revolution",
+    "horodatage_utc": "2026-11-29T01:16:40+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/7b8a9115-6d0a-4678-ac78-7fda5b8b7217?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Transition énergétique. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Transition énergétique"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
     "id": "6b760738983f7f65",
     "categorie": "geopolitique",
     "titre_affiche": "Netanyahu offers Eisenkot first turn as prime minister in grand coalition bid",
-    "horodatage_utc": "2026-11-28T18:05:51+00:00",
+    "horodatage_utc": "2026-11-28T21:17:06+00:00",
     "source_nom": "Financial Times",
     "url_source": "https://www.ft.com/content/26da81df-9d4c-48d4-b72b-081090948649?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Israël - Gaza. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Israël - Gaza"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "773ef320280862f9",
@@ -21,14 +36,14 @@
     "horodatage_utc": "2026-11-28T17:21:56+00:00",
     "source_nom": "USGS - seismes 4.5 et plus",
     "url_source": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue3p",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par USGS - seismes 4.5 et plus. Elle se rattache à : Russie - Ukraine, Matières premières (précieux, cuivre, pétrole). Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Russie - Ukraine",
       "Matières premières (précieux, cuivre, pétrole)"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "59f96a877601c0bd",
@@ -37,13 +52,13 @@
     "horodatage_utc": "2026-11-28T17:00:05+00:00",
     "source_nom": "Financial Times",
     "url_source": "https://www.ft.com/content/260cdf2f-f878-4b00-9ea3-5253d7697d13?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Russie - Ukraine. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Russie - Ukraine"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "66e3dcdece250eee",
@@ -52,13 +67,13 @@
     "horodatage_utc": "2026-11-28T14:00:01+00:00",
     "source_nom": "CNBC Technology",
     "url_source": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Actions et technologie. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Actions et technologie"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "a35c19f002ca5afb",
@@ -67,13 +82,13 @@
     "horodatage_utc": "2026-11-28T10:14:12+00:00",
     "source_nom": "Financial Times",
     "url_source": "https://www.ft.com/content/b50e55af-58a3-452b-a282-4d4be735229c?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Israël - Gaza. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Israël - Gaza"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "88e0d41d48abd8ac",
@@ -1813,22 +1828,6 @@
     "tickers_ou_themes_lies": [
       "Actions et technologie",
       "Élections et politique intérieure"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "d49e591272fd4c8b",
-    "categorie": "geopolitique",
-    "titre_affiche": "What we know about Megaspeed , the Nvidia customer blacklisted by US",
-    "horodatage_utc": "2026-11-25T05:45:00+00:00",
-    "source_nom": "GDELT/asiaone.com",
-    "url_source": "https://www.asiaone.com:443/singapore/megaspeed-nvidia-us-trade-blacklist-explained",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Actions et technologie",
-      "Sanctions, accords et diplomatie"
     ],
     "portee": "influence",
     "nouveaute": false
