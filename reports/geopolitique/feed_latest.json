@@ -1,5 +1,20 @@
 [
   {
+    "id": "08f3f48fba987392",
+    "categorie": "geopolitique",
+    "titre_affiche": "No breakthrough in Israel unity government talks",
+    "horodatage_utc": "2026-11-29T15:46:19+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/1931a57e-1696-4f69-b118-5d42c5a0a840?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Israël - Gaza. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Israël - Gaza"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
     "id": "c9969924e7c4f292",
     "categorie": "geopolitique",
     "titre_affiche": "Spain’s far right edges towards power as voters go to the polls",
@@ -21,13 +36,13 @@
     "horodatage_utc": "2026-11-29T05:00:11+00:00",
     "source_nom": "Financial Times",
     "url_source": "https://www.ft.com/content/3abe586a-1fc0-4f8d-8509-a29928c5b8da",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Actions et technologie. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Actions et technologie"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "1c0ef956f899e96f",
@@ -36,14 +51,14 @@
     "horodatage_utc": "2026-11-29T05:00:11+00:00",
     "source_nom": "Financial Times",
     "url_source": "https://www.ft.com/content/f58be509-0b9a-48b2-abc3-afe88b876c6a",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Russie - Ukraine, Matières premières (précieux, cuivre, pétrole). Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Russie - Ukraine",
       "Matières premières (précieux, cuivre, pétrole)"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "f620dc0b0fad66a2",
@@ -1814,21 +1829,6 @@
       "Sanctions, accords et diplomatie"
     ],
     "portee": "contexte",
-    "nouveaute": true
-  },
-  {
-    "id": "e6ef86b335de8074",
-    "categorie": "geopolitique",
-    "titre_affiche": "Alexandr Lukashenko invita a Moscú a Volodímir Zelensky",
-    "horodatage_utc": "2026-11-25T05:45:00+00:00",
-    "source_nom": "GDELT/eldia.com.do",
-    "url_source": "https://eldia.com.do/alexandr-lukashenko-invita-a-moscu-a-volodimir-zelensky/",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Russie - Ukraine"
-    ],
-    "portee": "influence",
     "nouveaute": true
   }
 ]
