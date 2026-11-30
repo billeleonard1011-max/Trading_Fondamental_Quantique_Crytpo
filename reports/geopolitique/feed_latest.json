@@ -1,18 +1,93 @@
 [
   {
+    "id": "dc313d81984759ca",
+    "categorie": "geopolitique",
+    "titre_affiche": "Spain’s far right wins chance to join government as Sánchez concedes defeat",
+    "horodatage_utc": "2026-11-30T00:47:39+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/4d9460a0-1c97-4ee4-9785-5375c8b4d70d?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Élections et politique intérieure. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Élections et politique intérieure"
+    ],
+    "portee": "contexte",
+    "nouveaute": true
+  },
+  {
+    "id": "cca258ba9a52e42e",
+    "categorie": "geopolitique",
+    "titre_affiche": "Spanish rightward shift sets tone for Europe’s election supercycle",
+    "horodatage_utc": "2026-11-30T00:14:52+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/f101d0d7-e80d-4d80-be8c-9eb175ad751a?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Élections et politique intérieure. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Élections et politique intérieure"
+    ],
+    "portee": "contexte",
+    "nouveaute": true
+  },
+  {
+    "id": "da9f3a614497c706",
+    "categorie": "geopolitique",
+    "titre_affiche": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
+    "horodatage_utc": "2026-11-29T23:43:42+00:00",
+    "source_nom": "CNBC Technology",
+    "url_source": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Iran - États-Unis. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Iran - États-Unis"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "40de7534f58131a7",
+    "categorie": "geopolitique",
+    "titre_affiche": "China-U.S. AI gap could widen as Washington cracks down on chip access",
+    "horodatage_utc": "2026-11-29T23:03:44+00:00",
+    "source_nom": "CNBC Technology",
+    "url_source": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Semi-conducteurs et IA (contrôles à l'export). Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Semi-conducteurs et IA (contrôles à l'export)"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "70b16624669819de",
+    "categorie": "geopolitique",
+    "titre_affiche": "M 4.5 - 61 km NNW of Yelizovo, Russia",
+    "horodatage_utc": "2026-11-29T17:21:46+00:00",
+    "source_nom": "USGS - seismes 4.5 et plus",
+    "url_source": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uec7",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par USGS - seismes 4.5 et plus. Elle se rattache à : Russie - Ukraine. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Russie - Ukraine"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
     "id": "08f3f48fba987392",
     "categorie": "geopolitique",
     "titre_affiche": "No breakthrough in Israel unity government talks",
     "horodatage_utc": "2026-11-29T15:46:19+00:00",
     "source_nom": "Financial Times",
     "url_source": "https://www.ft.com/content/1931a57e-1696-4f69-b118-5d42c5a0a840?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Israël - Gaza. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Israël - Gaza"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "c9969924e7c4f292",
@@ -1752,83 +1827,5 @@
     ],
     "portee": "influence",
     "nouveaute": false
-  },
-  {
-    "id": "3ca217ca9a8a9348",
-    "categorie": "geopolitique",
-    "titre_affiche": "Iran War Updates : Iran developing chemical weapons , Israeli defense minister claims – Ya Libnan",
-    "horodatage_utc": "2026-11-25T05:45:00+00:00",
-    "source_nom": "GDELT/yalibnan.com",
-    "url_source": "https://yalibnan.com/2026/11/25/iran-war-updates-iran-developing-chemical-weapons-israeli-defense-minister-claims/",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Israël - Gaza",
-      "Iran - États-Unis"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "037760cb76e7234f",
-    "categorie": "geopolitique",
-    "titre_affiche": "Donald Trump says Iran war funding lasts through January as Democratic Congress nears",
-    "horodatage_utc": "2026-11-25T05:45:00+00:00",
-    "source_nom": "GDELT/jpost.com",
-    "url_source": "http://www.jpost.com/middle-east/iran-news/article-916036",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Iran - États-Unis"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "0e830787aae3e3e4",
-    "categorie": "geopolitique",
-    "titre_affiche": "Arab News | IRGC Navy says two oil tankers hit mines , caught fire in Strait of Hormuz , state media",
-    "horodatage_utc": "2026-11-25T05:45:00+00:00",
-    "source_nom": "GDELT/arabnews.com",
-    "url_source": "https://www.arabnews.com/middle-east/irgc-navy-says-two-oil-tankers-hit-mines-caught-fire-in-strait-of-hormuz-state-media-3013942",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Iran - États-Unis",
-      "Tensions énergétiques"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "53e09cf18622d287",
-    "categorie": "geopolitique",
-    "titre_affiche": "Iran claims downing of US MQ - 9 , Lucas drones over Strait of Hormuz",
-    "horodatage_utc": "2026-11-25T05:45:00+00:00",
-    "source_nom": "GDELT/aninews.in",
-    "url_source": "https://aninews.in/news/world/middle-east/iran-claims-downing-of-us-mq-9-lucas-drones-over-strait-of-hormuz20261125101519/",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Iran - États-Unis",
-      "Tensions énergétiques"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "001feaee31ba4895",
-    "categorie": "geopolitique",
-    "titre_affiche": "North Korea demands closure of Switzerland new diplomatic office and orders diplomat to leave – Brandon Sun",
-    "horodatage_utc": "2026-11-25T05:45:00+00:00",
-    "source_nom": "GDELT/brandonsun.com",
-    "url_source": "https://www.brandonsun.com/world/2026/11/24/north-korea-declares-a-swiss-diplomat-persona-non-grata-and-orders-him-to-leave",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par GDELT/brandonsun.com. Elle se rattache à : Sanctions, accords et diplomatie. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Sanctions, accords et diplomatie"
-    ],
-    "portee": "contexte",
-    "nouveaute": true
   }
 ]
