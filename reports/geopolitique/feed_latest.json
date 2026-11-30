@@ -1,5 +1,295 @@
 [
   {
+    "id": "5482caa57fda6e07",
+    "categorie": "geopolitique",
+    "titre_affiche": "M 7.4 - 295 km ESE of Attu Station, Alaska",
+    "horodatage_utc": "2026-11-30T23:22:29+00:00",
+    "source_nom": "USGS - seismes 4.5 et plus",
+    "url_source": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Matières premières (précieux, cuivre, pétrole)"
+    ],
+    "portee": "influence",
+    "nouveaute": false
+  },
+  {
+    "id": "a4e344e760f8244e",
+    "categorie": "geopolitique",
+    "titre_affiche": "Trump media group dumps bitcoin to fund $1bn debt pay-off",
+    "horodatage_utc": "2026-11-30T23:19:00+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/c455b305-becb-4974-97cc-362f36b5b5d3?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Crypto-actifs, Élections et politique intérieure. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Crypto-actifs",
+      "Élections et politique intérieure"
+    ],
+    "portee": "actif_direct",
+    "nouveaute": true
+  },
+  {
+    "id": "009bfa5fe28152bf",
+    "categorie": "geopolitique",
+    "titre_affiche": "Democrats slam House intelligence panel leadership's exclusion from Huang interview",
+    "horodatage_utc": "2026-11-30T22:34:10+00:00",
+    "source_nom": "CNBC Technology",
+    "url_source": "https://www.cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Actions et technologie. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Actions et technologie"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "58e08752a988aaf2",
+    "categorie": "geopolitique",
+    "titre_affiche": "US warns American companies of ‘heightened’ business risks in China",
+    "horodatage_utc": "2026-11-30T22:21:54+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/152cfafc-4f9e-4641-936b-a39d26db8a64?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Matières premières (précieux, cuivre, pétrole). Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Matières premières (précieux, cuivre, pétrole)"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "0b44cedc93493e1c",
+    "categorie": "geopolitique",
+    "titre_affiche": "M 6.8 - 4 km ESE of Nueva Palestina, Mexico",
+    "horodatage_utc": "2026-11-30T22:08:39+00:00",
+    "source_nom": "USGS - seismes 4.5 et plus",
+    "url_source": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uei4",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par USGS - seismes 4.5 et plus. Elle se rattache à : Matières premières (précieux, cuivre, pétrole). Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Matières premières (précieux, cuivre, pétrole)"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "625d3b4180cbf796",
+    "categorie": "geopolitique",
+    "titre_affiche": "U.S. warns new Chinese rules pose 'heightened risks' for businesses",
+    "horodatage_utc": "2026-11-30T22:02:52+00:00",
+    "source_nom": "CNBC Technology",
+    "url_source": "https://www.cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Semi-conducteurs et IA (contrôles à l'export). Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Semi-conducteurs et IA (contrôles à l'export)"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "48071ba5b2325372",
+    "categorie": "geopolitique",
+    "titre_affiche": "US tech stocks rise at end of bruising month",
+    "horodatage_utc": "2026-11-30T21:51:01+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Actions et technologie. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Actions et technologie"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "0321dcb361b2d918",
+    "categorie": "geopolitique",
+    "titre_affiche": "Jensen Huang faces Congress this week. The embattled CEO is in for a rough ride",
+    "horodatage_utc": "2026-11-30T18:52:15+00:00",
+    "source_nom": "CNBC Technology",
+    "url_source": "https://www.cnbc.com/2026/11/30/jensen-huang-congress-hearings-nvidia-china.html",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Actions et technologie, Élections et politique intérieure. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Actions et technologie",
+      "Élections et politique intérieure"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "c758214e75f26000",
+    "categorie": "geopolitique",
+    "titre_affiche": "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft",
+    "horodatage_utc": "2026-11-30T17:16:12+00:00",
+    "source_nom": "CNBC Technology",
+    "url_source": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Actions et technologie"
+    ],
+    "portee": "influence",
+    "nouveaute": false
+  },
+  {
+    "id": "0716f6cdafcf62c7",
+    "categorie": "geopolitique",
+    "titre_affiche": "Nvidia launches new measures to better comply with US export controls",
+    "horodatage_utc": "2026-11-30T17:14:49+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/694649bf-6a63-4159-8aa4-51f06c3c5054?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Semi-conducteurs et IA (contrôles à l'export), Sanctions. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Semi-conducteurs et IA (contrôles à l'export)",
+      "Sanctions"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "57b0bd86e23c4649",
+    "categorie": "geopolitique",
+    "titre_affiche": "The US financial system needs updating for the AI revolution",
+    "horodatage_utc": "2026-11-30T17:04:52+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/eb2b3434-5e23-4483-bcd7-9896971ce8f2",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Dollar et devises"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "bfe028da97aa6cd4",
+    "categorie": "geopolitique",
+    "titre_affiche": "Nvidia strengthens AI chip export controls as Jensen Huang heads to Congress",
+    "horodatage_utc": "2026-11-30T16:01:13+00:00",
+    "source_nom": "CNBC Technology",
+    "url_source": "https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Semi-conducteurs et IA (contrôles à l'export)",
+      "Sanctions"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "81503d06b44a7384",
+    "categorie": "geopolitique",
+    "titre_affiche": "Trump-backed World Liberty had a $105 million crypto pool that now leaves lenders with almost nothing",
+    "horodatage_utc": "2026-11-30T15:26:52+00:00",
+    "source_nom": "CNBC Technology",
+    "url_source": "https://www.cnbc.com/2026/11/30/world-liberty-crypto-pool-lender-withdrawal-crunch.html",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Élections et politique intérieure"
+    ],
+    "portee": "contexte",
+    "nouveaute": true
+  },
+  {
+    "id": "c4d44bcfb40220fc",
+    "categorie": "geopolitique",
+    "titre_affiche": "The U.S. shut a chip loophole. Could China’s AI momentum stall?",
+    "horodatage_utc": "2026-11-30T15:09:23+00:00",
+    "source_nom": "CNBC Technology",
+    "url_source": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Semi-conducteurs et IA (contrôles à l'export)"
+    ],
+    "portee": "influence",
+    "nouveaute": false
+  },
+  {
+    "id": "3e93652c5c255c31",
+    "categorie": "geopolitique",
+    "titre_affiche": "Trump family’s WLFI token sinks to record low amid scrutiny of financing",
+    "horodatage_utc": "2026-11-30T14:53:05+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/e88ef6dd-2cfe-425e-9e27-e8927443e031?syn-25a6b1a6=1",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Crypto-actifs",
+      "Élections et politique intérieure"
+    ],
+    "portee": "actif_direct",
+    "nouveaute": true
+  },
+  {
+    "id": "f2bf31fa9bcbf2de",
+    "categorie": "geopolitique",
+    "titre_affiche": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
+    "horodatage_utc": "2026-11-30T14:30:00+00:00",
+    "source_nom": "BCE - communiques",
+    "url_source": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Politique monétaire (Fed, BCE)"
+    ],
+    "portee": "influence",
+    "nouveaute": false
+  },
+  {
+    "id": "0461eff6ca4f896c",
+    "categorie": "geopolitique",
+    "titre_affiche": "Spain’s coalition talks to hinge on far-right immigration demands",
+    "horodatage_utc": "2026-11-30T14:10:57+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/516b5a4f-018b-42d7-b8b7-300a1541d3fb?syn-25a6b1a6=1",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Élections et politique intérieure"
+    ],
+    "portee": "contexte",
+    "nouveaute": true
+  },
+  {
+    "id": "da9f3a614497c706",
+    "categorie": "geopolitique",
+    "titre_affiche": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
+    "horodatage_utc": "2026-11-30T13:35:59+00:00",
+    "source_nom": "CNBC Technology",
+    "url_source": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Iran - États-Unis"
+    ],
+    "portee": "influence",
+    "nouveaute": false
+  },
+  {
+    "id": "097432c244c5021b",
+    "categorie": "geopolitique",
+    "titre_affiche": "Tech on a tear but Nvidia CEO testimony looms over the AI trade",
+    "horodatage_utc": "2026-11-30T11:54:51+00:00",
+    "source_nom": "CNBC Technology",
+    "url_source": "https://www.cnbc.com/2026/11/30/tech-on-a-tear-but-nvidia-ceo-testimony-looms-over-the-ai-trade.html",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Actions et technologie"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
     "id": "0bdf6547d06f609e",
     "categorie": "geopolitique",
     "titre_affiche": "US tech stocks set to rise at end of bruising month",
@@ -21,28 +311,13 @@
     "horodatage_utc": "2026-11-30T10:00:00+00:00",
     "source_nom": "BCE - communiques",
     "url_source": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261130~cc79fb101a.en.html",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par BCE - communiques. Elle se rattache à : Banques, crédit et appétit pour le risque. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Banques, crédit et appétit pour le risque"
     ],
     "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "c4d44bcfb40220fc",
-    "categorie": "geopolitique",
-    "titre_affiche": "The U.S. shut a chip loophole. Could China’s AI momentum stall?",
-    "horodatage_utc": "2026-11-30T09:51:29+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Semi-conducteurs et IA (contrôles à l'export). Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Semi-conducteurs et IA (contrôles à l'export)"
-    ],
-    "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "7982b6052922a04e",
@@ -60,21 +335,6 @@
     "nouveaute": true
   },
   {
-    "id": "5482caa57fda6e07",
-    "categorie": "geopolitique",
-    "titre_affiche": "M 7.4 - 295 km ESE of Attu Station, Alaska",
-    "horodatage_utc": "2026-11-30T09:17:46+00:00",
-    "source_nom": "USGS - seismes 4.5 et plus",
-    "url_source": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par USGS - seismes 4.5 et plus. Elle se rattache à : Matières premières (précieux, cuivre, pétrole). Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Matières premières (précieux, cuivre, pétrole)"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
     "id": "27b2bc2bacd29718",
     "categorie": "geopolitique",
     "titre_affiche": "Spain’s far right wins chance to govern as Sánchez is defeated",
@@ -87,21 +347,6 @@
       "Élections et politique intérieure"
     ],
     "portee": "contexte",
-    "nouveaute": true
-  },
-  {
-    "id": "c758214e75f26000",
-    "categorie": "geopolitique",
-    "titre_affiche": "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft",
-    "horodatage_utc": "2026-11-30T08:01:01+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Actions et technologie. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Actions et technologie"
-    ],
-    "portee": "influence",
     "nouveaute": true
   },
   {
@@ -132,7 +377,7 @@
       "Actions et technologie"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "9f39c1275ffd8869",
@@ -222,7 +467,7 @@
       "Matières premières (précieux, cuivre, pétrole)"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "d9705f2b4d896a27",
@@ -252,7 +497,7 @@
       "Moyen-Orient (région)"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "9a2ee3ca3a04a81e",
@@ -312,21 +557,6 @@
       "Élections et politique intérieure"
     ],
     "portee": "contexte",
-    "nouveaute": false
-  },
-  {
-    "id": "da9f3a614497c706",
-    "categorie": "geopolitique",
-    "titre_affiche": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
-    "horodatage_utc": "2026-11-29T23:43:42+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Iran - États-Unis"
-    ],
-    "portee": "influence",
     "nouveaute": false
   },
   {
@@ -1591,237 +1821,6 @@
     "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Actions et technologie"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "36112b3fe5781a89",
-    "categorie": "geopolitique",
-    "titre_affiche": "Joe Scarborough Rips Trump Relationships With Tech Billionaires",
-    "horodatage_utc": "2026-11-26T01:15:00+00:00",
-    "source_nom": "GDELT/radaronline.com",
-    "url_source": "https://radaronline.com/p/joe-scarborough-rips-donald-trump-tech-billionaire-support-nvidia-ceo/",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Élections et politique intérieure"
-    ],
-    "portee": "contexte",
-    "nouveaute": true
-  },
-  {
-    "id": "bf136c8623295d5e",
-    "categorie": "geopolitique",
-    "titre_affiche": "‘Jensanity’ erupts in Taiwan and China on Nvidia founder’s comeback",
-    "horodatage_utc": "2026-11-26T00:45:54+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/368c4526-a0ce-4951-a847-f039af2a51af?syn-25a6b1a6=1",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Actions et technologie"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "1f42037b6f0ba367",
-    "categorie": "geopolitique",
-    "titre_affiche": "Crude Oil Soars Amid Strait Of Hormuz Attacks , Saudi Arabia - Houthi Escalation",
-    "horodatage_utc": "2026-11-26T00:45:00+00:00",
-    "source_nom": "GDELT/rttnews.com",
-    "url_source": "https://www.rttnews.com/story.aspx?Id=3718053",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Iran - États-Unis",
-      "Moyen-Orient (région)",
-      "Tensions énergétiques"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "078bb36563942aee",
-    "categorie": "geopolitique",
-    "titre_affiche": "Serangan Houthi Sebabkan Harga Minyak Dunia Naik Nyaris 2 Persen",
-    "horodatage_utc": "2026-11-26T00:45:00+00:00",
-    "source_nom": "GDELT/beritasatu.com",
-    "url_source": "https://www.beritasatu.com/ekonomi/3043860/serangan-houthi-sebabkan-harga-minyak-dunia-naik-nyaris-2-persen",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Moyen-Orient (région)"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "9277dc98d4ef090a",
-    "categorie": "geopolitique",
-    "titre_affiche": "Vance defends Huang Nvidia return , blames anonymous sources",
-    "horodatage_utc": "2026-11-26T00:45:00+00:00",
-    "source_nom": "GDELT/businesstimes.com.sg",
-    "url_source": "https://www.businesstimes.com.sg/international/global/vance-defends-huangs-nvidia-return-blames-anonymous-sources",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Actions et technologie"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "49d1f1cd16a11492",
-    "categorie": "geopolitique",
-    "titre_affiche": "Nvidia at risk of rating cut by S & P over governance concerns",
-    "horodatage_utc": "2026-11-26T00:45:00+00:00",
-    "source_nom": "GDELT/businesstimes.com.sg",
-    "url_source": "https://www.businesstimes.com.sg/international/global/nvidia-risk-rating-cut-sp-over-governance-concerns",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Actions et technologie"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "c54ff52ba14fe497",
-    "categorie": "geopolitique",
-    "titre_affiche": "Israeli judges advise prosecutors to drop some charges against Netanyahu",
-    "horodatage_utc": "2026-11-25T23:18:48+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/db700af5-22b2-4903-ae2e-124513681071?syn-25a6b1a6=1",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Israël - Gaza"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "800de8c1a86489e6",
-    "categorie": "geopolitique",
-    "titre_affiche": "Financier Todd Boehly strikes deal for Lukoil assets",
-    "horodatage_utc": "2026-11-25T23:18:32+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/643dc287-d112-4715-bdf1-aa49b98a4af7?syn-25a6b1a6=1",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Russie - Ukraine"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "f577cd94e3276016",
-    "categorie": "geopolitique",
-    "titre_affiche": "US Treasury financial crime watchdog hit by suspected cyber attack",
-    "horodatage_utc": "2026-11-25T22:24:37+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/43aa7321-2a95-463c-8cb9-77fcc7e39291?syn-25a6b1a6=1",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Taux et obligations",
-      "Cyberattaques sur infrastructures et plateformes"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "9aea1e5fa0f216d4",
-    "categorie": "geopolitique",
-    "titre_affiche": "Tech stocks sink but close well off the lows, Anthropic struggles to rebound above IPO price",
-    "horodatage_utc": "2026-11-25T21:04:57+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/11/25/nvidia-ai-stock-tech-selloff.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Inflation et prix",
-      "Actions et technologie"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "1c4fb2770ce25122",
-    "categorie": "geopolitique",
-    "titre_affiche": "Vance says he was assured Jensen Huang was not under DOJ investigation",
-    "horodatage_utc": "2026-11-25T21:00:08+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/11/25/vance-jensen-huang-nvidia-doj-investigation.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Élections et politique intérieure"
-    ],
-    "portee": "contexte",
-    "nouveaute": false
-  },
-  {
-    "id": "5985d67dbf486fb0",
-    "categorie": "geopolitique",
-    "titre_affiche": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-    "horodatage_utc": "2026-11-25T20:00:00+00:00",
-    "source_nom": "Federal Reserve - communiques",
-    "url_source": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Dollar et devises"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "6ec18b3187b60a07",
-    "categorie": "geopolitique",
-    "titre_affiche": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-    "horodatage_utc": "2026-11-25T20:00:00+00:00",
-    "source_nom": "Federal Reserve - communiques",
-    "url_source": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Dollar et devises"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "48f51f240d6aa98d",
-    "categorie": "geopolitique",
-    "titre_affiche": "Nvidia leads tech sell-off as Huang comeback rally fizzles and AI concerns return",
-    "horodatage_utc": "2026-11-25T18:33:39+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/11/25/nvidia-ai-stock-tech-selloff.html",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Inflation et prix, Actions et technologie, Banques, crédit et appétit pour le risque. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Inflation et prix",
-      "Actions et technologie",
-      "Banques, crédit et appétit pour le risque"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "759f069b143f2995",
-    "categorie": "geopolitique",
-    "titre_affiche": "US stocks sell-off deepens as AI trade cracks",
-    "horodatage_utc": "2026-11-25T18:30:41+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/705eb84c-801d-4a96-b908-e366511e886a?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Semi-conducteurs et IA (contrôles à l'export). Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Semi-conducteurs et IA (contrôles à l'export)"
     ],
     "portee": "influence",
     "nouveaute": true
