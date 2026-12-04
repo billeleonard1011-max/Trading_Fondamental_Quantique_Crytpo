@@ -1,18 +1,48 @@
 [
   {
+    "id": "4c64935bd24c89ba",
+    "categorie": "quantique",
+    "titre_affiche": "IonQ and C-DAC Sign MoU to Explore Trapped-Ion Quantum Access on India’s Qniverse Platform",
+    "horodatage_utc": "2026-12-04T02:55:13+00:00",
+    "source_nom": "Quantum Computing Report",
+    "url_source": "https://quantumcomputingreport.com/ionq-and-c-dac-sign-mou-to-explore-trapped-ion-quantum-access-on-indias-qniverse-platform/",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Quantum Computing Report. Elle mentionne : IONQ. Aucun mouvement de cours notable n'accompagne cette actualité parmi les valeurs suivies.",
+    "tickers_ou_themes_lies": [
+      "IONQ"
+    ],
+    "portee": "actif_direct",
+    "nouveaute": true
+  },
+  {
+    "id": "e9d6fdfe9f6fffe0",
+    "categorie": "quantique",
+    "titre_affiche": "Atom Computing Expands Boulder Facilities with $200 Million Investment",
+    "horodatage_utc": "2026-12-03T15:30:00+00:00",
+    "source_nom": "The Quantum Insider",
+    "url_source": "https://thequantuminsider.com/2026/12/03/atom-computing-boulder-expansion-200-million-investment/",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par The Quantum Insider. Elle mentionne : Atom Computing. Aucun mouvement de cours notable n'accompagne cette actualité parmi les valeurs suivies.",
+    "tickers_ou_themes_lies": [
+      "Atom Computing"
+    ],
+    "portee": "actif_direct",
+    "nouveaute": true
+  },
+  {
     "id": "405a1c1dbfea21fb",
     "categorie": "quantique",
     "titre_affiche": "IonQ and C-DAC Sign MoU to Explore Quantum Computing in India",
     "horodatage_utc": "2026-12-03T12:43:28+00:00",
     "source_nom": "The Quantum Insider",
     "url_source": "https://thequantuminsider.com/2026/12/03/ionq-cdac-mou-quantum-computing-india/",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par The Quantum Insider. Elle mentionne : IONQ. Aucun mouvement de cours notable n'accompagne cette actualité parmi les valeurs suivies.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "IONQ"
     ],
     "portee": "actif_direct",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "1cbee74843bb590b",
@@ -1778,35 +1808,5 @@
     ],
     "portee": "actif_direct",
     "nouveaute": true
-  },
-  {
-    "id": "352f393d93df9523",
-    "categorie": "quantique",
-    "titre_affiche": "IonQ and Carahsoft Partner to Bring Quantum Solutions to the Public Sector",
-    "horodatage_utc": "2026-11-09T17:46:06+00:00",
-    "source_nom": "The Quantum Insider",
-    "url_source": "https://thequantuminsider.com/2026/11/09/ionq-carahsoft-quantum-technologies-government/",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "IONQ"
-    ],
-    "portee": "actif_direct",
-    "nouveaute": false
-  },
-  {
-    "id": "10131005117059e2",
-    "categorie": "quantique",
-    "titre_affiche": "IonQ and Classiq Outline Architectural Trade-Offs in Fault-Tolerant Resource Estimation",
-    "horodatage_utc": "2026-11-09T17:40:45+00:00",
-    "source_nom": "Quantum Computing Report",
-    "url_source": "https://quantumcomputingreport.com/ionq-and-classiq-outline-architectural-trade-offs-in-fault-tolerant-resource-estimation/",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "IONQ"
-    ],
-    "portee": "actif_direct",
-    "nouveaute": false
   }
 ]
