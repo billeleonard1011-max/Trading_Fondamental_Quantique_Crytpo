@@ -1,11 +1,11 @@
 [
   {
-    "id": "dc1488ddffa33c41",
+    "id": "6f42797dd7f49c04",
     "categorie": "geopolitique",
-    "titre_affiche": "M 4.5 - 131 km S of Severo-Kuril’sk, Russia",
-    "horodatage_utc": "2026-12-05T07:35:30+00:00",
+    "titre_affiche": "M 4.9 - 96 km SE of Ozernovskiy, Russia",
+    "horodatage_utc": "2026-12-05T17:07:24+00:00",
     "source_nom": "USGS - seismes 4.5 et plus",
-    "url_source": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufw1",
+    "url_source": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufxa",
     "a_une_analyse_interne": true,
     "analyse_interne": "Actualité relayée par USGS - seismes 4.5 et plus. Elle se rattache à : Russie - Ukraine. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
     "tickers_ou_themes_lies": [
@@ -13,6 +13,112 @@
     ],
     "portee": "influence",
     "nouveaute": true
+  },
+  {
+    "id": "55889607eaab563d",
+    "categorie": "geopolitique",
+    "titre_affiche": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
+    "horodatage_utc": "2026-12-05T16:58:33+00:00",
+    "source_nom": "CNBC Finance",
+    "url_source": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par CNBC Finance. Elle se rattache à : Élections et politique intérieure. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Élections et politique intérieure"
+    ],
+    "portee": "contexte",
+    "nouveaute": true
+  },
+  {
+    "id": "463570b8efe6d241",
+    "categorie": "geopolitique",
+    "titre_affiche": "Eric Trump joins New York hedge fund targeting ‘special situations’",
+    "horodatage_utc": "2026-12-05T15:37:42+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/015dc78a-f867-441e-8059-1148447c826e?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Élections et politique intérieure. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Élections et politique intérieure"
+    ],
+    "portee": "contexte",
+    "nouveaute": true
+  },
+  {
+    "id": "25265b6de107052f",
+    "categorie": "geopolitique",
+    "titre_affiche": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
+    "horodatage_utc": "2026-12-05T15:23:35+00:00",
+    "source_nom": "CNBC Technology",
+    "url_source": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Crypto-actifs, Actions et technologie. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Crypto-actifs",
+      "Actions et technologie"
+    ],
+    "portee": "actif_direct",
+    "nouveaute": true
+  },
+  {
+    "id": "819ad0330658bd9f",
+    "categorie": "geopolitique",
+    "titre_affiche": "Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show",
+    "horodatage_utc": "2026-12-05T13:52:30+00:00",
+    "source_nom": "CNBC Technology",
+    "url_source": "https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Actions et technologie. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Actions et technologie"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "696fbb95d5857d0c",
+    "categorie": "geopolitique",
+    "titre_affiche": "Jensen Huang’s drubbing in Washington has open-source AI developers on edge",
+    "horodatage_utc": "2026-12-05T12:00:01+00:00",
+    "source_nom": "CNBC Technology",
+    "url_source": "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Actions et technologie. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Actions et technologie"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "0b5a33a7db395036",
+    "categorie": "geopolitique",
+    "titre_affiche": "UK spy chief warns over Russian use of AI for ‘cognitive warfare’",
+    "horodatage_utc": "2026-12-05T09:50:43+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/36fc68fb-4170-4901-a3bd-0bdb3a97143a?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Russie - Ukraine. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Russie - Ukraine"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "dc1488ddffa33c41",
+    "categorie": "geopolitique",
+    "titre_affiche": "M 4.5 - 131 km S of Severo-Kuril’sk, Russia",
+    "horodatage_utc": "2026-12-05T07:35:30+00:00",
+    "source_nom": "USGS - seismes 4.5 et plus",
+    "url_source": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufw1",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Russie - Ukraine"
+    ],
+    "portee": "influence",
+    "nouveaute": false
   },
   {
     "id": "2a1a9709d7ebd74c",
@@ -21,13 +127,13 @@
     "horodatage_utc": "2026-12-05T04:18:42+00:00",
     "source_nom": "Financial Times",
     "url_source": "https://www.ft.com/content/1e34bcd0-7762-42b4-a6a5-798f8aa55c15?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Actions et technologie. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Actions et technologie"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "920c4774f7f1986d",
@@ -36,13 +142,13 @@
     "horodatage_utc": "2026-12-05T03:25:11+00:00",
     "source_nom": "USGS - seismes 4.5 et plus",
     "url_source": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufui",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par USGS - seismes 4.5 et plus. Elle se rattache à : Russie - Ukraine. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Russie - Ukraine"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "544e255a678551c9",
@@ -51,13 +157,13 @@
     "horodatage_utc": "2026-12-05T02:50:21+00:00",
     "source_nom": "Financial Times",
     "url_source": "https://www.ft.com/content/a29e107f-268c-42ce-a8bb-24c6dea1d0cf?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Semi-conducteurs et IA (contrôles à l'export). Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Semi-conducteurs et IA (contrôles à l'export)"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "57117d9504170c33",
@@ -1723,111 +1829,5 @@
     ],
     "portee": "contexte",
     "nouveaute": true
-  },
-  {
-    "id": "625d3b4180cbf796",
-    "categorie": "geopolitique",
-    "titre_affiche": "U.S. warns new Chinese rules pose 'heightened risks' for businesses",
-    "horodatage_utc": "2026-12-01T09:32:00+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Semi-conducteurs et IA (contrôles à l'export)"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "f6b1d80c8d38291c",
-    "categorie": "geopolitique",
-    "titre_affiche": "Piero Cipollone: Interview with The Banker",
-    "horodatage_utc": "2026-12-01T08:00:00+00:00",
-    "source_nom": "BCE - communiques",
-    "url_source": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par BCE - communiques. Elle se rattache à : Banques, crédit et appétit pour le risque. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Banques, crédit et appétit pour le risque"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "7f710fad79a1f94e",
-    "categorie": "geopolitique",
-    "titre_affiche": "How AI became the biggest threat to global finance",
-    "horodatage_utc": "2026-12-01T07:26:53+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/2775844a-b8ee-408f-86a4-48e642521202?syn-25a6b1a6=1",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Banques, crédit et appétit pour le risque",
-      "Cyberattaques sur infrastructures et plateformes"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "d5a70a1f32c7dd4e",
-    "categorie": "geopolitique",
-    "titre_affiche": "Xpeng says its own chip now powers every car it sells — and eyes sales to rival robot, EV makers",
-    "horodatage_utc": "2026-12-01T06:00:01+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/12/01/xpeng-turing-ai-chip-sales.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Semi-conducteurs et IA (contrôles à l'export)"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "215fd5bd0fdff497",
-    "categorie": "geopolitique",
-    "titre_affiche": "Nvidia names new compliance chief role reporting to Jensen Huang",
-    "horodatage_utc": "2026-12-01T02:39:40+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-new-compliance-chief.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Semi-conducteurs et IA (contrôles à l'export)"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "c758214e75f26000",
-    "categorie": "geopolitique",
-    "titre_affiche": "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft",
-    "horodatage_utc": "2026-11-30T23:39:36+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Actions et technologie"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "5482caa57fda6e07",
-    "categorie": "geopolitique",
-    "titre_affiche": "M 7.4 - 295 km ESE of Attu Station, Alaska",
-    "horodatage_utc": "2026-11-30T23:22:29+00:00",
-    "source_nom": "USGS - seismes 4.5 et plus",
-    "url_source": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Matières premières (précieux, cuivre, pétrole)"
-    ],
-    "portee": "influence",
-    "nouveaute": false
   }
 ]
