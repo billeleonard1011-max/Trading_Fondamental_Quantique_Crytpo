@@ -1,5 +1,35 @@
 [
   {
+    "id": "58fea56fe161586b",
+    "categorie": "crypto",
+    "titre_affiche": "$414 million of the earliest bitcoin ever mined started moving for the first time this week",
+    "horodatage_utc": "2026-12-05T19:26:21+00:00",
+    "source_nom": "The Block",
+    "url_source": "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par The Block. Elle mentionne : BTC. Le cours de BTC varie de 0.60492 % sur les dernières 24 heures.",
+    "tickers_ou_themes_lies": [
+      "BTC"
+    ],
+    "portee": "actif_direct",
+    "nouveaute": true
+  },
+  {
+    "id": "c7e31be5311a12ef",
+    "categorie": "crypto",
+    "titre_affiche": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
+    "horodatage_utc": "2026-12-05T17:56:00+00:00",
+    "source_nom": "CoinDesk",
+    "url_source": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par CoinDesk. Elle mentionne : BTC. Le cours de BTC varie de 0.60492 % sur les dernières 24 heures.",
+    "tickers_ou_themes_lies": [
+      "BTC"
+    ],
+    "portee": "actif_direct",
+    "nouveaute": true
+  },
+  {
     "id": "0643ca883258cf30",
     "categorie": "crypto",
     "titre_affiche": "StanChart slashes bitcoin price targets, Metaplanet could sell $320 million of its BTC, and more",
@@ -1766,36 +1796,6 @@
     "horodatage_utc": "2026-11-26T08:01:33+00:00",
     "source_nom": "CoinDesk",
     "url_source": "https://www.coindesk.com/markets/2026/11/26/usd7-billion-of-bitcoin-options-expire-friday-and-the-biggest-bets-look-starkly-different-from-october",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "BTC"
-    ],
-    "portee": "actif_direct",
-    "nouveaute": false
-  },
-  {
-    "id": "99b26a5644cffa0a",
-    "categorie": "crypto",
-    "titre_affiche": "Europe’s only spot bitcoin ETF starts trading in Switzerland, BIT says",
-    "horodatage_utc": "2026-11-26T06:30:00+00:00",
-    "source_nom": "The Block",
-    "url_source": "https://www.theblock.co/news/markets/2026-11-26-swiss-bitcoin-etf-bbit-begins-trading-europes-only-446724",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "BTC"
-    ],
-    "portee": "actif_direct",
-    "nouveaute": false
-  },
-  {
-    "id": "83ad64ef4ce25362",
-    "categorie": "crypto",
-    "titre_affiche": "Over 1,000 Bitcoin miners were tricked into working for a thief by a fake internet route",
-    "horodatage_utc": "2026-11-26T06:19:09+00:00",
-    "source_nom": "CoinDesk",
-    "url_source": "https://www.coindesk.com/markets/2026/11/26/hackers-hijacked-1-000-plus-bitcoin-mines-in-one-second-by-faking-internet-routes",
     "a_une_analyse_interne": false,
     "analyse_interne": null,
     "tickers_ou_themes_lies": [

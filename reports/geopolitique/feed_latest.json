@@ -1,11 +1,56 @@
 [
   {
-    "id": "6f42797dd7f49c04",
+    "id": "fc8ba57e1cf762e8",
     "categorie": "geopolitique",
-    "titre_affiche": "M 4.9 - 96 km SE of Ozernovskiy, Russia",
-    "horodatage_utc": "2026-12-05T17:07:24+00:00",
+    "titre_affiche": "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony",
+    "horodatage_utc": "2026-12-05T21:18:36+00:00",
+    "source_nom": "CNBC Technology",
+    "url_source": "https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Actions et technologie. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Actions et technologie"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "34cd2cf9e829ba99",
+    "categorie": "geopolitique",
+    "titre_affiche": "US military executes Fort Hood murderer by firing squad",
+    "horodatage_utc": "2026-12-05T21:07:45+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/fe164c14-9148-4130-9ea6-9719554296f6?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Conflits et sécurité. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Conflits et sécurité"
+    ],
+    "portee": "contexte",
+    "nouveaute": true
+  },
+  {
+    "id": "8f40556a7ac2b656",
+    "categorie": "geopolitique",
+    "titre_affiche": "OpenAI and Anthropic accelerate plans to overhaul encryption systems",
+    "horodatage_utc": "2026-12-05T19:33:59+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/f98a5a08-f757-44ad-935b-27ea0b0a43ac?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Informatique quantique. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Informatique quantique"
+    ],
+    "portee": "actif_direct",
+    "nouveaute": true
+  },
+  {
+    "id": "8a9310795b8c3b13",
+    "categorie": "geopolitique",
+    "titre_affiche": "M 4.5 - 83 km SSE of Mil’kovo, Russia",
+    "horodatage_utc": "2026-12-05T18:50:27+00:00",
     "source_nom": "USGS - seismes 4.5 et plus",
-    "url_source": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufxa",
+    "url_source": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufxr",
     "a_une_analyse_interne": true,
     "analyse_interne": "Actualité relayée par USGS - seismes 4.5 et plus. Elle se rattache à : Russie - Ukraine. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
     "tickers_ou_themes_lies": [
@@ -15,19 +60,34 @@
     "nouveaute": true
   },
   {
+    "id": "6f42797dd7f49c04",
+    "categorie": "geopolitique",
+    "titre_affiche": "M 4.9 - 96 km SE of Ozernovskiy, Russia",
+    "horodatage_utc": "2026-12-05T17:07:24+00:00",
+    "source_nom": "USGS - seismes 4.5 et plus",
+    "url_source": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufxa",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Russie - Ukraine"
+    ],
+    "portee": "influence",
+    "nouveaute": false
+  },
+  {
     "id": "55889607eaab563d",
     "categorie": "geopolitique",
     "titre_affiche": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
     "horodatage_utc": "2026-12-05T16:58:33+00:00",
     "source_nom": "CNBC Finance",
     "url_source": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par CNBC Finance. Elle se rattache à : Élections et politique intérieure. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Élections et politique intérieure"
     ],
     "portee": "contexte",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "463570b8efe6d241",
@@ -36,13 +96,13 @@
     "horodatage_utc": "2026-12-05T15:37:42+00:00",
     "source_nom": "Financial Times",
     "url_source": "https://www.ft.com/content/015dc78a-f867-441e-8059-1148447c826e?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Élections et politique intérieure. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Élections et politique intérieure"
     ],
     "portee": "contexte",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "25265b6de107052f",
@@ -51,14 +111,14 @@
     "horodatage_utc": "2026-12-05T15:23:35+00:00",
     "source_nom": "CNBC Technology",
     "url_source": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Crypto-actifs, Actions et technologie. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Crypto-actifs",
       "Actions et technologie"
     ],
     "portee": "actif_direct",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "819ad0330658bd9f",
@@ -67,13 +127,13 @@
     "horodatage_utc": "2026-12-05T13:52:30+00:00",
     "source_nom": "CNBC Technology",
     "url_source": "https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Actions et technologie. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Actions et technologie"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "696fbb95d5857d0c",
@@ -82,13 +142,13 @@
     "horodatage_utc": "2026-12-05T12:00:01+00:00",
     "source_nom": "CNBC Technology",
     "url_source": "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Actions et technologie. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Actions et technologie"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "0b5a33a7db395036",
@@ -97,13 +157,13 @@
     "horodatage_utc": "2026-12-05T09:50:43+00:00",
     "source_nom": "Financial Times",
     "url_source": "https://www.ft.com/content/36fc68fb-4170-4901-a3bd-0bdb3a97143a?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Russie - Ukraine. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Russie - Ukraine"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "dc1488ddffa33c41",
@@ -1767,67 +1827,6 @@
       "Actions et technologie"
     ],
     "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "fab7cc92d75b493e",
-    "categorie": "geopolitique",
-    "titre_affiche": "Nvidia develops GPU system for space that will launch next year with SpaceX",
-    "horodatage_utc": "2026-12-01T13:12:22+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Actions et technologie"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "ca0d1c55425f2344",
-    "categorie": "geopolitique",
-    "titre_affiche": "Trump and Huang can’t save each other",
-    "horodatage_utc": "2026-12-01T12:38:55+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/3dc57e6d-04e6-4947-a431-d9cf505592e6?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Actions et technologie, Élections et politique intérieure. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Actions et technologie",
-      "Élections et politique intérieure"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "c4e2da228f33912c",
-    "categorie": "geopolitique",
-    "titre_affiche": "M 4.9 - 45 km ESE of Īlām, Iran",
-    "horodatage_utc": "2026-12-01T12:02:57+00:00",
-    "source_nom": "USGS - seismes 4.5 et plus",
-    "url_source": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uesx",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par USGS - seismes 4.5 et plus. Elle se rattache à : Iran - États-Unis. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Iran - États-Unis"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "54dd5805b58e7f68",
-    "categorie": "geopolitique",
-    "titre_affiche": "Trump’s big healthcare cuts begin to bite",
-    "horodatage_utc": "2026-12-01T11:00:01+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/27984602-8372-400f-a71f-cd9023f26aa8",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Élections et politique intérieure. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Élections et politique intérieure"
-    ],
-    "portee": "contexte",
     "nouveaute": true
   }
 ]
