@@ -1,5 +1,50 @@
 [
   {
+    "id": "e3bd6ac3034a4377",
+    "categorie": "quantique",
+    "titre_affiche": "Xanadu, Rolls-Royce, and AMD Simulate 40-Qubit Aerospace Fluid Dynamics Block Encoding on ORNL’s Lux Supercomputer",
+    "horodatage_utc": "2026-12-05T05:41:56+00:00",
+    "source_nom": "Quantum Computing Report",
+    "url_source": "https://quantumcomputingreport.com/xanadu-rolls-royce-and-amd-simulate-40-qubit-aerospace-fluid-dynamics-block-encoding-on-ornls-lux-supercomputer/",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Quantum Computing Report. Elle mentionne : Xanadu. Aucun mouvement de cours notable n'accompagne cette actualité parmi les valeurs suivies.",
+    "tickers_ou_themes_lies": [
+      "Xanadu"
+    ],
+    "portee": "actif_direct",
+    "nouveaute": true
+  },
+  {
+    "id": "a9e6ecbec669859f",
+    "categorie": "quantique",
+    "titre_affiche": "IBM Research Cuts Logical Qubit and Toffoli Gate Costs by Over 50% for Structured Integer Factoring",
+    "horodatage_utc": "2026-12-05T04:43:31+00:00",
+    "source_nom": "Quantum Computing Report",
+    "url_source": "https://quantumcomputingreport.com/ibm-research-cuts-logical-qubit-and-toffoli-gate-costs-by-over-50-for-structured-integer-factoring/",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Quantum Computing Report. Elle mentionne : IBM. Aucun mouvement de cours notable n'accompagne cette actualité parmi les valeurs suivies.",
+    "tickers_ou_themes_lies": [
+      "IBM"
+    ],
+    "portee": "actif_direct",
+    "nouveaute": true
+  },
+  {
+    "id": "4216c9581a8adc9b",
+    "categorie": "quantique",
+    "titre_affiche": "Sarborg Initiates Quantum-Enhanced Gene Regulatory Network Program Using D-Wave Annealing Systems",
+    "horodatage_utc": "2026-12-05T00:13:04+00:00",
+    "source_nom": "Quantum Computing Report",
+    "url_source": "https://quantumcomputingreport.com/sarborg-initiates-quantum-enhanced-gene-regulatory-network-program-using-d-wave-annealing-systems/",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Quantum Computing Report. Elle mentionne : QBTS. Aucun mouvement de cours notable n'accompagne cette actualité parmi les valeurs suivies.",
+    "tickers_ou_themes_lies": [
+      "QBTS"
+    ],
+    "portee": "actif_direct",
+    "nouveaute": true
+  },
+  {
     "id": "97bc326f05cc8c5e",
     "categorie": "quantique",
     "titre_affiche": "IBM Supports NSA Call to Accelerate Post-Quantum Cryptography Migration",
@@ -1760,51 +1805,6 @@
     "analyse_interne": "Actualité relayée par The Quantum Insider. Elle mentionne : Google. Aucun mouvement de cours notable n'accompagne cette actualité parmi les valeurs suivies.",
     "tickers_ou_themes_lies": [
       "Google"
-    ],
-    "portee": "actif_direct",
-    "nouveaute": true
-  },
-  {
-    "id": "95dbdd6c0308e053",
-    "categorie": "quantique",
-    "titre_affiche": "Quantinuum and RIKEN Expand Quantum Computing Partnership in Japan",
-    "horodatage_utc": "2026-11-10T08:26:03+00:00",
-    "source_nom": "The Quantum Insider",
-    "url_source": "https://thequantuminsider.com/2026/11/10/quantinuum-riken-quantum-computing-partnership-japan/",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par The Quantum Insider. Elle mentionne : Quantinuum. Aucun mouvement de cours notable n'accompagne cette actualité parmi les valeurs suivies.",
-    "tickers_ou_themes_lies": [
-      "Quantinuum"
-    ],
-    "portee": "actif_direct",
-    "nouveaute": true
-  },
-  {
-    "id": "80ddce3514f001cc",
-    "categorie": "quantique",
-    "titre_affiche": "Quantinuum 、 Cantor Convergence主催の第4回年次Crypto , FinTech , AI & Energy Infrastructure Conferenceに参加",
-    "horodatage_utc": "2026-11-10T02:30:00+00:00",
-    "source_nom": "GDELT/chibanippo.co.jp",
-    "url_source": "https://www.chibanippo.co.jp/prwire/1690343",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par GDELT/chibanippo.co.jp. Elle mentionne : Quantinuum. Aucun mouvement de cours notable n'accompagne cette actualité parmi les valeurs suivies.",
-    "tickers_ou_themes_lies": [
-      "Quantinuum"
-    ],
-    "portee": "actif_direct",
-    "nouveaute": true
-  },
-  {
-    "id": "87e2430bb426ab57",
-    "categorie": "quantique",
-    "titre_affiche": "Pomerantz LLP Pursues Class Action Litigation Against D - Wave Quantum ...",
-    "horodatage_utc": "2026-11-10T00:30:00+00:00",
-    "source_nom": "GDELT/pr-inside.com",
-    "url_source": "https://www.pr-inside.com/pomerantz-llp-pursues-class-action-litigation-against-d-wave-quantum-r5242271.htm",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par GDELT/pr-inside.com. Elle mentionne : QBTS. Aucun mouvement de cours notable n'accompagne cette actualité parmi les valeurs suivies.",
-    "tickers_ou_themes_lies": [
-      "QBTS"
     ],
     "portee": "actif_direct",
     "nouveaute": true
