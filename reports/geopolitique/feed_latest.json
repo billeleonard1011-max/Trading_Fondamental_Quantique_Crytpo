@@ -1,20 +1,125 @@
 [
   {
+    "id": "059f02c413d7c2d7",
+    "categorie": "geopolitique",
+    "titre_affiche": "Man City leaders attacked in full misconduct ruling",
+    "horodatage_utc": "2026-12-06T14:46:44+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/a1a48746-3b9a-464f-bf2f-28797d861b00?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Sanctions, accords et diplomatie. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Sanctions, accords et diplomatie"
+    ],
+    "portee": "contexte",
+    "nouveaute": true
+  },
+  {
+    "id": "e95b26b382d98fea",
+    "categorie": "geopolitique",
+    "titre_affiche": "Senate Democratic leader Schumer to step down in 2028",
+    "horodatage_utc": "2026-12-06T14:41:20+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/4ec5a740-74aa-4836-88b4-941e39672ed7?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Élections et politique intérieure. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Élections et politique intérieure"
+    ],
+    "portee": "contexte",
+    "nouveaute": true
+  },
+  {
+    "id": "cdde3e1807ce9d99",
+    "categorie": "geopolitique",
+    "titre_affiche": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market",
+    "horodatage_utc": "2026-12-06T14:19:33+00:00",
+    "source_nom": "CNBC Technology",
+    "url_source": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Politique monétaire (Fed, BCE). Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Politique monétaire (Fed, BCE)"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "f18c332b6f817189",
+    "categorie": "geopolitique",
+    "titre_affiche": "The US Fed should hold its nerve on inflation",
+    "horodatage_utc": "2026-12-06T12:00:07+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/cb30452c-ea09-4462-aa6d-b025c1bbe3e8?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Politique monétaire (Fed, BCE). Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Politique monétaire (Fed, BCE)"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "8eb497be61ae74f0",
+    "categorie": "geopolitique",
+    "titre_affiche": "Trump is running out of time in Iran as Democrats vow to defund his war",
+    "horodatage_utc": "2026-12-06T11:12:24+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/8fae43a8-84d9-4ec0-a460-ed6953e1e6c6?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Iran - États-Unis. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Iran - États-Unis"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "e49c69ab750742d9",
+    "categorie": "geopolitique",
+    "titre_affiche": "AI is changing engineering’s grunt work. Could that help solve its skills shortage?",
+    "horodatage_utc": "2026-12-06T06:00:01+00:00",
+    "source_nom": "CNBC Technology",
+    "url_source": "https://www.cnbc.com/2026/12/06/ai-engineering-jobs-career-work.html",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Conflits et sécurité. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Conflits et sécurité"
+    ],
+    "portee": "contexte",
+    "nouveaute": true
+  },
+  {
+    "id": "d37b27d4a11a81a5",
+    "categorie": "geopolitique",
+    "titre_affiche": "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk",
+    "horodatage_utc": "2026-12-06T06:00:01+00:00",
+    "source_nom": "CNBC Technology",
+    "url_source": "https://www.cnbc.com/2026/12/06/cyber-attacks-health-pharma-patients.html",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Cyberattaques sur infrastructures et plateformes. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Cyberattaques sur infrastructures et plateformes"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
     "id": "ae572cf4477c5153",
     "categorie": "geopolitique",
     "titre_affiche": "‘Buying a fire extinguisher from the arsonists’: Bankers fume about Big Tech’s AI risk",
     "horodatage_utc": "2026-12-06T05:00:15+00:00",
     "source_nom": "Financial Times",
     "url_source": "https://www.ft.com/content/523d684d-0aca-409b-9ba6-5f8623f189f1?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Actions et technologie, Banques, crédit et appétit pour le risque, Cyberattaques sur infrastructures et plateformes. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Actions et technologie",
       "Banques, crédit et appétit pour le risque",
       "Cyberattaques sur infrastructures et plateformes"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "9eab4a69c7305104",
@@ -23,13 +128,13 @@
     "horodatage_utc": "2026-12-06T05:00:15+00:00",
     "source_nom": "Financial Times",
     "url_source": "https://www.ft.com/content/bc842478-fa8b-45c4-b277-7ae26898cf2f?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Actions et technologie. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Actions et technologie"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "595c695565516049",
@@ -63,6 +168,22 @@
     "nouveaute": true
   },
   {
+    "id": "7aa563d15bb041dc",
+    "categorie": "geopolitique",
+    "titre_affiche": "The mighty dollar is back",
+    "horodatage_utc": "2026-12-06T05:00:07+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/207ea02a-e716-417e-b04a-4e5a3d66e094?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Dollar et devises, Taux et obligations. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Dollar et devises",
+      "Taux et obligations"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
     "id": "f9c7c38910c10bd7",
     "categorie": "geopolitique",
     "titre_affiche": "Chipmakers seek to reduce dependence on Nvidia",
@@ -73,6 +194,21 @@
     "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Semi-conducteurs et IA (contrôles à l'export). Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
     "tickers_ou_themes_lies": [
       "Semi-conducteurs et IA (contrôles à l'export)"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "4a410fff79762b77",
+    "categorie": "geopolitique",
+    "titre_affiche": "The concert that pitted a hardline cleric against Iran’s president",
+    "horodatage_utc": "2026-12-06T05:00:06+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/192b11ca-fc9c-4efc-a87e-9a3789ba65a2?syn-25a6b1a6=1",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Iran - États-Unis"
     ],
     "portee": "influence",
     "nouveaute": true
@@ -1688,142 +1824,6 @@
       "Russie - Ukraine"
     ],
     "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "b2f25c5aa50c20df",
-    "categorie": "geopolitique",
-    "titre_affiche": "Tim Teter: Nvidia’s Washington ‘fixer’ under fire on Capitol Hill",
-    "horodatage_utc": "2026-12-02T11:17:40+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/3b61c0c4-b3b6-4826-bbbb-1874c034e900?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Semi-conducteurs et IA (contrôles à l'export). Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Semi-conducteurs et IA (contrôles à l'export)"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "e45d1d1636d5cb18",
-    "categorie": "geopolitique",
-    "titre_affiche": "Buffett proved you don’t need to be a genius to get rich",
-    "horodatage_utc": "2026-12-02T11:02:43+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/76bf6c72-af12-4266-b65a-55956c76dc9a?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Dollar et devises. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Dollar et devises"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "5204dcc130e59a52",
-    "categorie": "geopolitique",
-    "titre_affiche": "Ukraine war risks ‘metastasising’ into other countries, warns Rubio",
-    "horodatage_utc": "2026-12-02T09:55:52+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/4c3ddf51-abd8-440d-b9c8-ca0c83740cd3?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Russie - Ukraine. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Russie - Ukraine"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "614fceec3deaf4e3",
-    "categorie": "geopolitique",
-    "titre_affiche": "ECB publishes new digital euro progress report",
-    "horodatage_utc": "2026-12-02T09:00:00+00:00",
-    "source_nom": "BCE - communiques",
-    "url_source": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par BCE - communiques. Elle se rattache à : Politique monétaire (Fed, BCE). Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Politique monétaire (Fed, BCE)"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "204806190a7291a5",
-    "categorie": "geopolitique",
-    "titre_affiche": "Christine Lagarde: Why financial literacy matters for Europe’s future",
-    "horodatage_utc": "2026-12-02T08:40:00+00:00",
-    "source_nom": "BCE - communiques",
-    "url_source": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par BCE - communiques. Elle se rattache à : Politique monétaire (Fed, BCE). Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Politique monétaire (Fed, BCE)"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "e01468b9d976de2a",
-    "categorie": "geopolitique",
-    "titre_affiche": "China restricts exports of humanoid robots — and underlying tech",
-    "horodatage_utc": "2026-12-02T06:18:01+00:00",
-    "source_nom": "CNBC Finance",
-    "url_source": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Semi-conducteurs et IA (contrôles à l'export)",
-      "Sanctions"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "ce251a3e6815b426",
-    "categorie": "geopolitique",
-    "titre_affiche": "Huang admits Nvidia chips were smuggled into China",
-    "horodatage_utc": "2026-12-02T05:14:33+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/efe15b29-ac21-474b-aa6a-9f64c636a450?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Semi-conducteurs et IA (contrôles à l'export). Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Semi-conducteurs et IA (contrôles à l'export)"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "acff7fb1b09f3227",
-    "categorie": "geopolitique",
-    "titre_affiche": "Trump’s diesel deal with Putin ‘dead in the water’ as last tanker changes course",
-    "horodatage_utc": "2026-12-02T05:01:01+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/3ddff704-e2ab-4dd4-a8ee-712efb04c567?syn-25a6b1a6=1",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Russie - Ukraine"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "b4e6de1b6dfbc11c",
-    "categorie": "geopolitique",
-    "titre_affiche": "Palantir chief’s tax residency in Liechtenstein draws scrutiny",
-    "horodatage_utc": "2026-12-02T05:00:21+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/8b2ef544-e3b7-439f-b250-07caef6f90c6?syn-25a6b1a6=1",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Élections et politique intérieure"
-    ],
-    "portee": "contexte",
     "nouveaute": true
   }
 ]
