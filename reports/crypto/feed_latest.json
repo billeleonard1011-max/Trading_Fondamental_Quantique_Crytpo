@@ -6,13 +6,13 @@
     "horodatage_utc": "2026-12-06T22:39:01+00:00",
     "source_nom": "The Block",
     "url_source": "https://www.theblock.co/news/business/2026-12-06-michael-saylor-strategy-bitcoin-purchase-quantum-transition-450824",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par The Block. Elle mentionne : BTC. Le cours de BTC varie de 0.60492 % sur les dernières 24 heures.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "BTC"
     ],
     "portee": "actif_direct",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "09bba0804289bbdb",
@@ -21,13 +21,13 @@
     "horodatage_utc": "2026-12-06T20:13:40+00:00",
     "source_nom": "The Block",
     "url_source": "https://www.theblock.co/news/defi/2026-12-06-vitalik-buterin-says-cryptography-behind-ethereums-validators-is-no-longer-comfortably-safe-450816",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par The Block. Elle mentionne : ETH. Le cours de ETH varie de 2.65315 % sur les dernières 24 heures.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "ETH"
     ],
     "portee": "actif_direct",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "b767f653ca286c14",
@@ -36,13 +36,13 @@
     "horodatage_utc": "2026-12-06T17:14:44+00:00",
     "source_nom": "The Block",
     "url_source": "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par The Block. Elle mentionne : ETH. Le cours de ETH varie de 2.65315 % sur les dernières 24 heures.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "ETH"
     ],
     "portee": "actif_direct",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "3626f97f0ef8cf90",
@@ -60,19 +60,49 @@
     "nouveaute": true
   },
   {
+    "id": "38c9ac564962f433",
+    "categorie": "crypto",
+    "titre_affiche": "Bitcoin rebounds after testing $40K",
+    "horodatage_utc": "2026-12-06T16:00:00+00:00",
+    "source_nom": "GDELT/seekingalpha.com",
+    "url_source": "https://seekingalpha.com/news/4679782-bitcoin-rebounds-after-testing-40k",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par GDELT/seekingalpha.com. Elle mentionne : BTC. Le cours de BTC varie de 0.60492 % sur les dernières 24 heures.",
+    "tickers_ou_themes_lies": [
+      "BTC"
+    ],
+    "portee": "actif_direct",
+    "nouveaute": true
+  },
+  {
+    "id": "0504a2348c442c45",
+    "categorie": "crypto",
+    "titre_affiche": "Bitcoin Miners Face Record Pressure as Revenue Falls Below $20",
+    "horodatage_utc": "2026-12-06T07:30:00+00:00",
+    "source_nom": "GDELT/newsbtc.com",
+    "url_source": "https://www.newsbtc.com/bitcoin-mining/bitcoin-miners-hashprice-below-20/",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par GDELT/newsbtc.com. Elle mentionne : BTC. Le cours de BTC varie de 0.60492 % sur les dernières 24 heures.",
+    "tickers_ou_themes_lies": [
+      "BTC"
+    ],
+    "portee": "actif_direct",
+    "nouveaute": true
+  },
+  {
     "id": "683fcae9ecd413c5",
     "categorie": "crypto",
     "titre_affiche": "Will Bitcoin Bounce Back Next Week ? Fed Rate Decision , ETF Outflows and Quantum Fears Hold the Key After Crash",
     "horodatage_utc": "2026-12-06T04:15:00+00:00",
     "source_nom": "GDELT/ibtimes.com.au",
     "url_source": "https://www.ibtimes.com.au/bitcoin-price-outlook-fed-etf-outflows-quantum-fears-1879857",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par GDELT/ibtimes.com.au. Elle mentionne : BTC. Le cours de BTC varie de 0.60492 % sur les dernières 24 heures.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "BTC"
     ],
     "portee": "actif_direct",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "ee72477b5201ce2c",
@@ -81,13 +111,13 @@
     "horodatage_utc": "2026-12-06T04:15:00+00:00",
     "source_nom": "GDELT/247wallst.com",
     "url_source": "https://247wallst.com/investing/2026/12/05/trump-media-got-a-margin-call-on-a-200-million-loan-as-bitcoin-cratered-could-these-bitcoin-treasury-companies-be-next/",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par GDELT/247wallst.com. Elle mentionne : BTC. Le cours de BTC varie de 0.60492 % sur les dernières 24 heures.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "BTC"
     ],
     "portee": "actif_direct",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "f222d3db47499984",
@@ -1773,35 +1803,5 @@
     ],
     "portee": "actif_direct",
     "nouveaute": true
-  },
-  {
-    "id": "78561c8b22526ea3",
-    "categorie": "crypto",
-    "titre_affiche": "Live updates: Bitcoin's Thanksgiving gains prove fleeting",
-    "horodatage_utc": "2026-11-27T11:34:37+00:00",
-    "source_nom": "CoinDesk",
-    "url_source": "https://www.coindesk.com/tech/2026/11/27/live-news-bitcoin-rebounds-above-usd61-000-as-ai-stocks-lead-premarket-gains",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "BTC"
-    ],
-    "portee": "actif_direct",
-    "nouveaute": false
-  },
-  {
-    "id": "d2173b3bfe187a9a",
-    "categorie": "crypto",
-    "titre_affiche": "Next ECB chief favors tokenized bank deposits over stablecoins and bitcoin",
-    "horodatage_utc": "2026-11-27T11:22:42+00:00",
-    "source_nom": "CoinDesk",
-    "url_source": "https://www.coindesk.com/policy/2026/11/27/next-ecb-chief-favors-tokenized-bank-deposits-over-stablecoins-and-bitcoin",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "BTC"
-    ],
-    "portee": "actif_direct",
-    "nouveaute": false
   }
 ]
