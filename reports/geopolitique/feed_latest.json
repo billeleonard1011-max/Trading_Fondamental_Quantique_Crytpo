@@ -1,15 +1,140 @@
 [
   {
-    "id": "c29dcf503a21effa",
+    "id": "9ff97ff31abcee89",
     "categorie": "geopolitique",
-    "titre_affiche": "SpaceX-Tesla is still more ‘when’ than ‘if’",
-    "horodatage_utc": "2026-12-07T15:37:13+00:00",
+    "titre_affiche": "China’s exports jump by a third despite pushback from EU and US",
+    "horodatage_utc": "2026-12-08T03:14:05+00:00",
     "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/a9adb1f6-8132-4cad-becc-1da291374177?syn-25a6b1a6=1",
+    "url_source": "https://www.ft.com/content/dbbc1e78-b791-4429-8cbd-2392ef296cce?syn-25a6b1a6=1",
     "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Actions et technologie. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Commerce international (droits de douane). Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
     "tickers_ou_themes_lies": [
-      "Actions et technologie"
+      "Commerce international (droits de douane)"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "4d0d77b82d1cb3a4",
+    "categorie": "geopolitique",
+    "titre_affiche": "U.S. State Department payment system hacked, shut down: NBC",
+    "horodatage_utc": "2026-12-08T02:33:29+00:00",
+    "source_nom": "CNBC Technology",
+    "url_source": "https://www.cnbc.com/2026/12/08/state-department-cybersecurity-hack.html",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Cyberattaques sur infrastructures et plateformes. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Cyberattaques sur infrastructures et plateformes"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "14fd37679093617f",
+    "categorie": "geopolitique",
+    "titre_affiche": "Nvidia lawyer says earliest China chip diversion concern he recalls likely involved Supermicro",
+    "horodatage_utc": "2026-12-08T02:17:56+00:00",
+    "source_nom": "CNBC Technology",
+    "url_source": "https://www.cnbc.com/2026/12/08/nvidia-blocked-several-prospective-supermicro-deals-tim-teter-says.html",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Semi-conducteurs et IA (contrôles à l'export). Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Semi-conducteurs et IA (contrôles à l'export)"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "1144dc24496bc7ab",
+    "categorie": "geopolitique",
+    "titre_affiche": "Binance moves $15 billion in bitcoin, early miner shifts $714 million as quantum fears grow",
+    "horodatage_utc": "2026-12-08T02:14:58+00:00",
+    "source_nom": "CNBC Technology",
+    "url_source": "https://www.cnbc.com/2026/12/08/binance-bitcoin-quantum-fears.html",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Informatique quantique, Crypto-actifs, Élections et politique intérieure. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Informatique quantique",
+      "Crypto-actifs",
+      "Élections et politique intérieure"
+    ],
+    "portee": "actif_direct",
+    "nouveaute": true
+  },
+  {
+    "id": "6aea88d8b6b87619",
+    "categorie": "geopolitique",
+    "titre_affiche": "Trump threatens to cut military aid to Ukraine",
+    "horodatage_utc": "2026-12-08T02:06:05+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/b0d9f9c6-db6e-4fe2-9c12-2397f9d3859a?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Russie - Ukraine. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Russie - Ukraine"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "62a69e8b66aeb13d",
+    "categorie": "geopolitique",
+    "titre_affiche": "Nvidia legal chief distances himself from customer vetting over chip smuggling links",
+    "horodatage_utc": "2026-12-08T01:50:45+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/6be18d8a-aa05-40f9-9189-b0620d50e2af?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Semi-conducteurs et IA (contrôles à l'export), Sanctions. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Semi-conducteurs et IA (contrôles à l'export)",
+      "Sanctions"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "4120c1684d1e2da2",
+    "categorie": "geopolitique",
+    "titre_affiche": "AI encryption warnings prompt ‘panic and confusion’ in corporate America",
+    "horodatage_utc": "2026-12-07T23:53:27+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/28094d29-b65b-4a39-8c40-30ad0b4390ce?syn-25a6b1a6=1",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Cyberattaques sur infrastructures et plateformes"
+    ],
+    "portee": "influence",
+    "nouveaute": false
+  },
+  {
+    "id": "4d7b799a2175f6b7",
+    "categorie": "geopolitique",
+    "titre_affiche": "Tesla under pressure to find new growth driver as SpaceX merger talks hit wall",
+    "horodatage_utc": "2026-12-07T23:36:15+00:00",
+    "source_nom": "CNBC Technology",
+    "url_source": "https://www.cnbc.com/2026/12/07/tesla-under-pressure-to-find-growth-with-spacex-merger-talks-on-ice.html",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Actions et technologie, Croissance et emploi. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Actions et technologie",
+      "Croissance et emploi"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "f041a2852213befa",
+    "categorie": "geopolitique",
+    "titre_affiche": "Vance says Jensen Huang hearing shows Congress should strengthen export controls",
+    "horodatage_utc": "2026-12-07T23:29:43+00:00",
+    "source_nom": "CNBC Technology",
+    "url_source": "https://www.cnbc.com/2026/12/07/vance-huang-nvidia-congress-export-controls.html",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Semi-conducteurs et IA (contrôles à l'export), Sanctions. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Semi-conducteurs et IA (contrôles à l'export)",
+      "Sanctions"
     ],
     "portee": "influence",
     "nouveaute": true
@@ -18,11 +143,102 @@
     "id": "b3af509d99bfef53",
     "categorie": "geopolitique",
     "titre_affiche": "SpaceX and Tesla terminate merger talks after valuation clash",
-    "horodatage_utc": "2026-12-07T14:47:01+00:00",
+    "horodatage_utc": "2026-12-07T21:44:32+00:00",
     "source_nom": "CNBC Technology",
     "url_source": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Actions et technologie"
+    ],
+    "portee": "influence",
+    "nouveaute": false
+  },
+  {
+    "id": "b3d1eb474f5dd1a1",
+    "categorie": "geopolitique",
+    "titre_affiche": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
+    "horodatage_utc": "2026-12-07T20:42:19+00:00",
+    "source_nom": "CNBC Finance",
+    "url_source": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Politique monétaire (Fed, BCE)"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "4a9f3ff5e3546e98",
+    "categorie": "geopolitique",
+    "titre_affiche": "Micron has become a battleground stock. Here's what's dividing bulls and bears",
+    "horodatage_utc": "2026-12-07T20:05:24+00:00",
+    "source_nom": "CNBC Technology",
+    "url_source": "https://www.cnbc.com/investingclub/2026/12/07/micron-has-become-a-battleground-stock-whats-dividing-bulls-and-bears.html",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Actions et technologie"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "0cc634655f2da680",
+    "categorie": "geopolitique",
+    "titre_affiche": "AMD is under scrutiny over China, but analysts say it’s not another Nvidia",
+    "horodatage_utc": "2026-12-07T19:34:51+00:00",
+    "source_nom": "CNBC Technology",
+    "url_source": "https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Semi-conducteurs et IA (contrôles à l'export)",
+      "Matières premières (précieux, cuivre, pétrole)"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "18365d453c033c08",
+    "categorie": "geopolitique",
+    "titre_affiche": "Bezos' Blue Origin valued at roughly $140 billion after closing first outside funding round",
+    "horodatage_utc": "2026-12-07T17:25:28+00:00",
+    "source_nom": "CNBC Technology",
+    "url_source": "https://www.cnbc.com/2026/12/07/blue-origin-funding-round-valuation.html",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Actions et technologie"
+    ],
+    "portee": "influence",
+    "nouveaute": false
+  },
+  {
+    "id": "a8658537c7579770",
+    "categorie": "geopolitique",
+    "titre_affiche": "AI could break Nato’s encryption sooner than feared, chief warns",
+    "horodatage_utc": "2026-12-07T16:00:14+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/0835c509-4463-4243-8a7c-4fa95bb553a7?syn-25a6b1a6=1",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Conflits et sécurité"
+    ],
+    "portee": "contexte",
+    "nouveaute": true
+  },
+  {
+    "id": "c29dcf503a21effa",
+    "categorie": "geopolitique",
+    "titre_affiche": "SpaceX-Tesla is still more ‘when’ than ‘if’",
+    "horodatage_utc": "2026-12-07T15:37:13+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/a9adb1f6-8132-4cad-becc-1da291374177?syn-25a6b1a6=1",
     "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Actions et technologie. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Actions et technologie. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
     "tickers_ou_themes_lies": [
       "Actions et technologie"
     ],
@@ -40,21 +256,6 @@
     "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Semi-conducteurs et IA (contrôles à l'export). Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
     "tickers_ou_themes_lies": [
       "Semi-conducteurs et IA (contrôles à l'export)"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "18365d453c033c08",
-    "categorie": "geopolitique",
-    "titre_affiche": "Bezos' Blue Origin valued at roughly $140 billion after closing first outside funding round",
-    "horodatage_utc": "2026-12-07T14:22:47+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/12/07/blue-origin-funding-round-valuation.html",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Actions et technologie. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Actions et technologie"
     ],
     "portee": "influence",
     "nouveaute": true
@@ -106,36 +307,21 @@
     "nouveaute": true
   },
   {
-    "id": "4120c1684d1e2da2",
-    "categorie": "geopolitique",
-    "titre_affiche": "AI encryption warnings prompt ‘panic and confusion’ in corporate America",
-    "horodatage_utc": "2026-12-07T13:00:08+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/28094d29-b65b-4a39-8c40-30ad0b4390ce?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Cyberattaques sur infrastructures et plateformes. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Cyberattaques sur infrastructures et plateformes"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
     "id": "7688f4a050c3c9b0",
     "categorie": "geopolitique",
     "titre_affiche": "Tech trade volatility: Nvidia falls, bitcoin bounces after nearing three-year low",
     "horodatage_utc": "2026-12-07T11:38:17+00:00",
     "source_nom": "CNBC Technology",
     "url_source": "https://www.cnbc.com/2026/12/07/tech-trade-volatility-nvidia-falls-bitcoin-bounces-after-nearing-three-year-low.html",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Crypto-actifs, Actions et technologie, Banques, crédit et appétit pour le risque. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Crypto-actifs",
       "Actions et technologie",
       "Banques, crédit et appétit pour le risque"
     ],
     "portee": "actif_direct",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "3deb33d3f06456d8",
@@ -180,7 +366,7 @@
       "Crypto-actifs"
     ],
     "portee": "actif_direct",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "efcdbc3ab8993f18",
@@ -195,7 +381,7 @@
       "Taux et obligations"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "d1a453b930858362",
@@ -1641,187 +1827,5 @@
     ],
     "portee": "influence",
     "nouveaute": false
-  },
-  {
-    "id": "4babaca108d2346b",
-    "categorie": "geopolitique",
-    "titre_affiche": "Explosion at Russia’s secretive nuclear weapons centre kills five",
-    "horodatage_utc": "2026-12-04T12:05:01+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/6629b2a3-b696-4435-a61c-5ac3d256dca1?syn-25a6b1a6=1",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Russie - Ukraine"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "9bf0edbde973db8f",
-    "categorie": "geopolitique",
-    "titre_affiche": "The humbling of Jensen Huang",
-    "horodatage_utc": "2026-12-04T11:00:31+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/85e78bb6-9e5e-4acf-a0c2-1290c81d1c46?syn-25a6b1a6=1",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Actions et technologie"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "b7a3568e0a6b0e6d",
-    "categorie": "geopolitique",
-    "titre_affiche": "Wall Street set to open lower after new AI fears spook investors",
-    "horodatage_utc": "2026-12-04T08:18:53+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Actions et technologie. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Actions et technologie"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "c70883eb06f8f25b",
-    "categorie": "geopolitique",
-    "titre_affiche": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
-    "horodatage_utc": "2026-12-04T08:15:00+00:00",
-    "source_nom": "BCE - communiques",
-    "url_source": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Politique monétaire (Fed, BCE)"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "5e527d56364411e0",
-    "categorie": "geopolitique",
-    "titre_affiche": "Anthropic to join Nasdaq 100 in December",
-    "horodatage_utc": "2026-12-04T08:03:12+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/70191d93-55a9-415c-98a0-b0791749739d",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Actions et technologie. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Actions et technologie"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "098d41aad8fed534",
-    "categorie": "geopolitique",
-    "titre_affiche": "Anthropic to join Nasdaq 100 on December 21",
-    "horodatage_utc": "2026-12-04T08:03:12+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/70191d93-55a9-415c-98a0-b0791749739d",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Actions et technologie"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "478a26ed7e648805",
-    "categorie": "geopolitique",
-    "titre_affiche": "AI, quantum computing and encryption security explained",
-    "horodatage_utc": "2026-12-04T07:19:31+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/12/03/ai-quantum-encryption-security.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Informatique quantique"
-    ],
-    "portee": "actif_direct",
-    "nouveaute": false
-  },
-  {
-    "id": "db89e66942977900",
-    "categorie": "geopolitique",
-    "titre_affiche": "Gold has taken a turn for the weird",
-    "horodatage_utc": "2026-12-04T05:00:13+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/35452605-d1f0-4e60-893a-374b4399c4b7?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Or et métaux précieux, Taux et obligations. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Or et métaux précieux",
-      "Taux et obligations"
-    ],
-    "portee": "actif_direct",
-    "nouveaute": true
-  },
-  {
-    "id": "6798704100c76ebd",
-    "categorie": "geopolitique",
-    "titre_affiche": "Anthropic to join Nasdaq-100 Index under fast-entry rules for newly listed companies",
-    "horodatage_utc": "2026-12-04T01:49:17+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Actions et technologie"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "221f768f450752b9",
-    "categorie": "geopolitique",
-    "titre_affiche": "Six crucial moments from Nvidia chief Huang’s Senate testimony",
-    "horodatage_utc": "2026-12-04T01:02:35+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/1a0de6c1-1796-4b4a-b803-87d56a705c49?syn-25a6b1a6=1",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Actions et technologie"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "6b4586544dc22740",
-    "categorie": "geopolitique",
-    "titre_affiche": "Amazon’s open-weight AI debut, Nvidia’s Nemotron update mark U.S. bid to attract developers",
-    "horodatage_utc": "2026-12-03T23:53:46+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/12/04/aws-nvidia-open-weight-ai.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Actions et technologie"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "cadbbf47f1b69ed4",
-    "categorie": "geopolitique",
-    "titre_affiche": "AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake'",
-    "horodatage_utc": "2026-12-03T23:47:56+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Informatique quantique",
-      "Cyberattaques sur infrastructures et plateformes"
-    ],
-    "portee": "actif_direct",
-    "nouveaute": true
   }
 ]
