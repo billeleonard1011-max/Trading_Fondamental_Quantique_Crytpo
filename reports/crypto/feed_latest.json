@@ -1,19 +1,64 @@
 [
   {
+    "id": "de8a17aa85f40d2f",
+    "categorie": "crypto",
+    "titre_affiche": "Strategy says Bitcoin quantum upgrade could take until mid-2027 as dormant coins pose challenge: Mizuho",
+    "horodatage_utc": "2026-12-08T22:16:53+00:00",
+    "source_nom": "The Block",
+    "url_source": "https://www.theblock.co/news/markets/2026-12-08-strategy-bitcoin-quantum-upgrade-migration-2027-mizuho-451618",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par The Block. Elle mentionne : BTC. Le cours de BTC varie de 0.60492 % sur les dernières 24 heures.",
+    "tickers_ou_themes_lies": [
+      "BTC"
+    ],
+    "portee": "actif_direct",
+    "nouveaute": true
+  },
+  {
+    "id": "65340149bd8ad0f9",
+    "categorie": "crypto",
+    "titre_affiche": "Solana on track to ‘smash’ its post-quantum security deadlines, Anza CEO says",
+    "horodatage_utc": "2026-12-08T18:56:21+00:00",
+    "source_nom": "The Block",
+    "url_source": "https://www.theblock.co/news/ecosystems/2026-12-08-solana-track-smash-post-quantum-security-deadlines-anza-ceo-says-451564",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par The Block. Elle mentionne : SOL. Le cours de SOL varie de 3.38221 % sur les dernières 24 heures.",
+    "tickers_ou_themes_lies": [
+      "SOL"
+    ],
+    "portee": "actif_direct",
+    "nouveaute": true
+  },
+  {
+    "id": "0cbe4dcf38dbb01d",
+    "categorie": "crypto",
+    "titre_affiche": "Solana-based prediction markets platform Proto raises $5 million to offer up to 10x leverage",
+    "horodatage_utc": "2026-12-08T18:09:18+00:00",
+    "source_nom": "The Block",
+    "url_source": "https://www.theblock.co/news/deals/2026-12-08-solana-prediction-markets-platform-proto-10x-leverage-funding-451576",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par The Block. Elle mentionne : SOL. Le cours de SOL varie de 3.38221 % sur les dernières 24 heures.",
+    "tickers_ou_themes_lies": [
+      "SOL"
+    ],
+    "portee": "actif_direct",
+    "nouveaute": true
+  },
+  {
     "id": "f7197900597c331d",
     "categorie": "crypto",
     "titre_affiche": "Ethena to lend USDT against bitcoin, ether and gold as Tether plans investment",
     "horodatage_utc": "2026-12-08T14:43:16+00:00",
     "source_nom": "The Block",
     "url_source": "https://www.theblock.co/news/business/2026-12-08-ethena-to-lend-usdt-against-bitcoin-ether-and-gold-as-tether-plans-investment-451491",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par The Block. Elle mentionne : BTC, ETH. Le cours de BTC varie de 0.60492 % sur les dernières 24 heures.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "BTC",
       "ETH"
     ],
     "portee": "actif_direct",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "0e22a2186f6afda8",
@@ -22,13 +67,13 @@
     "horodatage_utc": "2026-12-08T13:10:21+00:00",
     "source_nom": "The Block",
     "url_source": "https://www.theblock.co/news/markets/2026-12-08-analysts-split-on-bitcoin-outlook-as-year-end-rally-hopes-meet-warnings-of-further-losses-451245",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par The Block. Elle mentionne : BTC. Le cours de BTC varie de 0.60492 % sur les dernières 24 heures.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "BTC"
     ],
     "portee": "actif_direct",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "ccf983abb44bede1",
@@ -37,13 +82,13 @@
     "horodatage_utc": "2026-12-08T10:31:52+00:00",
     "source_nom": "The Block",
     "url_source": "https://www.theblock.co/news/business/2026-12-08-ionic-digital-sells-entire-bitcoin-treasury-for-175-million-to-fund-ai-expansion-451236",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par The Block. Elle mentionne : BTC. Le cours de BTC varie de 0.60492 % sur les dernières 24 heures.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "BTC"
     ],
     "portee": "actif_direct",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "8d7210fead6f1d5c",
@@ -52,13 +97,13 @@
     "horodatage_utc": "2026-12-08T07:38:25+00:00",
     "source_nom": "The Block",
     "url_source": "https://www.theblock.co/news/web3/2026-12-08-bitcoin-og-miner-pauses-transfers-after-moving-879-million-451216",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par The Block. Elle mentionne : BTC. Le cours de BTC varie de 0.60492 % sur les dernières 24 heures.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "BTC"
     ],
     "portee": "actif_direct",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "b8a3328af3005198",
@@ -67,13 +112,13 @@
     "horodatage_utc": "2026-12-08T05:40:00+00:00",
     "source_nom": "The Block",
     "url_source": "https://www.theblock.co/newsletters/the-daily/2026-12-08-musk-says-bitcoin-holders-neednt-panic-over-quantum-threats-blackrock-and-others-back-bitcoins-security-push-and-more-451174",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par The Block. Elle mentionne : BTC. Le cours de BTC varie de 0.60492 % sur les dernières 24 heures.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "BTC"
     ],
     "portee": "actif_direct",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "a89995c19856e76d",
@@ -1756,51 +1801,6 @@
     "analyse_interne": "Actualité relayée par GDELT/econotimes.com. Elle mentionne : SOL. Le cours de SOL varie de 3.38221 % sur les dernières 24 heures.",
     "tickers_ou_themes_lies": [
       "SOL"
-    ],
-    "portee": "actif_direct",
-    "nouveaute": true
-  },
-  {
-    "id": "8dd68ed074b7e566",
-    "categorie": "crypto",
-    "titre_affiche": "Bitcoin drops to $59,000 as AI rebound lifts Asian stocks",
-    "horodatage_utc": "2026-11-30T04:15:23+00:00",
-    "source_nom": "CoinDesk",
-    "url_source": "https://www.coindesk.com/markets/2026/11/30/bitcoin-climbs-back-above-usd60-000-as-ai-rebound-lifts-asian-stocks",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "BTC"
-    ],
-    "portee": "actif_direct",
-    "nouveaute": false
-  },
-  {
-    "id": "1b226fdb99d69b80",
-    "categorie": "crypto",
-    "titre_affiche": "Bitcoin durchbricht Wintermutes Warnmarken – droht der Absturz auf 50 000 Dollar ?",
-    "horodatage_utc": "2026-11-30T03:30:00+00:00",
-    "source_nom": "GDELT/finanzen.ch",
-    "url_source": "https://www.finanzen.ch/nachrichten/devisen/bitcoin-durchbricht-wintermutes-warnmarken-droht-der-absturz-auf-50000-dollar-1036804617",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par GDELT/finanzen.ch. Elle mentionne : BTC. Le cours de BTC varie de 0.60492 % sur les dernières 24 heures.",
-    "tickers_ou_themes_lies": [
-      "BTC"
-    ],
-    "portee": "actif_direct",
-    "nouveaute": true
-  },
-  {
-    "id": "8178b679f51bbec9",
-    "categorie": "crypto",
-    "titre_affiche": "2 , 274 Bitcoin ( BTC ) Exits Liquid Network as Bitfinex Receives 1 , 283 BTC",
-    "horodatage_utc": "2026-11-30T02:30:00+00:00",
-    "source_nom": "GDELT/econotimes.com",
-    "url_source": "https://econotimes.com/2-274-Bitcoin-BTC-Exits-Liquid-Network-as-Bitfinex-Receives-1-283-BTC-1781583",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par GDELT/econotimes.com. Elle mentionne : BTC. Le cours de BTC varie de 0.60492 % sur les dernières 24 heures.",
-    "tickers_ou_themes_lies": [
-      "BTC"
     ],
     "portee": "actif_direct",
     "nouveaute": true

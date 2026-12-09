@@ -1,18 +1,63 @@
 [
   {
+    "id": "313be4a2ef7c8983",
+    "categorie": "quantique",
+    "titre_affiche": "QuEra Joins Wellcome Leap’s $40 Million Quantum for Bio 2.0 Programme",
+    "horodatage_utc": "2026-12-08T18:17:22+00:00",
+    "source_nom": "The Quantum Insider",
+    "url_source": "https://thequantuminsider.com/2026/12/08/quera-wellcome-leap-40-million-quantum-for-bio-2-programme/",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par The Quantum Insider. Elle mentionne : QuEra. Aucun mouvement de cours notable n'accompagne cette actualité parmi les valeurs suivies.",
+    "tickers_ou_themes_lies": [
+      "QuEra"
+    ],
+    "portee": "actif_direct",
+    "nouveaute": true
+  },
+  {
+    "id": "39afec2450b38688",
+    "categorie": "quantique",
+    "titre_affiche": "QuEra Releases Open-Source Framework for Quantum Processor Digital Twins",
+    "horodatage_utc": "2026-12-08T17:41:45+00:00",
+    "source_nom": "The Quantum Insider",
+    "url_source": "https://thequantuminsider.com/2026/12/08/quera-open-source-quantum-processor-digital-twins/",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par The Quantum Insider. Elle mentionne : QuEra. Aucun mouvement de cours notable n'accompagne cette actualité parmi les valeurs suivies.",
+    "tickers_ou_themes_lies": [
+      "QuEra"
+    ],
+    "portee": "actif_direct",
+    "nouveaute": true
+  },
+  {
+    "id": "1e2f9106925eba29",
+    "categorie": "quantique",
+    "titre_affiche": "The NSA and OpenAI Just Validated IonQ Biggest Bet , So Im Buying",
+    "horodatage_utc": "2026-12-08T17:15:00+00:00",
+    "source_nom": "GDELT/247wallst.com",
+    "url_source": "https://247wallst.com/investing/2026/12/08/the-nsa-and-openai-just-validated-ionqs-biggest-bet-so-im-buying/",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par GDELT/247wallst.com. Elle mentionne : IONQ. Aucun mouvement de cours notable n'accompagne cette actualité parmi les valeurs suivies.",
+    "tickers_ou_themes_lies": [
+      "IONQ"
+    ],
+    "portee": "actif_direct",
+    "nouveaute": true
+  },
+  {
     "id": "1b187a19b04a44bd",
     "categorie": "quantique",
     "titre_affiche": "Atom Computing Raises $355 Million in Series D Funding at $5.9 Billion Valuation",
     "horodatage_utc": "2026-12-08T13:40:05+00:00",
     "source_nom": "The Quantum Insider",
     "url_source": "https://thequantuminsider.com/2026/12/08/atom-computing-raises-355-million-series-d-5-9-billion-valuation/",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par The Quantum Insider. Elle mentionne : Atom Computing. Aucun mouvement de cours notable n'accompagne cette actualité parmi les valeurs suivies.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Atom Computing"
     ],
     "portee": "actif_direct",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "8b6fc507bc3919c5",
@@ -21,13 +66,13 @@
     "horodatage_utc": "2026-12-08T12:38:41+00:00",
     "source_nom": "The Quantum Insider",
     "url_source": "https://thequantuminsider.com/2026/12/08/d-wave-announces-agreement-to-acquire-davidson-technologies-inc/",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par The Quantum Insider. Elle mentionne : QBTS. Aucun mouvement de cours notable n'accompagne cette actualité parmi les valeurs suivies.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "QBTS"
     ],
     "portee": "actif_direct",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "88b434fc9dc90d0e",
@@ -36,13 +81,13 @@
     "horodatage_utc": "2026-12-08T05:35:48+00:00",
     "source_nom": "Quantum Computing Report",
     "url_source": "https://quantumcomputingreport.com/ionq-and-notch-compute-sign-three-year-agreement-to-deploy-100-qubit-tempo-system-qkd-network-and-optical-clock-in-utah/",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Quantum Computing Report. Elle mentionne : IONQ. Aucun mouvement de cours notable n'accompagne cette actualité parmi les valeurs suivies.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "IONQ"
     ],
     "portee": "actif_direct",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "8b7f0d2d988523f1",
@@ -1760,51 +1805,6 @@
     "analyse_interne": "Actualité relayée par Quantum Computing Report. Elle mentionne : Xanadu. Aucun mouvement de cours notable n'accompagne cette actualité parmi les valeurs suivies.",
     "tickers_ou_themes_lies": [
       "Xanadu"
-    ],
-    "portee": "actif_direct",
-    "nouveaute": true
-  },
-  {
-    "id": "d8681983d438e5ce",
-    "categorie": "quantique",
-    "titre_affiche": "IBM Plans 1,040-Qubit Quantum System with Next-Generation Nighthawk Processors",
-    "horodatage_utc": "2026-11-11T14:03:23+00:00",
-    "source_nom": "The Quantum Insider",
-    "url_source": "https://thequantuminsider.com/2026/11/11/ibm-nighthawk-r3-processor-520-programmable-qubits/",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "IBM"
-    ],
-    "portee": "actif_direct",
-    "nouveaute": false
-  },
-  {
-    "id": "512400b2546f157b",
-    "categorie": "quantique",
-    "titre_affiche": "Rigetti Reports Q3 2026 Results and Updates Quantum Computing Roadmap",
-    "horodatage_utc": "2026-11-11T09:30:09+00:00",
-    "source_nom": "The Quantum Insider",
-    "url_source": "https://thequantuminsider.com/2026/11/11/rigetti-q3-2026-results-quantum-computing-roadmap/",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "RGTI"
-    ],
-    "portee": "actif_direct",
-    "nouveaute": false
-  },
-  {
-    "id": "954b0aef6e141969",
-    "categorie": "quantique",
-    "titre_affiche": "Rigetti Computing , Inc . Q3 Loss Drops",
-    "horodatage_utc": "2026-11-11T05:00:00+00:00",
-    "source_nom": "GDELT/finanzen.ch",
-    "url_source": "https://www.finanzen.ch/nachrichten/aktien/rigetti-computing-inc-q3-loss-drops-1036745735",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par GDELT/finanzen.ch. Elle mentionne : RGTI. Aucun mouvement de cours notable n'accompagne cette actualité parmi les valeurs suivies.",
-    "tickers_ou_themes_lies": [
-      "RGTI"
     ],
     "portee": "actif_direct",
     "nouveaute": true
