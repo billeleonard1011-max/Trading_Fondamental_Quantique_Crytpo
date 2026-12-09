@@ -1,11 +1,26 @@
 [
   {
-    "id": "de8a17aa85f40d2f",
+    "id": "348273dc24cbde1f",
     "categorie": "crypto",
-    "titre_affiche": "Strategy says Bitcoin quantum upgrade could take until mid-2027 as dormant coins pose challenge: Mizuho",
-    "horodatage_utc": "2026-12-08T22:16:53+00:00",
+    "titre_affiche": "Ethereum Foundation and Bitmine back DC policy group as quantum fears put Ethereum in ‘war mode’",
+    "horodatage_utc": "2026-12-09T14:00:00+00:00",
     "source_nom": "The Block",
-    "url_source": "https://www.theblock.co/news/markets/2026-12-08-strategy-bitcoin-quantum-upgrade-migration-2027-mizuho-451618",
+    "url_source": "https://www.theblock.co/news/ecosystems/2026-12-09-ethereum-foundation-bitmine-fund-decentralization-research-center-2027-451585",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par The Block. Elle mentionne : ETH. Le cours de ETH varie de 2.65315 % sur les dernières 24 heures.",
+    "tickers_ou_themes_lies": [
+      "ETH"
+    ],
+    "portee": "actif_direct",
+    "nouveaute": true
+  },
+  {
+    "id": "91d55ea28233e93c",
+    "categorie": "crypto",
+    "titre_affiche": "Bitcoin likely hit cycle low in last week’s selloff, K33 says, as price rebounds toward $50,000 ahead of Fed decision",
+    "horodatage_utc": "2026-12-09T13:45:02+00:00",
+    "source_nom": "The Block",
+    "url_source": "https://www.theblock.co/news/markets/2026-12-09-bitcoin-likely-hit-cycle-low-in-last-weeks-selloff-k33-says-as-price-rebounds-toward-50000-ahead-of-fed-decision-452605",
     "a_une_analyse_interne": true,
     "analyse_interne": "Actualité relayée par The Block. Elle mentionne : BTC. Le cours de BTC varie de 0.60492 % sur les dernières 24 heures.",
     "tickers_ou_themes_lies": [
@@ -15,19 +30,94 @@
     "nouveaute": true
   },
   {
+    "id": "fd10c0e4510e3374",
+    "categorie": "crypto",
+    "titre_affiche": "Spot bitcoin ETFs scoop up $418 million in biggest daily inflow in over a month",
+    "horodatage_utc": "2026-12-09T09:16:31+00:00",
+    "source_nom": "The Block",
+    "url_source": "https://www.theblock.co/news/markets/2026-12-09-spot-bitcoin-etfs-418-million-inflow-452566",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par The Block. Elle mentionne : BTC. Le cours de BTC varie de 0.60492 % sur les dernières 24 heures.",
+    "tickers_ou_themes_lies": [
+      "BTC"
+    ],
+    "portee": "actif_direct",
+    "nouveaute": true
+  },
+  {
+    "id": "9f90c10c137b88af",
+    "categorie": "crypto",
+    "titre_affiche": "Stanford’s David Tse says new encryption scheme could let Bitcoin enforce complex rules without soft forks",
+    "horodatage_utc": "2026-12-09T09:01:05+00:00",
+    "source_nom": "The Block",
+    "url_source": "https://www.theblock.co/news/ecosystems/2026-12-09-david-tse-bitcoin-encryption-scheme-praxis-452558",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par The Block. Elle mentionne : BTC. Le cours de BTC varie de 0.60492 % sur les dernières 24 heures.",
+    "tickers_ou_themes_lies": [
+      "BTC"
+    ],
+    "portee": "actif_direct",
+    "nouveaute": true
+  },
+  {
+    "id": "74986b7f99addbb4",
+    "categorie": "crypto",
+    "titre_affiche": "Anthropic bars Claude from cryptography-breaking work, Bitcoin developers outline post-quantum plan, and more",
+    "horodatage_utc": "2026-12-09T05:25:00+00:00",
+    "source_nom": "The Block",
+    "url_source": "https://www.theblock.co/newsletters/the-daily/2026-12-09-anthropic-claude-cryptography-bitcoin-developers-outline-post-quantum-plan-more-crypto-news-451620",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par The Block. Elle mentionne : BTC. Le cours de BTC varie de 0.60492 % sur les dernières 24 heures.",
+    "tickers_ou_themes_lies": [
+      "BTC"
+    ],
+    "portee": "actif_direct",
+    "nouveaute": true
+  },
+  {
+    "id": "2172b6cbf720e796",
+    "categorie": "crypto",
+    "titre_affiche": "GameStop empties bitcoin treasury, selling 3,858 BTC at $85,200 per coin",
+    "horodatage_utc": "2026-12-09T04:14:28+00:00",
+    "source_nom": "The Block",
+    "url_source": "https://www.theblock.co/news/business/2026-12-08-gamestop-exits-bitcoin-treasury-452545",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par The Block. Elle mentionne : BTC. Le cours de BTC varie de 0.60492 % sur les dernières 24 heures.",
+    "tickers_ou_themes_lies": [
+      "BTC"
+    ],
+    "portee": "actif_direct",
+    "nouveaute": true
+  },
+  {
+    "id": "de8a17aa85f40d2f",
+    "categorie": "crypto",
+    "titre_affiche": "Strategy says Bitcoin quantum upgrade could take until mid-2027 as dormant coins pose challenge: Mizuho",
+    "horodatage_utc": "2026-12-08T22:16:53+00:00",
+    "source_nom": "The Block",
+    "url_source": "https://www.theblock.co/news/markets/2026-12-08-strategy-bitcoin-quantum-upgrade-migration-2027-mizuho-451618",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "BTC"
+    ],
+    "portee": "actif_direct",
+    "nouveaute": false
+  },
+  {
     "id": "65340149bd8ad0f9",
     "categorie": "crypto",
     "titre_affiche": "Solana on track to ‘smash’ its post-quantum security deadlines, Anza CEO says",
     "horodatage_utc": "2026-12-08T18:56:21+00:00",
     "source_nom": "The Block",
     "url_source": "https://www.theblock.co/news/ecosystems/2026-12-08-solana-track-smash-post-quantum-security-deadlines-anza-ceo-says-451564",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par The Block. Elle mentionne : SOL. Le cours de SOL varie de 3.38221 % sur les dernières 24 heures.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "SOL"
     ],
     "portee": "actif_direct",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "0cbe4dcf38dbb01d",
@@ -36,13 +126,13 @@
     "horodatage_utc": "2026-12-08T18:09:18+00:00",
     "source_nom": "The Block",
     "url_source": "https://www.theblock.co/news/deals/2026-12-08-solana-prediction-markets-platform-proto-10x-leverage-funding-451576",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par The Block. Elle mentionne : SOL. Le cours de SOL varie de 3.38221 % sur les dernières 24 heures.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "SOL"
     ],
     "portee": "actif_direct",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "f7197900597c331d",
@@ -1711,96 +1801,6 @@
     "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "BTC"
-    ],
-    "portee": "actif_direct",
-    "nouveaute": true
-  },
-  {
-    "id": "d7a7a869a27547b0",
-    "categorie": "crypto",
-    "titre_affiche": "Strategy’s MSCI index exit may weigh on bitcoin’s price",
-    "horodatage_utc": "2026-11-30T12:37:47+00:00",
-    "source_nom": "CoinDesk",
-    "url_source": "https://www.coindesk.com/daybook-us/2026/11/30/strategy-s-msci-index-exit-may-weigh-on-bitcoin-s-price",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "BTC"
-    ],
-    "portee": "actif_direct",
-    "nouveaute": true
-  },
-  {
-    "id": "8f93bd672a6fe98d",
-    "categorie": "crypto",
-    "titre_affiche": "Live updates: Bitcoin closes out November near the lows, losing nearly 25%",
-    "horodatage_utc": "2026-11-30T12:10:44+00:00",
-    "source_nom": "CoinDesk",
-    "url_source": "https://www.coindesk.com/tech/2026/11/30/live-news-tech-futures-rise-premarket-as-bitcoin-holds-near-usd59-000",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "BTC"
-    ],
-    "portee": "actif_direct",
-    "nouveaute": true
-  },
-  {
-    "id": "a8daf3bc4b5e1aae",
-    "categorie": "crypto",
-    "titre_affiche": "Bitcoin on course to close worst month since June 2022",
-    "horodatage_utc": "2026-11-30T11:30:00+00:00",
-    "source_nom": "CoinDesk",
-    "url_source": "https://www.coindesk.com/markets/2026/11/30/bitcoin-set-for-november-drop-as-stocks-rebound-options-traders-turn-to-puts",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "BTC"
-    ],
-    "portee": "actif_direct",
-    "nouveaute": true
-  },
-  {
-    "id": "ae41e423e3deb3b6",
-    "categorie": "crypto",
-    "titre_affiche": "Wie 2022 : Bitcoin droht nach massivem Stablecoin - Abfluss ein weiteres Debakel | wallstreetONLINE",
-    "horodatage_utc": "2026-11-30T06:45:00+00:00",
-    "source_nom": "GDELT/wallstreet-online.de",
-    "url_source": "https://www.wallstreet-online.de/nachricht/21757735-2022-bitcoin-droht-massivem-stablecoin-abfluss-debakel",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par GDELT/wallstreet-online.de. Elle mentionne : BTC. Le cours de BTC varie de 0.60492 % sur les dernières 24 heures.",
-    "tickers_ou_themes_lies": [
-      "BTC"
-    ],
-    "portee": "actif_direct",
-    "nouveaute": true
-  },
-  {
-    "id": "12c4c55df65863de",
-    "categorie": "crypto",
-    "titre_affiche": "U . S . Spot Ether ( ETH ) ETFs Extend Outflow Streak to Nine Sessions",
-    "horodatage_utc": "2026-11-30T05:45:00+00:00",
-    "source_nom": "GDELT/econotimes.com",
-    "url_source": "https://econotimes.com/U-S-Spot-Ether-ETH-ETFs-Extend-Outflow-Streak-to-Nine-Sessions-1781614",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par GDELT/econotimes.com. Elle mentionne : ETH. Le cours de ETH varie de 2.65315 % sur les dernières 24 heures.",
-    "tickers_ou_themes_lies": [
-      "ETH"
-    ],
-    "portee": "actif_direct",
-    "nouveaute": true
-  },
-  {
-    "id": "b38a2d26c2fa2c7a",
-    "categorie": "crypto",
-    "titre_affiche": "Thanksgiving Trading in Solana Tokenized Stocks Totaled About $104 Million",
-    "horodatage_utc": "2026-11-30T05:45:00+00:00",
-    "source_nom": "GDELT/econotimes.com",
-    "url_source": "https://econotimes.com/Thanksgiving-Trading-in-Solana-Tokenized-Stocks-Totaled-About-104-Million-1781607",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par GDELT/econotimes.com. Elle mentionne : SOL. Le cours de SOL varie de 3.38221 % sur les dernières 24 heures.",
-    "tickers_ou_themes_lies": [
-      "SOL"
     ],
     "portee": "actif_direct",
     "nouveaute": true
