@@ -1,18 +1,48 @@
 [
   {
+    "id": "2300a64c25a72ecd",
+    "categorie": "quantique",
+    "titre_affiche": "JPMorganChase and Infleqtion Test Logical Qubits on a Mortgage Pooling Problem",
+    "horodatage_utc": "2026-12-10T17:04:17+00:00",
+    "source_nom": "The Quantum Insider",
+    "url_source": "https://thequantuminsider.com/2026/12/10/jpmorganchase-infleqtion-30-logical-qubits-mortgage-pooling/",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par The Quantum Insider. Elle mentionne : Infleqtion. Aucun mouvement de cours notable n'accompagne cette actualité parmi les valeurs suivies.",
+    "tickers_ou_themes_lies": [
+      "Infleqtion"
+    ],
+    "portee": "actif_direct",
+    "nouveaute": true
+  },
+  {
+    "id": "d297fc56b79a0508",
+    "categorie": "quantique",
+    "titre_affiche": "IBM Projects Annual Revenue Potential of $30 Billion Within a Decade",
+    "horodatage_utc": "2026-12-10T15:46:34+00:00",
+    "source_nom": "The Quantum Insider",
+    "url_source": "https://thequantuminsider.com/2026/12/10/ibm-showcases-scale-of-its-quantum-business-projects-annual-revenue-potential-of-30-billion-within-a-decade/",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par The Quantum Insider. Elle mentionne : IBM. Aucun mouvement de cours notable n'accompagne cette actualité parmi les valeurs suivies.",
+    "tickers_ou_themes_lies": [
+      "IBM"
+    ],
+    "portee": "actif_direct",
+    "nouveaute": true
+  },
+  {
     "id": "fd7c5e72bddf2136",
     "categorie": "quantique",
     "titre_affiche": "ETH Zurich Researchers Compress 2D Quantum Dynamics Circuits Using Pauli Propagation, Achieving 10x Accuracy Gain on Quantinuum H1",
     "horodatage_utc": "2026-12-10T04:15:27+00:00",
     "source_nom": "Quantum Computing Report",
     "url_source": "https://quantumcomputingreport.com/eth-zurich-researchers-compress-2d-quantum-dynamics-circuits-using-pauli-propagation-achieving-10x-accuracy-gain-on-quantinuum-h1/",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Quantum Computing Report. Elle mentionne : Quantinuum. Aucun mouvement de cours notable n'accompagne cette actualité parmi les valeurs suivies.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Quantinuum"
     ],
     "portee": "actif_direct",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "8f478e2ce9895e02",
@@ -1777,36 +1807,6 @@
     "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Atom Computing"
-    ],
-    "portee": "actif_direct",
-    "nouveaute": false
-  },
-  {
-    "id": "85fd3d89d4cbcab7",
-    "categorie": "quantique",
-    "titre_affiche": "Rigetti Computing Integrates Quantum Elements Constellation Platform into Error Correction Pipeline",
-    "horodatage_utc": "2026-11-13T17:00:41+00:00",
-    "source_nom": "Quantum Computing Report",
-    "url_source": "https://quantumcomputingreport.com/rigetti-computing-integrates-quantum-elements-constellation-platform-into-error-correction-pipeline/",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "RGTI"
-    ],
-    "portee": "actif_direct",
-    "nouveaute": false
-  },
-  {
-    "id": "9982b65e8d7f55b0",
-    "categorie": "quantique",
-    "titre_affiche": "Qunova Computing Achieves Chemical Accuracy at 80 Qubits on Iron-Sulfur Cluster Using IBM Quantum System Two and Fugaku",
-    "horodatage_utc": "2026-11-13T03:02:16+00:00",
-    "source_nom": "Quantum Computing Report",
-    "url_source": "https://quantumcomputingreport.com/qunova-computing-achieves-chemical-accuracy-at-80-qubits-on-iron-sulfur-cluster-using-ibm-quantum-system-two-and-fugaku/",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "IBM"
     ],
     "portee": "actif_direct",
     "nouveaute": false
