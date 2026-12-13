@@ -1,5 +1,52 @@
 [
   {
+    "id": "458af534f7306457",
+    "categorie": "geopolitique",
+    "titre_affiche": "‘Listen to Trump, smile, leave’: glitz and low expectations at the Miami G20",
+    "horodatage_utc": "2026-12-13T05:00:17+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/ffe8a0c2-18c3-48aa-bf0d-747102e08cb5?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Sanctions, accords et diplomatie, Élections et politique intérieure. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Sanctions, accords et diplomatie",
+      "Élections et politique intérieure"
+    ],
+    "portee": "contexte",
+    "nouveaute": true
+  },
+  {
+    "id": "37021e4d870d53ea",
+    "categorie": "geopolitique",
+    "titre_affiche": "Kremlin-backed fintech laundered $10bn using Tether",
+    "horodatage_utc": "2026-12-13T05:00:09+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/524aa3d7-77c6-4ad4-b5ca-db953a6f5328?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Russie - Ukraine. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Russie - Ukraine"
+    ],
+    "portee": "actif_direct",
+    "nouveaute": true
+  },
+  {
+    "id": "921b0a58c0659c99",
+    "categorie": "geopolitique",
+    "titre_affiche": "AI boom drives record rise in computer prices",
+    "horodatage_utc": "2026-12-13T05:00:09+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/f94c9738-82b4-4f29-80db-116f5a722e06?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Dollar et devises, Inflation et prix. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Dollar et devises",
+      "Inflation et prix"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
     "id": "a0cacf344d103397",
     "categorie": "geopolitique",
     "titre_affiche": "Trump accuses Zelenskyy of obstructing peace efforts in tense call",
@@ -36,13 +83,13 @@
     "horodatage_utc": "2026-12-12T18:00:01+00:00",
     "source_nom": "CNBC Finance",
     "url_source": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par CNBC Finance. Elle se rattache à : Politique monétaire (Fed, BCE). Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Politique monétaire (Fed, BCE)"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "b31dbbf451130864",
@@ -51,15 +98,15 @@
     "horodatage_utc": "2026-12-12T16:00:01+00:00",
     "source_nom": "CNBC Finance",
     "url_source": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par CNBC Finance. Elle se rattache à : Taux et obligations, Actions et technologie, Banques, crédit et appétit pour le risque. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Taux et obligations",
       "Actions et technologie",
       "Banques, crédit et appétit pour le risque"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "ec2df26637d018a7",
@@ -83,13 +130,13 @@
     "horodatage_utc": "2026-12-12T13:00:01+00:00",
     "source_nom": "CNBC Technology",
     "url_source": "https://www.cnbc.com/2026/12/12/amazons-fauna-is-building-robots-for-everyone-its-still-early.html",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Actions et technologie. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Actions et technologie"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "2f4315c811564ac4",
@@ -113,13 +160,13 @@
     "horodatage_utc": "2026-12-12T12:00:01+00:00",
     "source_nom": "CNBC Technology",
     "url_source": "https://www.cnbc.com/2026/12/12/cyberattack-onslaught-has-companies-shuffling-staff-and-racing-to-hire.html",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Cyberattaques sur infrastructures et plateformes. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Cyberattaques sur infrastructures et plateformes"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "87dd455db4adf932",
@@ -1767,51 +1814,6 @@
     "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Iran - États-Unis"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "f9a7b394d62e03a4",
-    "categorie": "geopolitique",
-    "titre_affiche": "Lo señalaron como hijo de un rey británico , sobrevivió a las Invasiones Inglesas y en 1828 armó el primer arbolito de Navidad de Buenos Aires",
-    "horodatage_utc": "2026-12-08T17:15:00+00:00",
-    "source_nom": "GDELT/canal26.com",
-    "url_source": "https://www.canal26.com/historia/2026/12/08/lo-senalaron-como-hijo-de-un-rey-britanico-sobrevivio-a-las-invasiones-inglesas-y-en-1828-armo-el-primer-arbolito-de-navidad-de-buenos-aires/",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Conflits et sécurité"
-    ],
-    "portee": "contexte",
-    "nouveaute": true
-  },
-  {
-    "id": "9fd563700f107902",
-    "categorie": "geopolitique",
-    "titre_affiche": "Trump Says Putin Started Ukraine War – Then Corrects Himself",
-    "horodatage_utc": "2026-12-08T17:15:00+00:00",
-    "source_nom": "GDELT/huffingtonpost.co.uk",
-    "url_source": "https://www.huffingtonpost.co.uk/entry/donald-trump-vladimir-putin-ukraine-war_uk_6b18208de4b0e476b2345c4c",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Russie - Ukraine"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "dcd3368c5101e11b",
-    "categorie": "geopolitique",
-    "titre_affiche": "Russia is targeting London global finance hub , experts say , and it could impact ordinary American citizens",
-    "horodatage_utc": "2026-12-08T17:15:00+00:00",
-    "source_nom": "GDELT/cbsnews.com",
-    "url_source": "https://www.cbsnews.com/news/russia-ukraine-war-target-london-finance-impact-americans/",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Russie - Ukraine"
     ],
     "portee": "influence",
     "nouveaute": true
