@@ -1,18 +1,124 @@
 [
   {
+    "id": "119f723f1b7a1886",
+    "categorie": "geopolitique",
+    "titre_affiche": "Chip-backed AI debt deals surpass $200bn",
+    "horodatage_utc": "2026-12-13T21:00:07+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/f8922b91-410c-4b73-beb6-da307d53bbb7?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Semi-conducteurs et IA (contrôles à l'export). Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Semi-conducteurs et IA (contrôles à l'export)"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "3160633bda6e7138",
+    "categorie": "geopolitique",
+    "titre_affiche": "Serbia steps up security as it seeks cause of arms factory explosions",
+    "horodatage_utc": "2026-12-13T18:29:31+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/5a81f058-c7b0-444c-86d3-c5d6a9ad548a?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Conflits et sécurité. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Conflits et sécurité"
+    ],
+    "portee": "contexte",
+    "nouveaute": true
+  },
+  {
+    "id": "f5034c454f7e145f",
+    "categorie": "geopolitique",
+    "titre_affiche": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
+    "horodatage_utc": "2026-12-13T15:46:31+00:00",
+    "source_nom": "CNBC Technology",
+    "url_source": "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Semi-conducteurs et IA (contrôles à l'export). Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Semi-conducteurs et IA (contrôles à l'export)"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "beb750920103c645",
+    "categorie": "geopolitique",
+    "titre_affiche": "Netanyahu says bid to return to power has ‘only just begun’",
+    "horodatage_utc": "2026-12-13T14:59:10+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/0dc1bd13-0a91-4e5e-9cf3-2a60b8d0ceff?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Israël - Gaza. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Israël - Gaza"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "0e9136157862e5ee",
+    "categorie": "geopolitique",
+    "titre_affiche": "What is neuralese? Why Microsoft is worried about how AI agents communicate",
+    "horodatage_utc": "2026-12-13T14:50:37+00:00",
+    "source_nom": "CNBC Technology",
+    "url_source": "https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Actions et technologie. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Actions et technologie"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "b5293193ef5ccdad",
+    "categorie": "geopolitique",
+    "titre_affiche": "US-China AI dialogue stalled ahead of Xi-Trump meeting in Miami",
+    "horodatage_utc": "2026-12-13T14:00:07+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Semi-conducteurs et IA (contrôles à l'export). Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Semi-conducteurs et IA (contrôles à l'export)"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
     "id": "458af534f7306457",
     "categorie": "geopolitique",
     "titre_affiche": "‘Listen to Trump, smile, leave’: glitz and low expectations at the Miami G20",
     "horodatage_utc": "2026-12-13T05:00:17+00:00",
     "source_nom": "Financial Times",
     "url_source": "https://www.ft.com/content/ffe8a0c2-18c3-48aa-bf0d-747102e08cb5?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Sanctions, accords et diplomatie, Élections et politique intérieure. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Sanctions, accords et diplomatie",
       "Élections et politique intérieure"
     ],
     "portee": "contexte",
+    "nouveaute": false
+  },
+  {
+    "id": "4a8169efc770ea25",
+    "categorie": "geopolitique",
+    "titre_affiche": "Gadi Eisenkot expected to take more ‘strategic’ approach to Iran",
+    "horodatage_utc": "2026-12-13T05:00:17+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/85ddf31e-8496-4bab-ad63-5db2f6920cba?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Israël - Gaza, Iran - États-Unis. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Israël - Gaza",
+      "Iran - États-Unis"
+    ],
+    "portee": "influence",
     "nouveaute": true
   },
   {
@@ -22,13 +128,13 @@
     "horodatage_utc": "2026-12-13T05:00:09+00:00",
     "source_nom": "Financial Times",
     "url_source": "https://www.ft.com/content/524aa3d7-77c6-4ad4-b5ca-db953a6f5328?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Russie - Ukraine. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Russie - Ukraine"
     ],
     "portee": "actif_direct",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "921b0a58c0659c99",
@@ -1708,112 +1814,6 @@
     "tickers_ou_themes_lies": [
       "Actions et technologie",
       "Banques, crédit et appétit pour le risque"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "8210031ea57db4a9",
-    "categorie": "geopolitique",
-    "titre_affiche": "Iran Escalating Attacks on Gulf Tankers : A New Phase in Regional Conflict ?",
-    "horodatage_utc": "2026-12-08T17:15:00+00:00",
-    "source_nom": "GDELT/gulfnews.com",
-    "url_source": "https://gulfnews.com/world/gulf/qatar/could-iran-s-tanker-attacks-draw-gulf-states-into-the-conflict-1.500775396",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Iran - États-Unis"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "a995998ace637761",
-    "categorie": "geopolitique",
-    "titre_affiche": "UAE condemns Iranian attack on Qatar Umm Salal LNG tanker",
-    "horodatage_utc": "2026-12-08T17:15:00+00:00",
-    "source_nom": "GDELT/gulfnews.com",
-    "url_source": "https://gulfnews.com/uae/government/uae-strongly-condemns-iranian-attack-on-qatari-lng-tanker-umm-salal-1.500776003",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Iran - États-Unis"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "4756c95bca986111",
-    "categorie": "geopolitique",
-    "titre_affiche": "Wall Street wobbles under the weight of big technology companies following a two - day sell - off",
-    "horodatage_utc": "2026-12-08T17:15:00+00:00",
-    "source_nom": "GDELT/nvdaily.com",
-    "url_source": "https://www.nvdaily.com/associated_press_national/wall-street-wobbles-under-the-weight-of-big-technology-companies-following-a-two-day-sell/article_53e6a3a3-7e26-5a1e-bf79-ba9b33c6d254.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Actions et technologie",
-      "Banques, crédit et appétit pour le risque"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "5acb1c04ba8b82f3",
-    "categorie": "geopolitique",
-    "titre_affiche": "Greece , Bahrain Establish 20 - Nation Group of Friend for Red Sea Safety",
-    "horodatage_utc": "2026-12-08T17:15:00+00:00",
-    "source_nom": "GDELT/breitbart.com",
-    "url_source": "https://www.breitbart.com/national-security/2026/12/07/greece-and-bahrain-establish-20-nation-group-of-friends-for-red-sea-safety/",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Moyen-Orient (région)"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "d4f4c80c39fefc2a",
-    "categorie": "geopolitique",
-    "titre_affiche": "Chinese experts installed machinery at Iranian factory run by aerospace firm subject to US sanctions , Reuters – Ya Libnan",
-    "horodatage_utc": "2026-12-08T17:15:00+00:00",
-    "source_nom": "GDELT/yalibnan.com",
-    "url_source": "https://yalibnan.com/2026/12/08/chinese-experts-installed-machinery-at-iranian-factory-run-by-aerospace-firm-subject-to-us-sanctions-reuters/",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Iran - États-Unis"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "08daadd2289972d2",
-    "categorie": "geopolitique",
-    "titre_affiche": "UK receives first gas shipment loaded since Iran war",
-    "horodatage_utc": "2026-12-08T17:15:00+00:00",
-    "source_nom": "GDELT/brfm.net",
-    "url_source": "https://www.brfm.net/uk-receives-first-gas-shipment-loaded-since-iran-war/",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Iran - États-Unis"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "dae0149f43348398",
-    "categorie": "geopolitique",
-    "titre_affiche": "Arab News | Chinese experts installed machinery at Iranian factory run by aerospace firm subject to US sanctions : sources",
-    "horodatage_utc": "2026-12-08T17:15:00+00:00",
-    "source_nom": "GDELT/arabnews.com",
-    "url_source": "https://www.arabnews.com/middle-east/chinese-experts-installed-machinery-at-iranian-factory-run-by-aerospace-firm-subject-to-us-sanctions-sources-3015674",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Iran - États-Unis"
     ],
     "portee": "influence",
     "nouveaute": true
