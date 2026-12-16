@@ -1,18 +1,521 @@
 [
   {
-    "id": "943293d6abf9e728",
+    "id": "79b41abdc69a91e3",
     "categorie": "geopolitique",
-    "titre_affiche": "Trade tensions and the tech trade keep investors on the sidelines",
-    "horodatage_utc": "2026-12-15T12:10:42+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/12/15/trade-tensions-and-the-tech-trade-keep-investors-on-the-sidelines.html",
+    "titre_affiche": "Nvidia stock halves from October’s record high",
+    "horodatage_utc": "2026-12-16T05:50:37+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/99631668-7f06-4f27-bd8b-0abb12a5d867?syn-25a6b1a6=1",
     "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Sanctions, accords et diplomatie. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Semi-conducteurs et IA (contrôles à l'export). Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Semi-conducteurs et IA (contrôles à l'export)"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "6208fc649d0aff21",
+    "categorie": "geopolitique",
+    "titre_affiche": "O rețea secretă de informații din Europa perturbă mașinăria de război a lui Putin . Ce este Operațiunea Legoland",
+    "horodatage_utc": "2026-12-16T05:30:00+00:00",
+    "source_nom": "GDELT/digi24.ro",
+    "url_source": "https://www.digi24.ro/stiri/externe/o-retea-secreta-de-informatii-din-europa-perturba-masinaria-de-razboi-a-lui-putin-ce-este-operatiunea-legoland-4081403",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par GDELT/digi24.ro. Elle se rattache à : Élections et politique intérieure. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Élections et politique intérieure"
+    ],
+    "portee": "contexte",
+    "nouveaute": true
+  },
+  {
+    "id": "1607d84711efa73f",
+    "categorie": "geopolitique",
+    "titre_affiche": "Zelenskiy says he would be willing to step down if Russia ends the war",
+    "horodatage_utc": "2026-12-16T05:30:00+00:00",
+    "source_nom": "GDELT/thehindubusinessline.com",
+    "url_source": "https://www.thehindubusinessline.com/news/world/zelenskiy-says-he-would-be-willing-to-step-down-if-russia-ends-the-war/article71820846.ece",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par GDELT/thehindubusinessline.com. Elle se rattache à : Russie - Ukraine. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Russie - Ukraine"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "72c7355039df1b25",
+    "categorie": "geopolitique",
+    "titre_affiche": "Lumea lui Trump la G20 : Putin câștigă , Europa se înarmează , aliații pleacă de lângă America",
+    "horodatage_utc": "2026-12-16T05:30:00+00:00",
+    "source_nom": "GDELT/jurnalul.ro",
+    "url_source": "https://jurnalul.ro/stiri/externe/trump-g20-putin-castiga-europa-inarmeaza-aliati-parasesc-sua-1052222.html",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par GDELT/jurnalul.ro. Elle se rattache à : Sanctions, accords et diplomatie, Élections et politique intérieure. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Sanctions, accords et diplomatie",
+      "Élections et politique intérieure"
+    ],
+    "portee": "contexte",
+    "nouveaute": true
+  },
+  {
+    "id": "238078d8567f31fd",
+    "categorie": "geopolitique",
+    "titre_affiche": "Ukraine - Krieg : Gefangenenaustausch und Weihnachtsruhe : Naht das Kriegsende ?",
+    "horodatage_utc": "2026-12-16T05:30:00+00:00",
+    "source_nom": "GDELT/handelsblatt.com",
+    "url_source": "https://www.handelsblatt.com/politik/international/ukraine-krieg-gefangenenaustausch-und-weihnachtsruhe-naht-das-kriegsende/100278152.html",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par GDELT/handelsblatt.com. Elle se rattache à : Russie - Ukraine. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Russie - Ukraine"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "0274d2ca19196d49",
+    "categorie": "geopolitique",
+    "titre_affiche": "Trump At G20 : Says Putin Wants A Deal , But Zelensky Doesnt ; Zelensky Accuses US Of Helping Putin Save Face",
+    "horodatage_utc": "2026-12-16T05:30:00+00:00",
+    "source_nom": "GDELT/i24news.tv",
+    "url_source": "https://www.i24news.tv/en/news/international/artc-trump-at-g20-says-putin-wants-a-deal-but-zelensky-doesn-t-zelensky-accuses-us-of-helping-putin-save-face",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par GDELT/i24news.tv. Elle se rattache à : Russie - Ukraine. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Russie - Ukraine"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "c60c426e6d65d672",
+    "categorie": "geopolitique",
+    "titre_affiche": "I believe Putin wants peace deal , Zelenskyy doesnt , says Trump",
+    "horodatage_utc": "2026-12-16T05:30:00+00:00",
+    "source_nom": "GDELT/floridastatesman.com",
+    "url_source": "http://www.floridastatesman.com/news/279506608/i-believe-putin-wants-peace-deal-zelenskyy-doesnt-says-trump",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par GDELT/floridastatesman.com. Elle se rattache à : Russie - Ukraine. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Russie - Ukraine"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "e2c185b604ec0023",
+    "categorie": "geopolitique",
+    "titre_affiche": "G20 : Ο Τραμπ απέναντι σε Ευρώπη και Ουκρανία - Τα μηνύματα σε Πούτιν και Σι και η νέα διπλωματία των ΗΠΑ",
+    "horodatage_utc": "2026-12-16T05:30:00+00:00",
+    "source_nom": "GDELT/dnews.gr",
+    "url_source": "https://www.dnews.gr/eidhseis/kosmos/628669/g20-o-tramp-apenanti-se-evropi-kai-oukrania-ta-minymata-se-poytin-kai-si-kai-i-nea-diplomatia-ton-ipa",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par GDELT/dnews.gr. Elle se rattache à : Sanctions, accords et diplomatie. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
     "tickers_ou_themes_lies": [
       "Sanctions, accords et diplomatie"
     ],
     "portee": "contexte",
     "nouveaute": true
+  },
+  {
+    "id": "bd36489df7b75229",
+    "categorie": "geopolitique",
+    "titre_affiche": "Trump says relationship with Putin a positive after united kingdom diplomatic cable leak",
+    "horodatage_utc": "2026-12-16T05:30:00+00:00",
+    "source_nom": "GDELT/cambstimes.co.uk",
+    "url_source": "https://www.cambstimes.co.uk/news/national/26821785.trump-says-relationship-putin-a-positive-uk-diplomatic-cable-leak/",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Sanctions, accords et diplomatie",
+      "Élections et politique intérieure"
+    ],
+    "portee": "contexte",
+    "nouveaute": true
+  },
+  {
+    "id": "425f261afec1d10f",
+    "categorie": "geopolitique",
+    "titre_affiche": "El comedido paso de Carlos Cuerpo por el G - 20 : bromeó con Trump sobre el Mundial , elogió a Melania y se codeó con Dario Amodei",
+    "horodatage_utc": "2026-12-16T05:30:00+00:00",
+    "source_nom": "GDELT/elpais.com",
+    "url_source": "https://elpais.com/internacional/2026-12-15/el-comedido-paso-de-carlos-cuerpo-por-el-g-20-bromeo-con-trump-sobre-el-mundial-elogio-a-melania-y-se-codeo-con-dario-amodei.html",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Élections et politique intérieure"
+    ],
+    "portee": "contexte",
+    "nouveaute": true
+  },
+  {
+    "id": "254d456d808652a9",
+    "categorie": "geopolitique",
+    "titre_affiche": "Patru țări europene vor achiziţiona rachete Patriot de 2 , 4 miliarde de euro printr - un contract atribuit de NATO",
+    "horodatage_utc": "2026-12-16T05:30:00+00:00",
+    "source_nom": "GDELT/digi24.ro",
+    "url_source": "https://www.digi24.ro/stiri/externe/patru-tari-europene-vor-achizitiona-rachete-patriot-de-24-miliarde-de-euro-printr-un-contract-atribuit-de-nato-4081387",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Conflits et sécurité"
+    ],
+    "portee": "contexte",
+    "nouveaute": true
+  },
+  {
+    "id": "097ee8a3afe6e89e",
+    "categorie": "geopolitique",
+    "titre_affiche": "Russia , Ukraine exchange 500 prisoners from each side",
+    "horodatage_utc": "2026-12-16T05:30:00+00:00",
+    "source_nom": "GDELT/standard.net.au",
+    "url_source": "https://www.standard.net.au/story/9410070/russia-ukraine-exchange-500-prisoners-from-each-side/",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Russie - Ukraine"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "a3bb10d619d0cb05",
+    "categorie": "geopolitique",
+    "titre_affiche": "Bivši ruski diplomata upozorava : Putin želi da sa Trampom kroji sudbinu kontinenta , a lideri EU prave opasnu grešku",
+    "horodatage_utc": "2026-12-16T05:30:00+00:00",
+    "source_nom": "GDELT/danas.rs",
+    "url_source": "https://www.danas.rs/svet/putin-tramp-buducnost-evrope-boris-bondarev/",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Élections et politique intérieure"
+    ],
+    "portee": "contexte",
+    "nouveaute": true
+  },
+  {
+    "id": "777a2db027d6062b",
+    "categorie": "geopolitique",
+    "titre_affiche": "Trump Defends Putin Relationship , Urges Zelensky to Act on Conditional Offer",
+    "horodatage_utc": "2026-12-16T05:30:00+00:00",
+    "source_nom": "GDELT/econotimes.com",
+    "url_source": "https://econotimes.com/Trump-Defends-Putin-Relationship-Urges-Zelensky-to-Act-on-Conditional-Offer-1787192",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Russie - Ukraine"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "43025b8cc6bad12e",
+    "categorie": "geopolitique",
+    "titre_affiche": "Trump al G20 | tre tregue natalizie e linvito a Zelensky a farsi da parte",
+    "horodatage_utc": "2026-12-16T05:30:00+00:00",
+    "source_nom": "GDELT/zazoom.it",
+    "url_source": "https://www.zazoom.it/2026-12-16/trump-al-g20-tre-tregue-natalizie-e-linvito-a-zelensky-a-farsi-da-parte/20062478/",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Russie - Ukraine"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "42c584c401dd52ff",
+    "categorie": "geopolitique",
+    "titre_affiche": "Extortion | Inside Trump plan to sell off Cuba oil , land",
+    "horodatage_utc": "2026-12-16T05:30:00+00:00",
+    "source_nom": "GDELT/spokesman.com",
+    "url_source": "https://www.spokesman.com/stories/2026/dec/14/extortion-inside-trumps-plan-to-sell-off-cubas-oil/",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Pétrole et énergie",
+      "Banques, crédit et appétit pour le risque",
+      "Élections et politique intérieure"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "3d6d3d21f3005910",
+    "categorie": "geopolitique",
+    "titre_affiche": "G20 , due ore e mezza di cena a Doral tra Trump e Xi . Nel menù i dazi , i chip e gli equilibri mondiali",
+    "horodatage_utc": "2026-12-16T05:30:00+00:00",
+    "source_nom": "GDELT/affaritaliani.it",
+    "url_source": "https://www.affaritaliani.it/esteri/g20-due-ore-e-mezza-di-cena-a-doral-tra-trump-e-xi-nel-menu-i-dazi-e-gli-equilibri-mondiali.html",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Semi-conducteurs et IA (contrôles à l'export)"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "f4a9bfdf3c2a8322",
+    "categorie": "geopolitique",
+    "titre_affiche": "Investors hunt for bonds poised to benefit from 2027 rate cuts",
+    "horodatage_utc": "2026-12-16T05:00:14+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/0f3f155a-5055-476a-a3db-350149d33a6c?syn-25a6b1a6=1",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Politique monétaire (Fed, BCE)"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "8b459975930c3bda",
+    "categorie": "geopolitique",
+    "titre_affiche": "Xi and Takaichi’s 90-second chat is longest encounter in a year",
+    "horodatage_utc": "2026-12-16T04:21:44+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/331546c7-c924-4aed-a231-062578d433e4?syn-25a6b1a6=1",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Sanctions, accords et diplomatie"
+    ],
+    "portee": "contexte",
+    "nouveaute": true
+  },
+  {
+    "id": "1f3b664df8cea3d3",
+    "categorie": "geopolitique",
+    "titre_affiche": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
+    "horodatage_utc": "2026-12-16T04:13:32+00:00",
+    "source_nom": "CNBC Technology",
+    "url_source": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Actions et technologie"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "dc70206de96b8b8d",
+    "categorie": "geopolitique",
+    "titre_affiche": "‘The pure Trump show’: US rebuffs Ukraine in fractious G20 summit",
+    "horodatage_utc": "2026-12-16T03:31:32+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/a48e3ec1-2ed8-470f-9516-ae628b0fdf6c?syn-25a6b1a6=1",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Russie - Ukraine"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "d2038ab3370d0d93",
+    "categorie": "geopolitique",
+    "titre_affiche": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
+    "horodatage_utc": "2026-12-16T02:54:29+00:00",
+    "source_nom": "CNBC Technology",
+    "url_source": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Actions et technologie",
+      "Élections et politique intérieure"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "3a941c61683ec0b0",
+    "categorie": "geopolitique",
+    "titre_affiche": "Oracle to refund $13.3bn to customers after US tightens AI chip export rules",
+    "horodatage_utc": "2026-12-16T01:34:12+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/00e1b0e3-8b59-4d4b-8d4c-5c09c3a7ee01?syn-25a6b1a6=1",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Semi-conducteurs et IA (contrôles à l'export)"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "d77ac656b2a9a999",
+    "categorie": "geopolitique",
+    "titre_affiche": "OpenAI's Altman, Brockman try to shape DC's AI regulation push",
+    "horodatage_utc": "2026-12-15T23:41:39+00:00",
+    "source_nom": "CNBC Technology",
+    "url_source": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Semi-conducteurs et IA (contrôles à l'export)"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "526a07057e176e23",
+    "categorie": "geopolitique",
+    "titre_affiche": "Nvidia shares fall below $120 mark to lowest close since May 2025",
+    "horodatage_utc": "2026-12-15T23:16:22+00:00",
+    "source_nom": "CNBC Technology",
+    "url_source": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Actions et technologie"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "949eb591d9192623",
+    "categorie": "geopolitique",
+    "titre_affiche": "Tesla gets EU approval for assisted driving system",
+    "horodatage_utc": "2026-12-15T21:10:18+00:00",
+    "source_nom": "CNBC Technology",
+    "url_source": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Actions et technologie"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "5b315a5928b74656",
+    "categorie": "geopolitique",
+    "titre_affiche": "UN readies caretaker secretary-general after election deadlock",
+    "horodatage_utc": "2026-12-15T21:00:50+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/70246e0d-d604-4bed-be41-e77c4bc28509?syn-25a6b1a6=1",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Élections et politique intérieure"
+    ],
+    "portee": "contexte",
+    "nouveaute": true
+  },
+  {
+    "id": "342578b1b9bde35c",
+    "categorie": "geopolitique",
+    "titre_affiche": "New York Fed President Williams points to more rate hikes, cites AI's impact",
+    "horodatage_utc": "2026-12-15T20:34:26+00:00",
+    "source_nom": "CNBC Finance",
+    "url_source": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Politique monétaire (Fed, BCE)"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "5bcc979f77da16b1",
+    "categorie": "geopolitique",
+    "titre_affiche": "Coinbase launches stock perpetual futures for U.S. customers in push toward round-the-clock trading",
+    "horodatage_utc": "2026-12-15T20:25:57+00:00",
+    "source_nom": "CNBC Technology",
+    "url_source": "https://www.cnbc.com/2026/12/15/coinbase-us-stock-perpetual-futures.html",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Crypto-actifs",
+      "Actions et technologie"
+    ],
+    "portee": "actif_direct",
+    "nouveaute": true
+  },
+  {
+    "id": "a11bc42f9da6238e",
+    "categorie": "geopolitique",
+    "titre_affiche": "Prediction markets see a lower likelihood of the S&P 500 ending the year in positive territory",
+    "horodatage_utc": "2026-12-15T19:25:23+00:00",
+    "source_nom": "CNBC Finance",
+    "url_source": "https://www.cnbc.com/2026/12/15/prediction-markets-sp-500-year-end-performance.html",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Actions et technologie"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "c9e0fcea345026b2",
+    "categorie": "geopolitique",
+    "titre_affiche": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
+    "horodatage_utc": "2026-12-15T18:28:58+00:00",
+    "source_nom": "CNBC Technology",
+    "url_source": "https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Conflits et sécurité",
+      "Sanctions, accords et diplomatie",
+      "Élections et politique intérieure"
+    ],
+    "portee": "contexte",
+    "nouveaute": false
+  },
+  {
+    "id": "8309e6af54e53d1c",
+    "categorie": "geopolitique",
+    "titre_affiche": "Saudi Arabia intercepts Houthi missile and drones headed for Riyadh , and other Mideast news",
+    "horodatage_utc": "2026-12-15T15:30:00+00:00",
+    "source_nom": "GDELT/nvdaily.com",
+    "url_source": "https://www.nvdaily.com/associated_press_national/saudi-arabia-intercepts-houthi-missile-and-drones-headed-for-riyadh-and-other-mideast-news/article_aa3baff8-0608-5294-a4dc-2fcf8e3b4793.html",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Moyen-Orient (région)"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "2bbb9aa018b492bb",
+    "categorie": "geopolitique",
+    "titre_affiche": "Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny",
+    "horodatage_utc": "2026-12-15T15:30:00+00:00",
+    "source_nom": "GDELT/wypr.org",
+    "url_source": "https://www.wypr.org/2026-12-15/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Semi-conducteurs et IA (contrôles à l'export)"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "943293d6abf9e728",
+    "categorie": "geopolitique",
+    "titre_affiche": "Trade tensions and the tech trade keep investors on the sidelines",
+    "horodatage_utc": "2026-12-15T14:38:01+00:00",
+    "source_nom": "CNBC Technology",
+    "url_source": "https://www.cnbc.com/2026/12/15/trade-tensions-and-the-tech-trade-keep-investors-on-the-sidelines.html",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Sanctions, accords et diplomatie"
+    ],
+    "portee": "contexte",
+    "nouveaute": false
   },
   {
     "id": "6b69559ac1a38295",
@@ -60,6 +563,36 @@
     "nouveaute": true
   },
   {
+    "id": "946576a5c05f7e29",
+    "categorie": "geopolitique",
+    "titre_affiche": "Ukraine and Russia to hold largest - ever prisoner swap",
+    "horodatage_utc": "2026-12-15T11:45:00+00:00",
+    "source_nom": "GDELT/bendigoadvertiser.com.au",
+    "url_source": "https://www.bendigoadvertiser.com.au/story/9410051/ukraine-and-russia-to-hold-largest-ever-prisoner-swap/",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Russie - Ukraine"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "0082e406cf7c95d4",
+    "categorie": "geopolitique",
+    "titre_affiche": "Rod Stewart , The Darkness , The Lottery Winners added to line - up for Songs Of Freedom Ukraine benefit show",
+    "horodatage_utc": "2026-12-15T11:45:00+00:00",
+    "source_nom": "GDELT/nme.com",
+    "url_source": "https://www.nme.com/news/music/rod-stewart-the-darkness-lottery-winners-songs-of-freedom-ukraine-benefit-show-3978911",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Russie - Ukraine"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
     "id": "b0e0a72bdf47f79b",
     "categorie": "geopolitique",
     "titre_affiche": "Winning streak for US banks fades as threats to lenders’ profits mount",
@@ -73,23 +606,6 @@
       "Banques, crédit et appétit pour le risque"
     ],
     "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "c9e0fcea345026b2",
-    "categorie": "geopolitique",
-    "titre_affiche": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
-    "horodatage_utc": "2026-12-15T11:00:01+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Conflits et sécurité, Sanctions, accords et diplomatie, Élections et politique intérieure. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Conflits et sécurité",
-      "Sanctions, accords et diplomatie",
-      "Élections et politique intérieure"
-    ],
-    "portee": "contexte",
     "nouveaute": true
   },
   {
@@ -1307,518 +1823,6 @@
     "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Israël - Gaza"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "432efa2fb2ee47fc",
-    "categorie": "geopolitique",
-    "titre_affiche": "Gadi Eisenkot wins confidence vote to form new government in Israel",
-    "horodatage_utc": "2026-12-10T21:51:37+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/4c46e87e-b154-4bf3-a4cf-644e8532f421?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Israël - Gaza. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Israël - Gaza"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "5b910864b2bce913",
-    "categorie": "geopolitique",
-    "titre_affiche": "Chip export control bills in peril as House fails to advance defense authorization measure",
-    "horodatage_utc": "2026-12-10T21:36:33+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Semi-conducteurs et IA (contrôles à l'export)"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "ecf78bb7c3df07f3",
-    "categorie": "geopolitique",
-    "titre_affiche": "Who’s who in Eisenkot’s cabinet",
-    "horodatage_utc": "2026-12-10T21:15:28+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/328f5aa4-21a5-4001-85f3-035e7789b348?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Élections et politique intérieure. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Élections et politique intérieure"
-    ],
-    "portee": "contexte",
-    "nouveaute": true
-  },
-  {
-    "id": "d90ba3ae0b5eea7f",
-    "categorie": "geopolitique",
-    "titre_affiche": "Stocks slide and dollar surges after Fed signals further rate rises",
-    "horodatage_utc": "2026-12-10T21:07:25+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Politique monétaire (Fed, BCE). Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Politique monétaire (Fed, BCE)"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "a62315bb07ad53fb",
-    "categorie": "geopolitique",
-    "titre_affiche": "Nasdaq, Cboe accelerate Wall Street’s push into tokenized securities",
-    "horodatage_utc": "2026-12-10T20:59:16+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/12/10/nasdaq-cboe-tokenized-securities.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Actions et technologie"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "390dc969953f7b97",
-    "categorie": "geopolitique",
-    "titre_affiche": "Nvidia proposes renting its chips to foreign customers to limit smuggling",
-    "horodatage_utc": "2026-12-10T20:16:17+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/bf8e3cbe-e96a-4705-a0e2-2f7e47912252?syn-25a6b1a6=1",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Semi-conducteurs et IA (contrôles à l'export)"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "4ef9cc98c23b4d13",
-    "categorie": "geopolitique",
-    "titre_affiche": "Amazon taps Eric Schmidt’s Relativity Space to launch next-gen internet satellites",
-    "horodatage_utc": "2026-12-10T19:45:39+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/12/10/amazon-relativity-space-leo-launches.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Actions et technologie"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "b099ebb69553ea4b",
-    "categorie": "geopolitique",
-    "titre_affiche": "Huang apologises for ‘poor judgment’ in intelligence committee testimony",
-    "horodatage_utc": "2026-12-10T19:16:16+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/3451a8b8-6dba-465f-be51-9821749da0f6?syn-25a6b1a6=1",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Actions et technologie"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "dea20911cf856b22",
-    "categorie": "geopolitique",
-    "titre_affiche": "Why Trump’s targeted tariffs are needed",
-    "horodatage_utc": "2026-12-10T18:49:07+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/693f823b-6b53-4905-92d6-016d60c8206c",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Commerce international (droits de douane)"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "2353bc22616e215e",
-    "categorie": "geopolitique",
-    "titre_affiche": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
-    "horodatage_utc": "2026-12-10T18:28:17+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Actions et technologie"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "1f457029bb9a79c9",
-    "categorie": "geopolitique",
-    "titre_affiche": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
-    "horodatage_utc": "2026-12-10T18:25:01+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Actions et technologie"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "33c40aa5cf1216e7",
-    "categorie": "geopolitique",
-    "titre_affiche": "Affirm wins FDIC approval to establish its own bank as Fed raises interest rates",
-    "horodatage_utc": "2026-12-10T18:22:39+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/12/10/affirm-fdic-bank-approval.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Politique monétaire (Fed, BCE)"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "ea3431dee3504260",
-    "categorie": "geopolitique",
-    "titre_affiche": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
-    "horodatage_utc": "2026-12-10T16:45:00+00:00",
-    "source_nom": "Federal Reserve - communiques",
-    "url_source": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Banques, crédit et appétit pour le risque"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "6528b1b886807db0",
-    "categorie": "geopolitique",
-    "titre_affiche": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
-    "horodatage_utc": "2026-12-10T15:54:28+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Actions et technologie"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "55889607eaab563d",
-    "categorie": "geopolitique",
-    "titre_affiche": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
-    "horodatage_utc": "2026-12-10T15:04:52+00:00",
-    "source_nom": "CNBC Finance",
-    "url_source": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Élections et politique intérieure"
-    ],
-    "portee": "contexte",
-    "nouveaute": false
-  },
-  {
-    "id": "1f43f7c1c5f0b939",
-    "categorie": "geopolitique",
-    "titre_affiche": "Nvidia CEO Huang back in congressional hot seat as China controversy deepens",
-    "horodatage_utc": "2026-12-10T15:00:00+00:00",
-    "source_nom": "GDELT/newschannel5.com",
-    "url_source": "https://www.newschannel5.com/politics/congress/nvidia-ceo-huang-back-in-congressional-hot-seat-as-china-controversy-deepens",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Actions et technologie"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "32545d213b3af4b1",
-    "categorie": "geopolitique",
-    "titre_affiche": "Nvidia CEO Jensen Huang returning to Capitol Hill for House interview",
-    "horodatage_utc": "2026-12-10T15:00:00+00:00",
-    "source_nom": "GDELT/bostonherald.com",
-    "url_source": "https://www.bostonherald.com/2026/12/10/nvidia-jensen-huang-house-intelligence-interview/",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Actions et technologie"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "e082433c17008bd1",
-    "categorie": "geopolitique",
-    "titre_affiche": "How Nvidia has tried to influence congressional regulation",
-    "horodatage_utc": "2026-12-10T15:00:00+00:00",
-    "source_nom": "GDELT/wglt.org",
-    "url_source": "https://www.wglt.org/2026-12-10/how-nvidia-has-tried-to-influence-congressional-regulation",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Actions et technologie"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "7c3e840d80068c9a",
-    "categorie": "geopolitique",
-    "titre_affiche": "Arab News | EU to sanction Iran over supermarket fridge hack",
-    "horodatage_utc": "2026-12-10T15:00:00+00:00",
-    "source_nom": "GDELT/arabnews.com",
-    "url_source": "https://www.arabnews.com/world/eu-to-sanction-iran-over-supermarket-fridge-hack-3015980",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Iran - États-Unis"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "66dc5305798d92ad",
-    "categorie": "geopolitique",
-    "titre_affiche": "Trump keeping close tabs on reaction to Huang as CEO returns to Capitol Hill for another hearing",
-    "horodatage_utc": "2026-12-10T15:00:00+00:00",
-    "source_nom": "GDELT/kten.com",
-    "url_source": "https://www.kten.com/news/politics/trump-keeping-close-tabs-on-reaction-to-huang-as-ceo-returns-to-capitol-hill-for/article_d29721a9-a5ea-5dbc-be78-748b8f001050.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Élections et politique intérieure"
-    ],
-    "portee": "contexte",
-    "nouveaute": true
-  },
-  {
-    "id": "764d50297e0fecce",
-    "categorie": "geopolitique",
-    "titre_affiche": "US stocks fall following latest reminder that inflation remains high",
-    "horodatage_utc": "2026-12-10T15:00:00+00:00",
-    "source_nom": "GDELT/bostonherald.com",
-    "url_source": "https://www.bostonherald.com/2026/12/10/us-markets-fed-rate-hike/",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Inflation et prix"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "c203ccd22560b63e",
-    "categorie": "geopolitique",
-    "titre_affiche": "Mamdani-backed Amazon delivery bill faces vote next week, targeting tech giant’s NYC network",
-    "horodatage_utc": "2026-12-10T13:26:08+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/12/10/amazon-nyc-delivery-protection-act-vote.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Actions et technologie"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "0f83285c4d1d5997",
-    "categorie": "geopolitique",
-    "titre_affiche": "Putin vows to expand Crimea corridor and fortify Kaliningrad",
-    "horodatage_utc": "2026-12-10T12:02:39+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/2aa21dbb-b39a-4cd3-bfa7-e2057910fa5c?syn-25a6b1a6=1",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Russie - Ukraine"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "0ec0b16aac9dd874",
-    "categorie": "geopolitique",
-    "titre_affiche": "The Fed hiked — now all eyes are on CPI",
-    "horodatage_utc": "2026-12-10T11:43:44+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/12/10/briefing-room-fed-rate-hike-cpi-nvidia.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Politique monétaire (Fed, BCE)"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "cdbdf42676f41846",
-    "categorie": "geopolitique",
-    "titre_affiche": "'Machine-speed’ defense: FBI warns hackers can strike in under three hours as AI speeds up attacks",
-    "horodatage_utc": "2026-12-10T06:20:30+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Cyberattaques sur infrastructures et plateformes"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "695010112eff38e3",
-    "categorie": "geopolitique",
-    "titre_affiche": "TSMC’s November sales jump as AI chip demand stays strong",
-    "horodatage_utc": "2026-12-10T05:56:26+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/12/10/tsmcs-trade-surge-november.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Semi-conducteurs et IA (contrôles à l'export)"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "4a8c2c2e0a57673a",
-    "categorie": "geopolitique",
-    "titre_affiche": "How the plan to topple Iran’s regime fell apart",
-    "horodatage_utc": "2026-12-10T05:00:12+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/8e924adc-264f-4338-a0f9-6c60f0df7cd0?syn-25a6b1a6=1",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Israël - Gaza",
-      "Iran - États-Unis"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "506a0cc12c7bc0d0",
-    "categorie": "geopolitique",
-    "titre_affiche": "Jensen Huang was not too big to fail. Neither is the AI trade",
-    "horodatage_utc": "2026-12-10T05:00:12+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/34a873a7-078e-4348-a54e-07b0ddb9ee31?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Actions et technologie. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Actions et technologie"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "eb32ba4bd630135f",
-    "categorie": "geopolitique",
-    "titre_affiche": "Ukraine’s postwar defence to cost up to $900bn",
-    "horodatage_utc": "2026-12-10T05:00:12+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/f353300e-8a62-40d6-9402-aefcf9201a55?syn-25a6b1a6=1",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Russie - Ukraine"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "e5828941ffba6c3a",
-    "categorie": "geopolitique",
-    "titre_affiche": "EU to ensure nobody gets fired by an AI agent",
-    "horodatage_utc": "2026-12-10T05:00:11+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/70a56cf2-6803-4d38-9956-6685c023752e?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Actions et technologie. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Actions et technologie"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "0db19d0e200b0ab0",
-    "categorie": "geopolitique",
-    "titre_affiche": "US stocks set to fall as forecasts show more rate rises to come",
-    "horodatage_utc": "2026-12-10T04:02:55+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Taux et obligations, Actions et technologie. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Taux et obligations",
-      "Actions et technologie"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "db8a1217359105fc",
-    "categorie": "geopolitique",
-    "titre_affiche": "Japan grapples with ‘omni-flation’ after decades of cheap living",
-    "horodatage_utc": "2026-12-10T02:28:17+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/e34be083-8e1f-4c0f-8140-684395cbef8f?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Inflation et prix. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Inflation et prix"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "2e9feced56a7e195",
-    "categorie": "geopolitique",
-    "titre_affiche": "US government shutdown looms as Senate holds out for sweeping funding deal",
-    "horodatage_utc": "2026-12-10T01:12:44+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/f16b0234-29bb-4843-ba09-9f56c5de5822?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Élections et politique intérieure. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Élections et politique intérieure"
-    ],
-    "portee": "contexte",
-    "nouveaute": true
-  },
-  {
-    "id": "56341f05acd6ac19",
-    "categorie": "geopolitique",
-    "titre_affiche": "Nvidia says it was subpoenaed over Megaspeed in delayed financial filing",
-    "horodatage_utc": "2026-12-09T23:56:21+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/041d7b36-cafd-47fc-a019-d8868226479c?syn-25a6b1a6=1",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Semi-conducteurs et IA (contrôles à l'export)"
     ],
     "portee": "influence",
     "nouveaute": true
