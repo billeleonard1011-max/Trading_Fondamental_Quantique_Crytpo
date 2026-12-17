@@ -1,11 +1,11 @@
 [
   {
-    "id": "dd59b326dc481e2a",
+    "id": "a4f6ad6f076bedba",
     "categorie": "crypto",
-    "titre_affiche": "Bitcoin supply exposed to quantum risk drops by 919,000 BTC as coins move: CryptoQuant",
-    "horodatage_utc": "2026-12-16T18:12:13+00:00",
+    "titre_affiche": "BTC holders are reducing their quantum exposure, AI research claims impractical way to break Bitcoin’s cryptography, and more",
+    "horodatage_utc": "2026-12-17T04:35:00+00:00",
     "source_nom": "The Block",
-    "url_source": "https://www.theblock.co/news/macro/2026-12-16-bitcoin-supply-exposed-to-quantum-risk-drops-cryptoquant-455839",
+    "url_source": "https://www.theblock.co/newsletters/the-daily/2026-12-16-btc-holders-reducing-quantum-exposure-ai-research-impractical-break-bitcoin-cryptography-more-crypto-news-455864",
     "a_une_analyse_interne": true,
     "analyse_interne": "Actualité relayée par The Block. Elle mentionne : BTC. Le cours de BTC varie de 0.60492 % sur les dernières 24 heures.",
     "tickers_ou_themes_lies": [
@@ -13,6 +13,21 @@
     ],
     "portee": "actif_direct",
     "nouveaute": true
+  },
+  {
+    "id": "dd59b326dc481e2a",
+    "categorie": "crypto",
+    "titre_affiche": "Bitcoin supply exposed to quantum risk drops by 919,000 BTC as coins move: CryptoQuant",
+    "horodatage_utc": "2026-12-16T18:12:13+00:00",
+    "source_nom": "The Block",
+    "url_source": "https://www.theblock.co/news/macro/2026-12-16-bitcoin-supply-exposed-to-quantum-risk-drops-cryptoquant-455839",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "BTC"
+    ],
+    "portee": "actif_direct",
+    "nouveaute": false
   },
   {
     "id": "67eb4e7e4581d174",
@@ -1786,20 +1801,5 @@
     ],
     "portee": "actif_direct",
     "nouveaute": false
-  },
-  {
-    "id": "6cf4d6c243d3534f",
-    "categorie": "crypto",
-    "titre_affiche": "Bitcoin slid on a cryptography warning that never said which systems were at risk",
-    "horodatage_utc": "2026-12-03T17:03:38+00:00",
-    "source_nom": "CoinDesk",
-    "url_source": "https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "BTC"
-    ],
-    "portee": "actif_direct",
-    "nouveaute": true
   }
 ]

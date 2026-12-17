@@ -1,26 +1,102 @@
 [
   {
-    "id": "8fca58b1bf1bd641",
+    "id": "36f2d4b866c769bb",
     "categorie": "geopolitique",
-    "titre_affiche": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
-    "horodatage_utc": "2026-12-16T23:12:09+00:00",
-    "source_nom": "CNBC Finance",
-    "url_source": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
+    "titre_affiche": "Japan interest rates could climb above 2% next year, economists say",
+    "horodatage_utc": "2026-12-17T03:51:22+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/cb076129-462c-45b9-b0a0-23aa34c68b5c?syn-25a6b1a6=1",
     "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par CNBC Finance. Elle se rattache à : Élections et politique intérieure. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Politique monétaire (Fed, BCE). Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
     "tickers_ou_themes_lies": [
-      "Élections et politique intérieure"
+      "Politique monétaire (Fed, BCE)"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "22187c4dd3dd2185",
+    "categorie": "geopolitique",
+    "titre_affiche": "U.S. and South Korean officials reject claims Washington wanted a piece of Samsung",
+    "horodatage_utc": "2026-12-17T01:34:16+00:00",
+    "source_nom": "CNBC Technology",
+    "url_source": "https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Sanctions, accords et diplomatie. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Sanctions, accords et diplomatie"
     ],
     "portee": "contexte",
     "nouveaute": true
   },
   {
-    "id": "ad79fc7b6aa019cd",
+    "id": "fbc9ffe1dbb92083",
     "categorie": "geopolitique",
-    "titre_affiche": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
-    "horodatage_utc": "2026-12-16T23:11:24+00:00",
+    "titre_affiche": "Microsoft and Amazon join Trump's voluntary AI safety pact",
+    "horodatage_utc": "2026-12-17T01:22:57+00:00",
     "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html",
+    "url_source": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Actions et technologie, Élections et politique intérieure. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Actions et technologie",
+      "Élections et politique intérieure"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "c7641ff02390fbc5",
+    "categorie": "geopolitique",
+    "titre_affiche": "M 4.6 - 58 km ENE of Ossora, Russia",
+    "horodatage_utc": "2026-12-17T00:06:27+00:00",
+    "source_nom": "USGS - seismes 4.5 et plus",
+    "url_source": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6md",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par USGS - seismes 4.5 et plus. Elle se rattache à : Russie - Ukraine. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Russie - Ukraine"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "e0ba8a851a1c6d85",
+    "categorie": "geopolitique",
+    "titre_affiche": "M 4.9 - 55 km ENE of Ossora, Russia",
+    "horodatage_utc": "2026-12-17T00:06:25+00:00",
+    "source_nom": "USGS - seismes 4.5 et plus",
+    "url_source": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6nv",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par USGS - seismes 4.5 et plus. Elle se rattache à : Russie - Ukraine. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Russie - Ukraine"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "8fca58b1bf1bd641",
+    "categorie": "geopolitique",
+    "titre_affiche": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
+    "horodatage_utc": "2026-12-16T23:48:39+00:00",
+    "source_nom": "CNBC Finance",
+    "url_source": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Élections et politique intérieure"
+    ],
+    "portee": "contexte",
+    "nouveaute": false
+  },
+  {
+    "id": "c8eec6fa870954a5",
+    "categorie": "geopolitique",
+    "titre_affiche": "Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan",
+    "horodatage_utc": "2026-12-16T23:18:14+00:00",
+    "source_nom": "CNBC Technology",
+    "url_source": "https://www.cnbc.com/2026/12/16/abbott-cements-legacy-with-tsmcs-22-billion-texas-expansion-plan.html",
     "a_une_analyse_interne": true,
     "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Semi-conducteurs et IA (contrôles à l'export). Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
     "tickers_ou_themes_lies": [
@@ -30,19 +106,34 @@
     "nouveaute": true
   },
   {
+    "id": "ad79fc7b6aa019cd",
+    "categorie": "geopolitique",
+    "titre_affiche": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
+    "horodatage_utc": "2026-12-16T23:11:24+00:00",
+    "source_nom": "CNBC Technology",
+    "url_source": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Semi-conducteurs et IA (contrôles à l'export)"
+    ],
+    "portee": "influence",
+    "nouveaute": false
+  },
+  {
     "id": "b6fbd1364118f3d2",
     "categorie": "geopolitique",
     "titre_affiche": "Uber snaps record losing streak as robotaxi pressure drags on the stock",
     "horodatage_utc": "2026-12-16T22:45:46+00:00",
     "source_nom": "CNBC Technology",
     "url_source": "https://www.cnbc.com/2026/12/16/uber-stock-robotaxi-pressures.html",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Actions et technologie. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Actions et technologie"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "ca81aab99e13e301",
@@ -51,15 +142,15 @@
     "horodatage_utc": "2026-12-16T22:44:02+00:00",
     "source_nom": "CNBC Finance",
     "url_source": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par CNBC Finance. Elle se rattache à : Taux et obligations, Banques, crédit et appétit pour le risque, Cyberattaques sur infrastructures et plateformes. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Taux et obligations",
       "Banques, crédit et appétit pour le risque",
       "Cyberattaques sur infrastructures et plateformes"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "2757f584b98172c3",
@@ -68,13 +159,13 @@
     "horodatage_utc": "2026-12-16T22:11:21+00:00",
     "source_nom": "CNBC Finance",
     "url_source": "https://www.cnbc.com/2026/12/16/charles-schwab-thinkorswim-trading-platform-issue.html",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par CNBC Finance. Elle se rattache à : Cyberattaques sur infrastructures et plateformes. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Cyberattaques sur infrastructures et plateformes"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "526a07057e176e23",
@@ -113,13 +204,13 @@
     "horodatage_utc": "2026-12-16T21:55:51+00:00",
     "source_nom": "Financial Times",
     "url_source": "https://www.ft.com/content/e8ebf4a9-e296-4b8d-a351-bdad5a1823ec?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Élections et politique intérieure. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Élections et politique intérieure"
     ],
     "portee": "contexte",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "2b6b27adc504d120",
@@ -204,13 +295,13 @@
     "horodatage_utc": "2026-12-16T19:06:40+00:00",
     "source_nom": "Financial Times",
     "url_source": "https://www.ft.com/content/37126882-07b0-4905-be2b-3f07de47f34e?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Semi-conducteurs et IA (contrôles à l'export). Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Semi-conducteurs et IA (contrôles à l'export)"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "40c98f52eb56630b",
@@ -240,7 +331,7 @@
       "Russie - Ukraine"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "ceba6531af9693eb",
@@ -1734,96 +1825,6 @@
       "Iran - États-Unis"
     ],
     "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "96ba34ea064d61e5",
-    "categorie": "geopolitique",
-    "titre_affiche": "Amazon’s Fauna wants to build ‘robots for everyone.’ Its humanoids still have a way to go",
-    "horodatage_utc": "2026-12-12T13:00:01+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/12/12/amazons-fauna-is-building-robots-for-everyone-its-still-early.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Actions et technologie"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "2f4315c811564ac4",
-    "categorie": "geopolitique",
-    "titre_affiche": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
-    "horodatage_utc": "2026-12-12T12:06:27+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Cyberattaques sur infrastructures et plateformes"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "51954c61d33e1a24",
-    "categorie": "geopolitique",
-    "titre_affiche": "Cyberattack onslaught has companies shuffling staff and racing to hire",
-    "horodatage_utc": "2026-12-12T12:00:01+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/12/12/cyberattack-onslaught-has-companies-shuffling-staff-and-racing-to-hire.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Cyberattaques sur infrastructures et plateformes"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "87dd455db4adf932",
-    "categorie": "geopolitique",
-    "titre_affiche": "M 4.7 - 16 km NE of Severo-Vostotchnyi Bank, Azerbaijan",
-    "horodatage_utc": "2026-12-12T09:10:10+00:00",
-    "source_nom": "USGS - seismes 4.5 et plus",
-    "url_source": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ta",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par USGS - seismes 4.5 et plus. Elle se rattache à : Banques, crédit et appétit pour le risque. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Banques, crédit et appétit pour le risque"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "469f38d3bf0fcb67",
-    "categorie": "geopolitique",
-    "titre_affiche": "Europe is betting on homegrown energy startups to power its AI ambitions",
-    "horodatage_utc": "2026-12-12T06:00:01+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/12/12/-europe-energy-startups-ai-power-demand.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Transition énergétique"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "120e1258a552c9dc",
-    "categorie": "geopolitique",
-    "titre_affiche": "US Senate averts shutdown by passing short-term funding bill",
-    "horodatage_utc": "2026-12-12T02:26:58+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/279cd337-c20c-4e8b-ba73-6fc95491b07c?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Élections et politique intérieure. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Élections et politique intérieure"
-    ],
-    "portee": "contexte",
     "nouveaute": true
   }
 ]
