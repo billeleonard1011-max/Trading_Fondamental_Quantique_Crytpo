@@ -1,11 +1,57 @@
 [
   {
-    "id": "5a78871cae80dc8c",
+    "id": "92f931ad06a61f60",
     "categorie": "geopolitique",
-    "titre_affiche": "Nasdaq soars as traders pivot back into AI stocks in late-year rally",
-    "horodatage_utc": "2026-12-17T16:57:12+00:00",
+    "titre_affiche": "NYC Council passes delivery bill that targets Amazon’s package network",
+    "horodatage_utc": "2026-12-17T21:23:28+00:00",
+    "source_nom": "CNBC Technology",
+    "url_source": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Actions et technologie. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Actions et technologie"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "54e673c7c6fccb33",
+    "categorie": "geopolitique",
+    "titre_affiche": "Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review",
+    "horodatage_utc": "2026-12-17T21:10:37+00:00",
+    "source_nom": "CNBC Technology",
+    "url_source": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Cyberattaques sur infrastructures et plateformes"
+    ],
+    "portee": "influence",
+    "nouveaute": false
+  },
+  {
+    "id": "f176f6fc127f68a8",
+    "categorie": "geopolitique",
+    "titre_affiche": "Lutnick blames Bessent and other Trump officials over Nvidia scandal",
+    "horodatage_utc": "2026-12-17T20:59:36+00:00",
     "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/ad0b0a5c-df5c-404d-94d9-3af2a0d99584?syn-25a6b1a6=1",
+    "url_source": "https://www.ft.com/content/76c7daff-165c-48a3-9091-5a840f5c0579?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Actions et technologie, Élections et politique intérieure. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Actions et technologie",
+      "Élections et politique intérieure"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "fa3cdca70fb6cf1c",
+    "categorie": "geopolitique",
+    "titre_affiche": "Two top Perella Weinberg rainmakers set to depart for rival Evercore",
+    "horodatage_utc": "2026-12-17T20:39:24+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/df2d51c3-8037-406d-bfb7-0e2219fe1088?syn-25a6b1a6=1",
     "a_une_analyse_interne": true,
     "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Actions et technologie. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
     "tickers_ou_themes_lies": [
@@ -15,50 +61,80 @@
     "nouveaute": true
   },
   {
+    "id": "3abbf2f78d136981",
+    "categorie": "geopolitique",
+    "titre_affiche": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+    "horodatage_utc": "2026-12-17T20:30:00+00:00",
+    "source_nom": "Federal Reserve - communiques",
+    "url_source": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Federal Reserve - communiques. Elle se rattache à : Politique monétaire (Fed, BCE). Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Politique monétaire (Fed, BCE)"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "5a78871cae80dc8c",
+    "categorie": "geopolitique",
+    "titre_affiche": "Nasdaq soars as traders pivot back into AI stocks in late-year rally",
+    "horodatage_utc": "2026-12-17T20:23:54+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/ad0b0a5c-df5c-404d-94d9-3af2a0d99584?syn-25a6b1a6=1",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Actions et technologie"
+    ],
+    "portee": "influence",
+    "nouveaute": false
+  },
+  {
+    "id": "73eaa6ed0464d7c0",
+    "categorie": "geopolitique",
+    "titre_affiche": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+    "horodatage_utc": "2026-12-17T19:40:59+00:00",
+    "source_nom": "CNBC Finance",
+    "url_source": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Commerce international (droits de douane)",
+      "Politique monétaire (Fed, BCE)"
+    ],
+    "portee": "influence",
+    "nouveaute": false
+  },
+  {
+    "id": "178990603c139114",
+    "categorie": "geopolitique",
+    "titre_affiche": "Congress overrides Trump’s Epstein bill veto",
+    "horodatage_utc": "2026-12-17T19:30:26+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/0deb55ce-39e2-401a-a71e-8ff22cd3678c?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Élections et politique intérieure. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Élections et politique intérieure"
+    ],
+    "portee": "contexte",
+    "nouveaute": true
+  },
+  {
     "id": "1dc6b01e71f3b968",
     "categorie": "geopolitique",
     "titre_affiche": "ECB raises interest rates a quarter point to 2.75%",
     "horodatage_utc": "2026-12-17T16:47:17+00:00",
     "source_nom": "Financial Times",
     "url_source": "https://www.ft.com/content/123215b3-f2d6-4384-893d-9215f625a83a?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Politique monétaire (Fed, BCE). Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Politique monétaire (Fed, BCE)"
     ],
     "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "73eaa6ed0464d7c0",
-    "categorie": "geopolitique",
-    "titre_affiche": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
-    "horodatage_utc": "2026-12-17T16:27:31+00:00",
-    "source_nom": "CNBC Finance",
-    "url_source": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par CNBC Finance. Elle se rattache à : Commerce international (droits de douane), Politique monétaire (Fed, BCE). Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Commerce international (droits de douane)",
-      "Politique monétaire (Fed, BCE)"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "54e673c7c6fccb33",
-    "categorie": "geopolitique",
-    "titre_affiche": "Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review",
-    "horodatage_utc": "2026-12-17T16:17:21+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Cyberattaques sur infrastructures et plateformes. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Cyberattaques sur infrastructures et plateformes"
-    ],
-    "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "de069373f9f59713",
@@ -82,13 +158,13 @@
     "horodatage_utc": "2026-12-17T16:00:00+00:00",
     "source_nom": "Federal Reserve - communiques",
     "url_source": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Federal Reserve - communiques. Elle se rattache à : Politique monétaire (Fed, BCE). Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Politique monétaire (Fed, BCE)"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "45bb29567035db77",
@@ -97,12 +173,27 @@
     "horodatage_utc": "2026-12-17T16:00:00+00:00",
     "source_nom": "Federal Reserve - communiques",
     "url_source": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Federal Reserve - communiques. Elle se rattache à : Politique monétaire (Fed, BCE). Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Politique monétaire (Fed, BCE)"
     ],
     "portee": "influence",
+    "nouveaute": false
+  },
+  {
+    "id": "0220ee8fd7f4b58b",
+    "categorie": "geopolitique",
+    "titre_affiche": "Palace seeks assurances over Burnham plan to replace House of Lords",
+    "horodatage_utc": "2026-12-17T15:36:40+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/66596aa5-e3c7-4975-89ef-816f8d5bacee?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Élections et politique intérieure. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Élections et politique intérieure"
+    ],
+    "portee": "contexte",
     "nouveaute": true
   },
   {
@@ -164,12 +255,27 @@
       "Banques, crédit et appétit pour le risque"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "1390aef7475ce86c",
     "categorie": "geopolitique",
     "titre_affiche": "Christine Lagarde, Boris Vujčić: Monetary policy statement",
+    "horodatage_utc": "2026-12-17T14:00:00+00:00",
+    "source_nom": "BCE - communiques",
+    "url_source": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Politique monétaire (Fed, BCE)"
+    ],
+    "portee": "influence",
+    "nouveaute": false
+  },
+  {
+    "id": "c0f6a67870d731a0",
+    "categorie": "geopolitique",
+    "titre_affiche": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
     "horodatage_utc": "2026-12-17T14:00:00+00:00",
     "source_nom": "BCE - communiques",
     "url_source": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
@@ -194,7 +300,7 @@
       "Cyberattaques sur infrastructures et plateformes"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "c8f7b0e26f9885a8",
@@ -209,7 +315,7 @@
       "Élections et politique intérieure"
     ],
     "portee": "contexte",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "d393f410ab36ac74",
@@ -286,7 +392,7 @@
       "Sanctions"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "4c0987bd7f8b8a2e",
@@ -1719,110 +1825,5 @@
     ],
     "portee": "influence",
     "nouveaute": false
-  },
-  {
-    "id": "c2125b3477c4265e",
-    "categorie": "geopolitique",
-    "titre_affiche": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
-    "horodatage_utc": "2026-12-14T14:31:33+00:00",
-    "source_nom": "CNBC Finance",
-    "url_source": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Politique monétaire (Fed, BCE)"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "4b6c39511fe7ad61",
-    "categorie": "geopolitique",
-    "titre_affiche": "AI-powered hacking tools behind recent surge in attacks",
-    "horodatage_utc": "2026-12-14T13:15:53+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/29b48eba-6d9b-4665-bdaa-8bc01fe40808?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Cyberattaques sur infrastructures et plateformes. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Cyberattaques sur infrastructures et plateformes"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "3152fd41c4c651ba",
-    "categorie": "geopolitique",
-    "titre_affiche": "Meta outage disrupts Instagram, Facebook and WhatsApp",
-    "horodatage_utc": "2026-12-14T13:08:19+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Cyberattaques sur infrastructures et plateformes"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "2d42d0d45f8e59ef",
-    "categorie": "geopolitique",
-    "titre_affiche": "How Eisenkot can turn the page on Israel’s Netanyahu era",
-    "horodatage_utc": "2026-12-14T12:59:41+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/02fd7bbc-1f9b-44e2-98cb-f05f175e0c90?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Israël - Gaza. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Israël - Gaza"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "f82f3fa924f12d62",
-    "categorie": "geopolitique",
-    "titre_affiche": "In praise of pointless diplomacy",
-    "horodatage_utc": "2026-12-14T12:52:15+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/89664f1a-4c2b-4f86-afa9-efd787585ddb",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Sanctions, accords et diplomatie"
-    ],
-    "portee": "contexte",
-    "nouveaute": true
-  },
-  {
-    "id": "2f426d52d1d0e718",
-    "categorie": "geopolitique",
-    "titre_affiche": "M 5.7 - 46 km ENE of Ossora, Russia",
-    "horodatage_utc": "2026-12-14T12:46:08+00:00",
-    "source_nom": "USGS - seismes 4.5 et plus",
-    "url_source": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63y",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Russie - Ukraine"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "2acb6c0d006e21b9",
-    "categorie": "geopolitique",
-    "titre_affiche": "Oracle and Anthropic divide the tech trade",
-    "horodatage_utc": "2026-12-14T11:49:05+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/12/14/oracle-anthropic-divide-tech-trade.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Sanctions, accords et diplomatie"
-    ],
-    "portee": "contexte",
-    "nouveaute": true
   }
 ]

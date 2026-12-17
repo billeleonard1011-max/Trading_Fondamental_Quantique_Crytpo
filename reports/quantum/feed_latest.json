@@ -1,5 +1,20 @@
 [
   {
+    "id": "f4a9d063ae7a290b",
+    "categorie": "quantique",
+    "titre_affiche": "Terra Quantum Submits Confidential Form F-4 for $3.5 Billion Business Combination with Axiom Intelligence Acquisition Corp 1",
+    "horodatage_utc": "2026-12-17T19:47:14+00:00",
+    "source_nom": "Quantum Computing Report",
+    "url_source": "https://quantumcomputingreport.com/terra-quantum-submits-confidential-form-f-4-for-3-5-billion-business-combination-with-axiom-intelligence-acquisition-corp-1/",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Quantum Computing Report. Elle mentionne : Intel. Aucun mouvement de cours notable n'accompagne cette actualité parmi les valeurs suivies.",
+    "tickers_ou_themes_lies": [
+      "Intel"
+    ],
+    "portee": "actif_direct",
+    "nouveaute": true
+  },
+  {
     "id": "263acbe85dd87cde",
     "categorie": "quantique",
     "titre_affiche": "Google Selects Seven Research Projects to Explore Quantum Technology’s Role in Biology and Medicine",
@@ -1791,21 +1806,6 @@
     "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "QuEra"
-    ],
-    "portee": "actif_direct",
-    "nouveaute": false
-  },
-  {
-    "id": "914874a7cf053631",
-    "categorie": "quantique",
-    "titre_affiche": "Quandela Expands International Photonic Footprint with Deployment Alliance in Qatar and Foundry MoU in Taiwan",
-    "horodatage_utc": "2026-11-18T17:00:59+00:00",
-    "source_nom": "Quantum Computing Report",
-    "url_source": "https://quantumcomputingreport.com/quandela-expands-international-photonic-footprint-with-deployment-alliance-in-qatar-and-foundry-mou-in-taiwan/",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Quandela"
     ],
     "portee": "actif_direct",
     "nouveaute": false
