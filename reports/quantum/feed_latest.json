@@ -1,18 +1,33 @@
 [
   {
+    "id": "263acbe85dd87cde",
+    "categorie": "quantique",
+    "titre_affiche": "Google Selects Seven Research Projects to Explore Quantum Technology’s Role in Biology and Medicine",
+    "horodatage_utc": "2026-12-17T08:34:50+00:00",
+    "source_nom": "The Quantum Insider",
+    "url_source": "https://thequantuminsider.com/2026/12/17/google-selects-seven-research-projects-to-explore-quantum-technologys-role-in-biology-and-medicine/",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par The Quantum Insider. Elle mentionne : Google. Aucun mouvement de cours notable n'accompagne cette actualité parmi les valeurs suivies.",
+    "tickers_ou_themes_lies": [
+      "Google"
+    ],
+    "portee": "actif_direct",
+    "nouveaute": true
+  },
+  {
     "id": "7581ab174e70a673",
     "categorie": "quantique",
     "titre_affiche": "QuantumCT Enters $15 Million Purchase Agreement for D-Wave Dual-Rail Gate-Model Quantum Computer",
     "horodatage_utc": "2026-12-17T00:12:47+00:00",
     "source_nom": "Quantum Computing Report",
     "url_source": "https://quantumcomputingreport.com/quantumct-enters-15-million-purchase-agreement-for-d-wave-dual-rail-gate-model-quantum-computer/",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Quantum Computing Report. Elle mentionne : QBTS. Aucun mouvement de cours notable n'accompagne cette actualité parmi les valeurs suivies.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "QBTS"
     ],
     "portee": "actif_direct",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "1ae6ea11a4b496b9",
@@ -1791,21 +1806,6 @@
     "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Quandela"
-    ],
-    "portee": "actif_direct",
-    "nouveaute": false
-  },
-  {
-    "id": "651885595ed28fab",
-    "categorie": "quantique",
-    "titre_affiche": "Alice & Bob Accelerates Modular Cat-Qubit Roadmap to 200 Logical Qubits from 3,600 Physical Qubits by 2030",
-    "horodatage_utc": "2026-11-18T16:36:48+00:00",
-    "source_nom": "Quantum Computing Report",
-    "url_source": "https://quantumcomputingreport.com/alice-bob-accelerates-modular-cat-qubit-roadmap-to-200-logical-qubits-from-3600-physical-qubits-by-2030/",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Alice & Bob"
     ],
     "portee": "actif_direct",
     "nouveaute": false
