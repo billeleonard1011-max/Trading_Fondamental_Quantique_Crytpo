@@ -1,11 +1,11 @@
 [
   {
-    "id": "63d17fc1718f739c",
+    "id": "2833dc2b43a75162",
     "categorie": "crypto",
-    "titre_affiche": "JPMorgan says quantum fears turn bitcoin traders ‘extremely bearish’, Justin Drake warns of a more serious cryptographic attack, and more",
-    "horodatage_utc": "2026-12-18T05:40:00+00:00",
+    "titre_affiche": "Four dormant Bitcoin addresses move nearly $92 million in BTC for the first time in over a decade",
+    "horodatage_utc": "2026-12-18T10:42:08+00:00",
     "source_nom": "The Block",
-    "url_source": "https://www.theblock.co/newsletters/the-daily/2026-12-18-jpmorgan-quantum-bitcoin-traders-extremely-bearish-justin-drake-warns-more-serious-cryptographic-attack-crypto-news-456033",
+    "url_source": "https://www.theblock.co/news/markets/2026-12-18-four-dormant-bitcoin-addresses-move-nearly-92-million-in-btc-for-the-first-time-in-over-a-decade-456093",
     "a_une_analyse_interne": true,
     "analyse_interne": "Actualité relayée par The Block. Elle mentionne : BTC. Le cours de BTC varie de 0.60492 % sur les dernières 24 heures.",
     "tickers_ou_themes_lies": [
@@ -15,19 +15,34 @@
     "nouveaute": true
   },
   {
+    "id": "63d17fc1718f739c",
+    "categorie": "crypto",
+    "titre_affiche": "JPMorgan says quantum fears turn bitcoin traders ‘extremely bearish’, Justin Drake warns of a more serious cryptographic attack, and more",
+    "horodatage_utc": "2026-12-18T05:40:00+00:00",
+    "source_nom": "The Block",
+    "url_source": "https://www.theblock.co/newsletters/the-daily/2026-12-18-jpmorgan-quantum-bitcoin-traders-extremely-bearish-justin-drake-warns-more-serious-cryptographic-attack-crypto-news-456033",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "BTC"
+    ],
+    "portee": "actif_direct",
+    "nouveaute": false
+  },
+  {
     "id": "1e19947112be2739",
     "categorie": "crypto",
     "titre_affiche": "Bitcoin developers publish revised ‘Waystone’ quantum upgrade proposal following community pushback",
     "horodatage_utc": "2026-12-18T04:44:13+00:00",
     "source_nom": "The Block",
     "url_source": "https://www.theblock.co/news/ecosystems/2026-12-17-bitcoin-developers-revise-post-quantum-upgrade-proposal-456053",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par The Block. Elle mentionne : BTC. Le cours de BTC varie de 0.60492 % sur les dernières 24 heures.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "BTC"
     ],
     "portee": "actif_direct",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "f12cb2f43e9f6ef6",
@@ -1785,20 +1800,5 @@
     ],
     "portee": "actif_direct",
     "nouveaute": false
-  },
-  {
-    "id": "a18339aa08070b49",
-    "categorie": "crypto",
-    "titre_affiche": "Live updates: Bitcoin holds near multi-year lows as quantum threat remains in focus",
-    "horodatage_utc": "2026-12-04T11:00:12+00:00",
-    "source_nom": "CoinDesk",
-    "url_source": "https://www.coindesk.com/tech/2026/12/04/live-news-bitcoin-tests-usd50-000-as-openai-revenue-report-sparks-global-tech-selloff",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "BTC"
-    ],
-    "portee": "actif_direct",
-    "nouveaute": true
   }
 ]

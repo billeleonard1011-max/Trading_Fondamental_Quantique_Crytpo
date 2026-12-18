@@ -1,5 +1,111 @@
 [
   {
+    "id": "4845ad183d71f7fe",
+    "categorie": "geopolitique",
+    "titre_affiche": "M 7.2 - 78 km E of Shikotan, Russia",
+    "horodatage_utc": "2026-12-18T13:06:39+00:00",
+    "source_nom": "USGS - seismes 4.5 et plus",
+    "url_source": "https://earthquake.usgs.gov/earthquakes/eventpage/attq8rv9",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par USGS - seismes 4.5 et plus. Elle se rattache à : Russie - Ukraine, Matières premières (précieux, cuivre, pétrole). Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Russie - Ukraine",
+      "Matières premières (précieux, cuivre, pétrole)"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "f08ce7afdf719f8f",
+    "categorie": "geopolitique",
+    "titre_affiche": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
+    "horodatage_utc": "2026-12-18T12:46:21+00:00",
+    "source_nom": "CNBC Technology",
+    "url_source": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Semi-conducteurs et IA (contrôles à l'export). Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Semi-conducteurs et IA (contrôles à l'export)"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "79c62a61ec2a069b",
+    "categorie": "geopolitique",
+    "titre_affiche": "Historic aluminium squeeze on the LME drives up costs for manufacturers",
+    "horodatage_utc": "2026-12-18T12:13:35+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/e5a2c7d4-8a83-45f7-9dec-6a2154dd96cc?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Matières premières (précieux, cuivre, pétrole). Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Matières premières (précieux, cuivre, pétrole)"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "cabc40952afd735e",
+    "categorie": "geopolitique",
+    "titre_affiche": "What’s next for Nvidia after Lutnick’s grilling in Congress",
+    "horodatage_utc": "2026-12-18T12:00:01+00:00",
+    "source_nom": "CNBC Technology",
+    "url_source": "https://www.cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Actions et technologie. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Actions et technologie"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "58fab6812abf2591",
+    "categorie": "geopolitique",
+    "titre_affiche": "Micron earnings test tech-fueled stock market rally",
+    "horodatage_utc": "2026-12-18T11:14:04+00:00",
+    "source_nom": "CNBC Technology",
+    "url_source": "https://www.cnbc.com/2026/12/18/micron-earnings-tech-stock-market.html",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Actions et technologie. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Actions et technologie"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "a5824b1eef719b03",
+    "categorie": "geopolitique",
+    "titre_affiche": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
+    "horodatage_utc": "2026-12-18T10:25:10+00:00",
+    "source_nom": "CNBC Technology",
+    "url_source": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Croissance et emploi"
+    ],
+    "portee": "influence",
+    "nouveaute": false
+  },
+  {
+    "id": "6eada171d4875a28",
+    "categorie": "geopolitique",
+    "titre_affiche": "ECB wage tracker at 2.7% in 2027",
+    "horodatage_utc": "2026-12-18T09:00:00+00:00",
+    "source_nom": "BCE - communiques",
+    "url_source": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par BCE - communiques. Elle se rattache à : Politique monétaire (Fed, BCE). Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Politique monétaire (Fed, BCE)"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
     "id": "c5e9e22f4055d664",
     "categorie": "geopolitique",
     "titre_affiche": "Asian stocks post modest gains after big Wall Street jump",
@@ -21,13 +127,13 @@
     "horodatage_utc": "2026-12-18T05:00:52+00:00",
     "source_nom": "CNBC Technology",
     "url_source": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Cyberattaques sur infrastructures et plateformes. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Cyberattaques sur infrastructures et plateformes"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "cd651d4771d16b53",
@@ -66,13 +172,13 @@
     "horodatage_utc": "2026-12-18T04:01:33+00:00",
     "source_nom": "USGS - seismes 4.5 et plus",
     "url_source": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ya",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par USGS - seismes 4.5 et plus. Elle se rattache à : Russie - Ukraine. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Russie - Ukraine"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "9a0b99d6d5536a8f",
@@ -81,27 +187,12 @@
     "horodatage_utc": "2026-12-18T01:30:36+00:00",
     "source_nom": "Financial Times",
     "url_source": "https://www.ft.com/content/21a741bb-3548-47b0-8753-bcb5710b305b?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Élections et politique intérieure. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Élections et politique intérieure"
     ],
     "portee": "contexte",
-    "nouveaute": true
-  },
-  {
-    "id": "a5824b1eef719b03",
-    "categorie": "geopolitique",
-    "titre_affiche": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
-    "horodatage_utc": "2026-12-17T23:21:06+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Croissance et emploi"
-    ],
-    "portee": "influence",
     "nouveaute": false
   },
   {
@@ -1729,96 +1820,6 @@
     "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Semi-conducteurs et IA (contrôles à l'export)"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "943293d6abf9e728",
-    "categorie": "geopolitique",
-    "titre_affiche": "Trade tensions and the tech trade keep investors on the sidelines",
-    "horodatage_utc": "2026-12-15T14:38:01+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/12/15/trade-tensions-and-the-tech-trade-keep-investors-on-the-sidelines.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Sanctions, accords et diplomatie"
-    ],
-    "portee": "contexte",
-    "nouveaute": false
-  },
-  {
-    "id": "6b69559ac1a38295",
-    "categorie": "geopolitique",
-    "titre_affiche": "Whoever masters AI phobia will succeed Trump",
-    "horodatage_utc": "2026-12-15T12:03:27+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/2bc5c5c0-c12e-4c1e-934d-6b792bec5f3c?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Élections et politique intérieure. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Élections et politique intérieure"
-    ],
-    "portee": "contexte",
-    "nouveaute": true
-  },
-  {
-    "id": "33e946dfde7a9564",
-    "categorie": "geopolitique",
-    "titre_affiche": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
-    "horodatage_utc": "2026-12-15T11:56:54+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Actions et technologie. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Actions et technologie"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "3b7e23de7b621f22",
-    "categorie": "geopolitique",
-    "titre_affiche": "IMF to approve fresh funding for Ukraine",
-    "horodatage_utc": "2026-12-15T11:49:03+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/3282de62-6bba-4295-81b0-ea9ff4e54ca6?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Russie - Ukraine. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Russie - Ukraine"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "946576a5c05f7e29",
-    "categorie": "geopolitique",
-    "titre_affiche": "Ukraine and Russia to hold largest - ever prisoner swap",
-    "horodatage_utc": "2026-12-15T11:45:00+00:00",
-    "source_nom": "GDELT/bendigoadvertiser.com.au",
-    "url_source": "https://www.bendigoadvertiser.com.au/story/9410051/ukraine-and-russia-to-hold-largest-ever-prisoner-swap/",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Russie - Ukraine"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "0082e406cf7c95d4",
-    "categorie": "geopolitique",
-    "titre_affiche": "Rod Stewart , The Darkness , The Lottery Winners added to line - up for Songs Of Freedom Ukraine benefit show",
-    "horodatage_utc": "2026-12-15T11:45:00+00:00",
-    "source_nom": "GDELT/nme.com",
-    "url_source": "https://www.nme.com/news/music/rod-stewart-the-darkness-lottery-winners-songs-of-freedom-ukraine-benefit-show-3978911",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Russie - Ukraine"
     ],
     "portee": "influence",
     "nouveaute": true
