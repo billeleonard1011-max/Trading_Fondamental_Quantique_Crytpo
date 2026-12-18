@@ -1,18 +1,48 @@
 [
   {
+    "id": "393910ed970557d3",
+    "categorie": "crypto",
+    "titre_affiche": "Ethereum developers dump 20 Hegota proposals to prioritize post-quantum security",
+    "horodatage_utc": "2026-12-18T16:53:55+00:00",
+    "source_nom": "The Block",
+    "url_source": "https://www.theblock.co/news/ecosystems/2026-12-18-ethereum-developers-dump-20-hegota-proposals-prioritize-post-quantum-security-456159",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par The Block. Elle mentionne : ETH. Le cours de ETH varie de 2.65315 % sur les dernières 24 heures.",
+    "tickers_ou_themes_lies": [
+      "ETH"
+    ],
+    "portee": "actif_direct",
+    "nouveaute": true
+  },
+  {
+    "id": "e808ad6e7d61c300",
+    "categorie": "crypto",
+    "titre_affiche": "Bittensor moves validators to post-quantum signatures, can activate emergency switch in under five minutes",
+    "horodatage_utc": "2026-12-18T14:00:00+00:00",
+    "source_nom": "The Block",
+    "url_source": "https://www.theblock.co/news/ecosystems/2026-12-18-bittensor-moves-validators-to-post-quantum-signatures-can-activate-emergency-switch-in-under-five-minutes-456121",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par The Block. Elle mentionne : TAO. Le cours de TAO varie de -0.05245 % sur les dernières 24 heures.",
+    "tickers_ou_themes_lies": [
+      "TAO"
+    ],
+    "portee": "actif_direct",
+    "nouveaute": true
+  },
+  {
     "id": "2833dc2b43a75162",
     "categorie": "crypto",
     "titre_affiche": "Four dormant Bitcoin addresses move nearly $92 million in BTC for the first time in over a decade",
     "horodatage_utc": "2026-12-18T10:42:08+00:00",
     "source_nom": "The Block",
     "url_source": "https://www.theblock.co/news/markets/2026-12-18-four-dormant-bitcoin-addresses-move-nearly-92-million-in-btc-for-the-first-time-in-over-a-decade-456093",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par The Block. Elle mentionne : BTC. Le cours de BTC varie de 0.60492 % sur les dernières 24 heures.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "BTC"
     ],
     "portee": "actif_direct",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "63d17fc1718f739c",
@@ -1763,36 +1793,6 @@
     "horodatage_utc": "2026-12-04T11:55:07+00:00",
     "source_nom": "CoinDesk",
     "url_source": "https://www.coindesk.com/markets/2026/12/04/bitcoin-extends-decline-tests-usd50-000-amid-ai-stock-selloff-quantum-resistant-tokens-rally",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "BTC"
-    ],
-    "portee": "actif_direct",
-    "nouveaute": false
-  },
-  {
-    "id": "f48e9c9416b86978",
-    "categorie": "crypto",
-    "titre_affiche": "Bitcoin ETFs shed $716 million as volume spikes amid ‘largest capitulation day ever’",
-    "horodatage_utc": "2026-12-04T11:31:59+00:00",
-    "source_nom": "The Block",
-    "url_source": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-etfs-shed-716-million-as-volume-spikes-amid-largest-capitulation-day-ever-450147",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "BTC"
-    ],
-    "portee": "actif_direct",
-    "nouveaute": false
-  },
-  {
-    "id": "bea7a31e23cd78c2",
-    "categorie": "crypto",
-    "titre_affiche": "Early bitcoin miners move $183 million in BTC to new addresses in apparent defensive shift",
-    "horodatage_utc": "2026-12-04T11:20:46+00:00",
-    "source_nom": "CoinDesk",
-    "url_source": "https://www.coindesk.com/markets/2026/12/04/early-bitcoin-miners-move-usd183-million-in-btc-to-secure-addresses-in-apparent-defensive-shift",
     "a_une_analyse_interne": false,
     "analyse_interne": null,
     "tickers_ou_themes_lies": [
