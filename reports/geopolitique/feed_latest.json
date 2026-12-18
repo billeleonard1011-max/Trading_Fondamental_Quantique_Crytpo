@@ -1,18 +1,108 @@
 [
   {
+    "id": "c5e9e22f4055d664",
+    "categorie": "geopolitique",
+    "titre_affiche": "Asian stocks post modest gains after big Wall Street jump",
+    "horodatage_utc": "2026-12-18T06:02:56+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/ac21d00c-5b60-4c5b-8d37-207ae080376f?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Actions et technologie. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Actions et technologie"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "aa6dafab07f693f0",
+    "categorie": "geopolitique",
+    "titre_affiche": "Schwab begins restoring Thinkorswim access after two-day outage, but cause remains unclear",
+    "horodatage_utc": "2026-12-18T05:00:52+00:00",
+    "source_nom": "CNBC Technology",
+    "url_source": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Cyberattaques sur infrastructures et plateformes. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Cyberattaques sur infrastructures et plateformes"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "cd651d4771d16b53",
+    "categorie": "geopolitique",
+    "titre_affiche": "France set to adopt budget after Lecornu proposes more generous pensions",
+    "horodatage_utc": "2026-12-18T05:00:31+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/a27f4008-2ba1-46a5-b9ba-357cf8f35d94?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Élections et politique intérieure. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Élections et politique intérieure"
+    ],
+    "portee": "contexte",
+    "nouveaute": true
+  },
+  {
+    "id": "6ae66d6f99b82bcf",
+    "categorie": "geopolitique",
+    "titre_affiche": "Bank of Japan raises rates to 31-year high",
+    "horodatage_utc": "2026-12-18T04:19:52+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/d7637fa3-197f-4c83-9b13-5ce3d6488898?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Politique monétaire (Fed, BCE). Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Politique monétaire (Fed, BCE)"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "b00eb74faa8464c2",
+    "categorie": "geopolitique",
+    "titre_affiche": "M 5.2 - 52 km ENE of Ossora, Russia",
+    "horodatage_utc": "2026-12-18T04:01:33+00:00",
+    "source_nom": "USGS - seismes 4.5 et plus",
+    "url_source": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ya",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par USGS - seismes 4.5 et plus. Elle se rattache à : Russie - Ukraine. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Russie - Ukraine"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "9a0b99d6d5536a8f",
+    "categorie": "geopolitique",
+    "titre_affiche": "Trump’s allies turn on each other as president’s grip on Washington slips",
+    "horodatage_utc": "2026-12-18T01:30:36+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/21a741bb-3548-47b0-8753-bcb5710b305b?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Élections et politique intérieure. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Élections et politique intérieure"
+    ],
+    "portee": "contexte",
+    "nouveaute": true
+  },
+  {
     "id": "a5824b1eef719b03",
     "categorie": "geopolitique",
     "titre_affiche": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
     "horodatage_utc": "2026-12-17T23:21:06+00:00",
     "source_nom": "CNBC Technology",
     "url_source": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Croissance et emploi. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Croissance et emploi"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "4c3b493335e6ece0",
@@ -21,14 +111,14 @@
     "horodatage_utc": "2026-12-17T21:40:31+00:00",
     "source_nom": "CNBC Technology",
     "url_source": "https://www.cnbc.com/2026/12/17/william-timmons-spacex-stock-sale-military-contracts.html",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Conflits et sécurité, Élections et politique intérieure. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Conflits et sécurité",
       "Élections et politique intérieure"
     ],
     "portee": "contexte",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "92f931ad06a61f60",
@@ -67,14 +157,14 @@
     "horodatage_utc": "2026-12-17T21:15:30+00:00",
     "source_nom": "CNBC Technology",
     "url_source": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Actions et technologie, Banques, crédit et appétit pour le risque. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Actions et technologie",
       "Banques, crédit et appétit pour le risque"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "5a78871cae80dc8c",
@@ -501,6 +591,96 @@
     ],
     "portee": "influence",
     "nouveaute": false
+  },
+  {
+    "id": "c0562f5feec30c12",
+    "categorie": "geopolitique",
+    "titre_affiche": "Japan new $50 Billion long range missile deal puts North Korea , China , and Russia on high alert – NaturalNews . com",
+    "horodatage_utc": "2026-12-17T10:00:00+00:00",
+    "source_nom": "GDELT/naturalnews.com",
+    "url_source": "https://www.naturalnews.com/2026-12-16-japans-new-long-range-missile-countries-high-alert.html",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par GDELT/naturalnews.com. Elle se rattache à : Russie - Ukraine. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Russie - Ukraine"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "c06728b39f8344d7",
+    "categorie": "geopolitique",
+    "titre_affiche": "Oil nears US$88 as Gulf tanker attacks spread – Ghanamma . com",
+    "horodatage_utc": "2026-12-17T10:00:00+00:00",
+    "source_nom": "GDELT/ghanamma.com",
+    "url_source": "https://www.ghanamma.com/2026/12/17/oil-nears-us88-as-gulf-tanker-attacks-spread-2/",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par GDELT/ghanamma.com. Elle se rattache à : Pétrole et énergie. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Pétrole et énergie"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "5e84b461d105e657",
+    "categorie": "geopolitique",
+    "titre_affiche": "£100 energy payment Government letters arriving this week",
+    "horodatage_utc": "2026-12-17T10:00:00+00:00",
+    "source_nom": "GDELT/theargus.co.uk",
+    "url_source": "https://www.theargus.co.uk/news/26825765.100-energy-payment-government-letters-arriving-week/",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Élections et politique intérieure"
+    ],
+    "portee": "contexte",
+    "nouveaute": true
+  },
+  {
+    "id": "c646df145006c617",
+    "categorie": "geopolitique",
+    "titre_affiche": "EU values India Black Sea role , urges New Delhi push to end Ukraine war",
+    "horodatage_utc": "2026-12-17T10:00:00+00:00",
+    "source_nom": "GDELT/thehindu.com",
+    "url_source": "https://www.thehindu.com/news/international/eu-values-indias-black-sea-role-urges-new-delhis-push-to-end-ukraine-war/article71826425.ece",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Russie - Ukraine"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "2c7099cb5a698b7d",
+    "categorie": "geopolitique",
+    "titre_affiche": "Interest rates LIVE : Bank of England to announce major decision at 12pm | Personal Finance | Finance",
+    "horodatage_utc": "2026-12-17T10:00:00+00:00",
+    "source_nom": "GDELT/express.co.uk",
+    "url_source": "https://www.express.co.uk/finance/personalfinance/2274806/interest-rates-live-bank-england",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Politique monétaire (Fed, BCE)"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "400bb60940d5ace0",
+    "categorie": "geopolitique",
+    "titre_affiche": "Oil prices extend gains as Middle East tanker attacks fan supply concerns",
+    "horodatage_utc": "2026-12-17T10:00:00+00:00",
+    "source_nom": "GDELT/tribune.com.pk",
+    "url_source": "https://tribune.com.pk/story/2646010/oil-prices-extend-gains-as-middle-east-tanker-attacks-fan-supply-concerns",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Moyen-Orient (région)"
+    ],
+    "portee": "influence",
+    "nouveaute": true
   },
   {
     "id": "bedb6522b5c32bc0",
@@ -1639,190 +1819,6 @@
     "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Russie - Ukraine"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "b0e0a72bdf47f79b",
-    "categorie": "geopolitique",
-    "titre_affiche": "Winning streak for US banks fades as threats to lenders’ profits mount",
-    "horodatage_utc": "2026-12-15T11:00:07+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/9aa76620-9cfd-4af2-bebd-14f9ebaa8c3e?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Taux et obligations, Banques, crédit et appétit pour le risque. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Taux et obligations",
-      "Banques, crédit et appétit pour le risque"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "99490762a7f41b57",
-    "categorie": "geopolitique",
-    "titre_affiche": "Burnham denies weakening British support for Ukraine",
-    "horodatage_utc": "2026-12-15T10:37:24+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/b421feec-566b-4545-9dbc-60070c3d5aaf?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Russie - Ukraine. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Russie - Ukraine"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "c3c36f4aca09d2e0",
-    "categorie": "geopolitique",
-    "titre_affiche": "M 4.8 - 48 km E of Ossora, Russia",
-    "horodatage_utc": "2026-12-15T09:28:31+00:00",
-    "source_nom": "USGS - seismes 4.5 et plus",
-    "url_source": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ac",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par USGS - seismes 4.5 et plus. Elle se rattache à : Russie - Ukraine. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Russie - Ukraine"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "4a430e0478bdc29d",
-    "categorie": "geopolitique",
-    "titre_affiche": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
-    "horodatage_utc": "2026-12-15T09:10:31+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Actions et technologie"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "535ca67dcb8711b2",
-    "categorie": "geopolitique",
-    "titre_affiche": "M 5.3 - 52 km ENE of Ossora, Russia",
-    "horodatage_utc": "2026-12-15T06:38:16+00:00",
-    "source_nom": "USGS - seismes 4.5 et plus",
-    "url_source": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6a3",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Russie - Ukraine"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "88b200fa26d9a3b4",
-    "categorie": "geopolitique",
-    "titre_affiche": "State Street explores deals for UBS businesses",
-    "horodatage_utc": "2026-12-15T05:00:18+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/304ef6b2-c945-471b-87a0-f7ad7a916e64?syn-25a6b1a6=1",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Banques, crédit et appétit pour le risque"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "74a7975e4b0e22bd",
-    "categorie": "geopolitique",
-    "titre_affiche": "Nvidia gives Amazon ‘buy now, pay later’ deal on chips",
-    "horodatage_utc": "2026-12-15T05:00:17+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/a825f06a-ebb9-42d8-9cae-433dc71b181d?syn-25a6b1a6=1",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Semi-conducteurs et IA (contrôles à l'export)"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "d38f8ab2a5404683",
-    "categorie": "geopolitique",
-    "titre_affiche": "Four takeaways from Trump’s G20 summit",
-    "horodatage_utc": "2026-12-15T04:55:50+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/9af440e4-dd3f-4926-b934-1978ac7f4a6c",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Russie - Ukraine"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "afd9487d3d327c21",
-    "categorie": "geopolitique",
-    "titre_affiche": "Coalition of 24 states seek to halt federal regulator’s prediction market rule",
-    "horodatage_utc": "2026-12-15T00:06:26+00:00",
-    "source_nom": "CNBC Finance",
-    "url_source": "https://www.cnbc.com/2026/12/14/24-states-challenge-cftcs-prediction-market-rule.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Matières premières (précieux, cuivre, pétrole)"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "2c8d224d4de7b7e5",
-    "categorie": "geopolitique",
-    "titre_affiche": "Jim Cramer says Wall Street is taking a Goldilocks approach to picking stocks",
-    "horodatage_utc": "2026-12-14T23:41:07+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/12/14/cramer-wall-street-is-taking-a-goldilocks-approach-to-picking-stocks.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Actions et technologie"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "25b4cb67c821e895",
-    "categorie": "geopolitique",
-    "titre_affiche": "What is P-256 — and why are banks, governments and Big Tech on high alert",
-    "horodatage_utc": "2026-12-14T18:18:13+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/investingclub/2026/12/14/what-is-p-256-and-why-are-banks-governments-and-big-tech-on-high-alert.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Informatique quantique",
-      "Actions et technologie",
-      "Banques, crédit et appétit pour le risque",
-      "Élections et politique intérieure"
-    ],
-    "portee": "actif_direct",
-    "nouveaute": true
-  },
-  {
-    "id": "196f35a7c54b3903",
-    "categorie": "geopolitique",
-    "titre_affiche": "ECB selects design for new euro banknotes",
-    "horodatage_utc": "2026-12-14T16:40:00+00:00",
-    "source_nom": "BCE - communiques",
-    "url_source": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Politique monétaire (Fed, BCE)"
     ],
     "portee": "influence",
     "nouveaute": true

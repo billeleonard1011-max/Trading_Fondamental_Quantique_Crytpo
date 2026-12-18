@@ -1,5 +1,35 @@
 [
   {
+    "id": "63d17fc1718f739c",
+    "categorie": "crypto",
+    "titre_affiche": "JPMorgan says quantum fears turn bitcoin traders ‘extremely bearish’, Justin Drake warns of a more serious cryptographic attack, and more",
+    "horodatage_utc": "2026-12-18T05:40:00+00:00",
+    "source_nom": "The Block",
+    "url_source": "https://www.theblock.co/newsletters/the-daily/2026-12-18-jpmorgan-quantum-bitcoin-traders-extremely-bearish-justin-drake-warns-more-serious-cryptographic-attack-crypto-news-456033",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par The Block. Elle mentionne : BTC. Le cours de BTC varie de 0.60492 % sur les dernières 24 heures.",
+    "tickers_ou_themes_lies": [
+      "BTC"
+    ],
+    "portee": "actif_direct",
+    "nouveaute": true
+  },
+  {
+    "id": "1e19947112be2739",
+    "categorie": "crypto",
+    "titre_affiche": "Bitcoin developers publish revised ‘Waystone’ quantum upgrade proposal following community pushback",
+    "horodatage_utc": "2026-12-18T04:44:13+00:00",
+    "source_nom": "The Block",
+    "url_source": "https://www.theblock.co/news/ecosystems/2026-12-17-bitcoin-developers-revise-post-quantum-upgrade-proposal-456053",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par The Block. Elle mentionne : BTC. Le cours de BTC varie de 0.60492 % sur les dernières 24 heures.",
+    "tickers_ou_themes_lies": [
+      "BTC"
+    ],
+    "portee": "actif_direct",
+    "nouveaute": true
+  },
+  {
     "id": "f12cb2f43e9f6ef6",
     "categorie": "crypto",
     "titre_affiche": "JPMorgan says bitcoin positioning turns ‘extremely bearish’ amid quantum fears",
@@ -88,6 +118,21 @@
     ],
     "portee": "actif_direct",
     "nouveaute": false
+  },
+  {
+    "id": "78f8612d3657c5b7",
+    "categorie": "crypto",
+    "titre_affiche": "Former Beijing official sentenced to 11 years in prison for bribery and money laundering involving Bitcoin",
+    "horodatage_utc": "2026-12-17T10:00:00+00:00",
+    "source_nom": "GDELT/globaltimes.cn",
+    "url_source": "https://www.globaltimes.cn/page/202612/1376434.shtml",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par GDELT/globaltimes.cn. Elle mentionne : BTC. Le cours de BTC varie de 0.60492 % sur les dernières 24 heures.",
+    "tickers_ou_themes_lies": [
+      "BTC"
+    ],
+    "portee": "actif_direct",
+    "nouveaute": true
   },
   {
     "id": "8da8461fa5d1fc83",
@@ -1755,50 +1800,5 @@
     ],
     "portee": "actif_direct",
     "nouveaute": true
-  },
-  {
-    "id": "e993d1df9c9d6dc4",
-    "categorie": "crypto",
-    "titre_affiche": "Live updates: No bottom in sight as bitcoin falls below $50,000, then $49,000",
-    "horodatage_utc": "2026-12-04T11:00:12+00:00",
-    "source_nom": "CoinDesk",
-    "url_source": "https://www.coindesk.com/tech/2026/12/04/live-news-bitcoin-tests-usd50-000-as-openai-revenue-report-sparks-global-tech-selloff",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "BTC"
-    ],
-    "portee": "actif_direct",
-    "nouveaute": false
-  },
-  {
-    "id": "5c919b0ad371b3d3",
-    "categorie": "crypto",
-    "titre_affiche": "Metaplanet opens door to sell 15% of bitcoin holdings, scraps year-end 100,000 BTC target",
-    "horodatage_utc": "2026-12-04T07:25:25+00:00",
-    "source_nom": "The Block",
-    "url_source": "https://www.theblock.co/news/markets/2026-12-04-metaplanet-to-sell-15-of-bitcoin-450130",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "BTC"
-    ],
-    "portee": "actif_direct",
-    "nouveaute": false
-  },
-  {
-    "id": "6d24a421f7e0d028",
-    "categorie": "crypto",
-    "titre_affiche": "Quantum scare makes bitcoin nearly 3 times more risky than gold",
-    "horodatage_utc": "2026-12-04T06:48:07+00:00",
-    "source_nom": "CoinDesk",
-    "url_source": "https://www.coindesk.com/markets/2026/12/04/quantum-scare-makes-bitcoin-nearly-3-times-more-risky-than-gold",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "BTC"
-    ],
-    "portee": "actif_direct",
-    "nouveaute": false
   }
 ]
