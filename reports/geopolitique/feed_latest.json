@@ -1,18 +1,95 @@
 [
   {
+    "id": "a5824b1eef719b03",
+    "categorie": "geopolitique",
+    "titre_affiche": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
+    "horodatage_utc": "2026-12-17T23:21:06+00:00",
+    "source_nom": "CNBC Technology",
+    "url_source": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Croissance et emploi. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Croissance et emploi"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "4c3b493335e6ece0",
+    "categorie": "geopolitique",
+    "titre_affiche": "GOP military oversight chairman sold entire SpaceX stake as scrutiny of Musk mounts",
+    "horodatage_utc": "2026-12-17T21:40:31+00:00",
+    "source_nom": "CNBC Technology",
+    "url_source": "https://www.cnbc.com/2026/12/17/william-timmons-spacex-stock-sale-military-contracts.html",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Conflits et sécurité, Élections et politique intérieure. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Conflits et sécurité",
+      "Élections et politique intérieure"
+    ],
+    "portee": "contexte",
+    "nouveaute": true
+  },
+  {
     "id": "92f931ad06a61f60",
     "categorie": "geopolitique",
     "titre_affiche": "NYC Council passes delivery bill that targets Amazon’s package network",
-    "horodatage_utc": "2026-12-17T21:23:28+00:00",
+    "horodatage_utc": "2026-12-17T21:33:21+00:00",
     "source_nom": "CNBC Technology",
     "url_source": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Actions et technologie"
+    ],
+    "portee": "influence",
+    "nouveaute": false
+  },
+  {
+    "id": "e72bc8c5437d745b",
+    "categorie": "geopolitique",
+    "titre_affiche": "New York passes bill targeting Amazon delivery model",
+    "horodatage_utc": "2026-12-17T21:25:11+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/83cd8f09-9775-43af-9fce-d1703a22faf0?syn-25a6b1a6=1",
     "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Actions et technologie. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Actions et technologie. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
     "tickers_ou_themes_lies": [
       "Actions et technologie"
     ],
     "portee": "influence",
     "nouveaute": true
+  },
+  {
+    "id": "d78d1bcb182e6988",
+    "categorie": "geopolitique",
+    "titre_affiche": "'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel",
+    "horodatage_utc": "2026-12-17T21:15:30+00:00",
+    "source_nom": "CNBC Technology",
+    "url_source": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Actions et technologie, Banques, crédit et appétit pour le risque. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Actions et technologie",
+      "Banques, crédit et appétit pour le risque"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "5a78871cae80dc8c",
+    "categorie": "geopolitique",
+    "titre_affiche": "Nasdaq soars as traders pivot back into AI stocks in late-year rally",
+    "horodatage_utc": "2026-12-17T21:13:00+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/ad0b0a5c-df5c-404d-94d9-3af2a0d99584?syn-25a6b1a6=1",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Actions et technologie"
+    ],
+    "portee": "influence",
+    "nouveaute": false
   },
   {
     "id": "54e673c7c6fccb33",
@@ -36,14 +113,14 @@
     "horodatage_utc": "2026-12-17T20:59:36+00:00",
     "source_nom": "Financial Times",
     "url_source": "https://www.ft.com/content/76c7daff-165c-48a3-9091-5a840f5c0579?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Actions et technologie, Élections et politique intérieure. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Actions et technologie",
       "Élections et politique intérieure"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "fa3cdca70fb6cf1c",
@@ -52,13 +129,13 @@
     "horodatage_utc": "2026-12-17T20:39:24+00:00",
     "source_nom": "Financial Times",
     "url_source": "https://www.ft.com/content/df2d51c3-8037-406d-bfb7-0e2219fe1088?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Actions et technologie. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Actions et technologie"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "3abbf2f78d136981",
@@ -67,25 +144,10 @@
     "horodatage_utc": "2026-12-17T20:30:00+00:00",
     "source_nom": "Federal Reserve - communiques",
     "url_source": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Federal Reserve - communiques. Elle se rattache à : Politique monétaire (Fed, BCE). Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Politique monétaire (Fed, BCE)"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "5a78871cae80dc8c",
-    "categorie": "geopolitique",
-    "titre_affiche": "Nasdaq soars as traders pivot back into AI stocks in late-year rally",
-    "horodatage_utc": "2026-12-17T20:23:54+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/ad0b0a5c-df5c-404d-94d9-3af2a0d99584?syn-25a6b1a6=1",
     "a_une_analyse_interne": false,
     "analyse_interne": null,
     "tickers_ou_themes_lies": [
-      "Actions et technologie"
+      "Politique monétaire (Fed, BCE)"
     ],
     "portee": "influence",
     "nouveaute": false
@@ -113,13 +175,13 @@
     "horodatage_utc": "2026-12-17T19:30:26+00:00",
     "source_nom": "Financial Times",
     "url_source": "https://www.ft.com/content/0deb55ce-39e2-401a-a71e-8ff22cd3678c?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Élections et politique intérieure. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Élections et politique intérieure"
     ],
     "portee": "contexte",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "1dc6b01e71f3b968",
@@ -1764,66 +1826,5 @@
     ],
     "portee": "influence",
     "nouveaute": true
-  },
-  {
-    "id": "757f40a137edc839",
-    "categorie": "geopolitique",
-    "titre_affiche": "Trump to address world leaders at G20 in Miami",
-    "horodatage_utc": "2026-12-14T15:34:53+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/7d55e808-1d68-4d2e-85e1-c3288b8e4f08?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Semi-conducteurs et IA (contrôles à l'export). Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Semi-conducteurs et IA (contrôles à l'export)"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "831cb77f724b2200",
-    "categorie": "geopolitique",
-    "titre_affiche": "M 5.2 - 103 km SE of Vilyuchinsk, Russia",
-    "horodatage_utc": "2026-12-14T15:10:48+00:00",
-    "source_nom": "USGS - seismes 4.5 et plus",
-    "url_source": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u64g",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Russie - Ukraine"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "1359d784d181f3b1",
-    "categorie": "geopolitique",
-    "titre_affiche": "ECB adopts opinions on appointment of its future President and two Executive Board members",
-    "horodatage_utc": "2026-12-14T15:00:00+00:00",
-    "source_nom": "BCE - communiques",
-    "url_source": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Politique monétaire (Fed, BCE)"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "d81fdddff724e352",
-    "categorie": "geopolitique",
-    "titre_affiche": "ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20",
-    "horodatage_utc": "2026-12-14T14:32:45+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Semi-conducteurs et IA (contrôles à l'export)",
-      "Sanctions"
-    ],
-    "portee": "influence",
-    "nouveaute": false
   }
 ]
