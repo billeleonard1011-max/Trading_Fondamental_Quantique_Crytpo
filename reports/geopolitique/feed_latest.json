@@ -1,19 +1,34 @@
 [
   {
+    "id": "1bebf532593cdc45",
+    "categorie": "geopolitique",
+    "titre_affiche": "Iran stand-off threatens to derail US defence bill for first time in 65 years",
+    "horodatage_utc": "2026-12-19T11:00:00+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/b008e5bd-df29-46ec-962d-5b5c22b5ca2b?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Iran - États-Unis. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Iran - États-Unis"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
     "id": "c8010ff1103ef2c1",
     "categorie": "geopolitique",
     "titre_affiche": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
     "horodatage_utc": "2026-12-19T06:00:01+00:00",
     "source_nom": "CNBC Technology",
     "url_source": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Transition énergétique, Élections et politique intérieure. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Transition énergétique",
       "Élections et politique intérieure"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "5544fd5662efbabe",
@@ -107,6 +122,21 @@
     ],
     "portee": "influence",
     "nouveaute": false
+  },
+  {
+    "id": "c08daee1f66e003d",
+    "categorie": "geopolitique",
+    "titre_affiche": "How cyber hackers stole Australia’s Christmas",
+    "horodatage_utc": "2026-12-18T21:00:09+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/b48ce165-7fc3-4e72-97a3-64a7bbca7535",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Cyberattaques sur infrastructures et plateformes. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Cyberattaques sur infrastructures et plateformes"
+    ],
+    "portee": "influence",
+    "nouveaute": true
   },
   {
     "id": "c5af3c0476abc69f",
@@ -1793,36 +1823,6 @@
     "tickers_ou_themes_lies": [
       "Sanctions, accords et diplomatie",
       "Élections et politique intérieure"
-    ],
-    "portee": "contexte",
-    "nouveaute": true
-  },
-  {
-    "id": "425f261afec1d10f",
-    "categorie": "geopolitique",
-    "titre_affiche": "El comedido paso de Carlos Cuerpo por el G - 20 : bromeó con Trump sobre el Mundial , elogió a Melania y se codeó con Dario Amodei",
-    "horodatage_utc": "2026-12-16T05:30:00+00:00",
-    "source_nom": "GDELT/elpais.com",
-    "url_source": "https://elpais.com/internacional/2026-12-15/el-comedido-paso-de-carlos-cuerpo-por-el-g-20-bromeo-con-trump-sobre-el-mundial-elogio-a-melania-y-se-codeo-con-dario-amodei.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Élections et politique intérieure"
-    ],
-    "portee": "contexte",
-    "nouveaute": true
-  },
-  {
-    "id": "254d456d808652a9",
-    "categorie": "geopolitique",
-    "titre_affiche": "Patru țări europene vor achiziţiona rachete Patriot de 2 , 4 miliarde de euro printr - un contract atribuit de NATO",
-    "horodatage_utc": "2026-12-16T05:30:00+00:00",
-    "source_nom": "GDELT/digi24.ro",
-    "url_source": "https://www.digi24.ro/stiri/externe/patru-tari-europene-vor-achizitiona-rachete-patriot-de-24-miliarde-de-euro-printr-un-contract-atribuit-de-nato-4081387",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Conflits et sécurité"
     ],
     "portee": "contexte",
     "nouveaute": true
