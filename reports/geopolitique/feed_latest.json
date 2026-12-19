@@ -1,19 +1,49 @@
 [
   {
+    "id": "b9bf25137d7f3f36",
+    "categorie": "geopolitique",
+    "titre_affiche": "Vance booed by Republican activists as 2028 shadow campaign heats up",
+    "horodatage_utc": "2026-12-19T22:08:57+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/778fbc8e-fcea-45f4-999a-0cc07f0bd93e?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Élections et politique intérieure. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Élections et politique intérieure"
+    ],
+    "portee": "contexte",
+    "nouveaute": true
+  },
+  {
+    "id": "dd8628c1ff0df036",
+    "categorie": "geopolitique",
+    "titre_affiche": "M 4.7 - 181 km SSW of Severo-Kuril’sk, Russia",
+    "horodatage_utc": "2026-12-19T21:14:05+00:00",
+    "source_nom": "USGS - seismes 4.5 et plus",
+    "url_source": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bi",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par USGS - seismes 4.5 et plus. Elle se rattache à : Russie - Ukraine. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Russie - Ukraine"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
     "id": "21808724a09c4219",
     "categorie": "geopolitique",
     "titre_affiche": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
     "horodatage_utc": "2026-12-19T18:19:58+00:00",
     "source_nom": "CNBC Technology",
     "url_source": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Actions et technologie, Banques, crédit et appétit pour le risque. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Actions et technologie",
       "Banques, crédit et appétit pour le risque"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "48b8e46038c923d4",
@@ -1791,36 +1821,6 @@
     "url_source": "https://www.handelsblatt.com/politik/international/ukraine-krieg-gefangenenaustausch-und-weihnachtsruhe-naht-das-kriegsende/100278152.html",
     "a_une_analyse_interne": true,
     "analyse_interne": "Actualité relayée par GDELT/handelsblatt.com. Elle se rattache à : Russie - Ukraine. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Russie - Ukraine"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "0274d2ca19196d49",
-    "categorie": "geopolitique",
-    "titre_affiche": "Trump At G20 : Says Putin Wants A Deal , But Zelensky Doesnt ; Zelensky Accuses US Of Helping Putin Save Face",
-    "horodatage_utc": "2026-12-16T05:30:00+00:00",
-    "source_nom": "GDELT/i24news.tv",
-    "url_source": "https://www.i24news.tv/en/news/international/artc-trump-at-g20-says-putin-wants-a-deal-but-zelensky-doesn-t-zelensky-accuses-us-of-helping-putin-save-face",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par GDELT/i24news.tv. Elle se rattache à : Russie - Ukraine. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Russie - Ukraine"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "c60c426e6d65d672",
-    "categorie": "geopolitique",
-    "titre_affiche": "I believe Putin wants peace deal , Zelenskyy doesnt , says Trump",
-    "horodatage_utc": "2026-12-16T05:30:00+00:00",
-    "source_nom": "GDELT/floridastatesman.com",
-    "url_source": "http://www.floridastatesman.com/news/279506608/i-believe-putin-wants-peace-deal-zelenskyy-doesnt-says-trump",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par GDELT/floridastatesman.com. Elle se rattache à : Russie - Ukraine. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
     "tickers_ou_themes_lies": [
       "Russie - Ukraine"
     ],
