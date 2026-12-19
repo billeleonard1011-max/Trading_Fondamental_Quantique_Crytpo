@@ -1,18 +1,33 @@
 [
   {
+    "id": "c48f7a44a4f35fbd",
+    "categorie": "quantique",
+    "titre_affiche": "Elevate Quantum and Quantum Machines Establish Open Testbed Pairing 27-Qubit IBM Quantum Falcon Chip with Third-Party Control",
+    "horodatage_utc": "2026-12-19T00:21:22+00:00",
+    "source_nom": "Quantum Computing Report",
+    "url_source": "https://quantumcomputingreport.com/elevate-quantum-and-quantum-machines-establish-open-testbed-pairing-27-qubit-ibm-quantum-falcon-chip-with-third-party-control/",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Quantum Computing Report. Elle mentionne : IBM. Aucun mouvement de cours notable n'accompagne cette actualité parmi les valeurs suivies.",
+    "tickers_ou_themes_lies": [
+      "IBM"
+    ],
+    "portee": "actif_direct",
+    "nouveaute": true
+  },
+  {
     "id": "040a12dd41d51636",
     "categorie": "quantique",
     "titre_affiche": "Atom Computing Opens Toronto Research and Development Office for Quantum Photonics",
     "horodatage_utc": "2026-12-18T22:35:01+00:00",
     "source_nom": "Quantum Computing Report",
     "url_source": "https://quantumcomputingreport.com/atom-computing-opens-toronto-research-and-development-office-for-quantum-photonics/",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Quantum Computing Report. Elle mentionne : Atom Computing. Aucun mouvement de cours notable n'accompagne cette actualité parmi les valeurs suivies.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Atom Computing"
     ],
     "portee": "actif_direct",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "dadc9da7f0e20f21",
@@ -1790,21 +1805,6 @@
     "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Nvidia"
-    ],
-    "portee": "actif_direct",
-    "nouveaute": false
-  },
-  {
-    "id": "b0e203767df6a027",
-    "categorie": "quantique",
-    "titre_affiche": "memQ and Infleqtion Sign MoU to Validate Quantum Networking Interoperability for Distributed Neutral-Atom Systems",
-    "horodatage_utc": "2026-11-20T01:04:26+00:00",
-    "source_nom": "Quantum Computing Report",
-    "url_source": "https://quantumcomputingreport.com/memq-and-infleqtion-sign-mou-to-validate-quantum-networking-interoperability-for-distributed-neutral-atom-systems/",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Infleqtion"
     ],
     "portee": "actif_direct",
     "nouveaute": false

@@ -1,20 +1,36 @@
 [
   {
+    "id": "c8010ff1103ef2c1",
+    "categorie": "geopolitique",
+    "titre_affiche": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
+    "horodatage_utc": "2026-12-19T06:00:01+00:00",
+    "source_nom": "CNBC Technology",
+    "url_source": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Transition énergétique, Élections et politique intérieure. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Transition énergétique",
+      "Élections et politique intérieure"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
     "id": "5544fd5662efbabe",
     "categorie": "geopolitique",
     "titre_affiche": "Trump holds meeting with feuding cabinet members Lutnick and Bessent",
     "horodatage_utc": "2026-12-18T23:46:30+00:00",
     "source_nom": "Financial Times",
     "url_source": "https://www.ft.com/content/e7b56fbc-fd69-45ad-8f92-1772ee2c8e9b?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Taux et obligations, Actions et technologie, Élections et politique intérieure. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Taux et obligations",
       "Actions et technologie",
       "Élections et politique intérieure"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "280180904ce0f3ec",
@@ -1809,21 +1825,6 @@
       "Conflits et sécurité"
     ],
     "portee": "contexte",
-    "nouveaute": true
-  },
-  {
-    "id": "097ee8a3afe6e89e",
-    "categorie": "geopolitique",
-    "titre_affiche": "Russia , Ukraine exchange 500 prisoners from each side",
-    "horodatage_utc": "2026-12-16T05:30:00+00:00",
-    "source_nom": "GDELT/standard.net.au",
-    "url_source": "https://www.standard.net.au/story/9410070/russia-ukraine-exchange-500-prisoners-from-each-side/",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Russie - Ukraine"
-    ],
-    "portee": "influence",
     "nouveaute": true
   }
 ]
