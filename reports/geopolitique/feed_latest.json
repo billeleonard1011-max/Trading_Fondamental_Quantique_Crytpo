@@ -1,9 +1,26 @@
 [
   {
+    "id": "5544fd5662efbabe",
+    "categorie": "geopolitique",
+    "titre_affiche": "Trump holds meeting with feuding cabinet members Lutnick and Bessent",
+    "horodatage_utc": "2026-12-18T23:46:30+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/e7b56fbc-fd69-45ad-8f92-1772ee2c8e9b?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Taux et obligations, Actions et technologie, Élections et politique intérieure. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Taux et obligations",
+      "Actions et technologie",
+      "Élections et politique intérieure"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
     "id": "280180904ce0f3ec",
     "categorie": "geopolitique",
     "titre_affiche": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
-    "horodatage_utc": "2026-12-18T22:22:48+00:00",
+    "horodatage_utc": "2026-12-18T22:43:03+00:00",
     "source_nom": "CNBC Finance",
     "url_source": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
     "a_une_analyse_interne": false,
@@ -22,13 +39,13 @@
     "horodatage_utc": "2026-12-18T22:13:40+00:00",
     "source_nom": "CNBC Technology",
     "url_source": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Actions et technologie. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Actions et technologie"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "aa5e7be4768b2775",
@@ -82,13 +99,13 @@
     "horodatage_utc": "2026-12-18T20:44:52+00:00",
     "source_nom": "Financial Times",
     "url_source": "https://www.ft.com/content/4f679adc-05fb-4b87-9aa0-c8f300a2cbb9?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Politique monétaire (Fed, BCE). Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Politique monétaire (Fed, BCE)"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "f77f3000e9c3a363",
@@ -113,14 +130,14 @@
     "horodatage_utc": "2026-12-18T19:58:58+00:00",
     "source_nom": "CNBC Technology",
     "url_source": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Informatique quantique, Actions et technologie. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Informatique quantique",
       "Actions et technologie"
     ],
     "portee": "actif_direct",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "22aaaf809fc6d027",
@@ -144,14 +161,14 @@
     "horodatage_utc": "2026-12-18T19:25:48+00:00",
     "source_nom": "CNBC Technology",
     "url_source": "https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Actions et technologie, Conflits et sécurité. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Actions et technologie",
       "Conflits et sécurité"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "a6d9bfb7aba0a585",
@@ -190,13 +207,13 @@
     "horodatage_utc": "2026-12-18T16:00:09+00:00",
     "source_nom": "Financial Times",
     "url_source": "https://www.ft.com/content/36faf739-3143-48fd-ab30-90eb2e0bc630",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Élections et politique intérieure. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Élections et politique intérieure"
     ],
     "portee": "contexte",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "aa6dafab07f693f0",
@@ -1807,21 +1824,6 @@
       "Russie - Ukraine"
     ],
     "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "a3bb10d619d0cb05",
-    "categorie": "geopolitique",
-    "titre_affiche": "Bivši ruski diplomata upozorava : Putin želi da sa Trampom kroji sudbinu kontinenta , a lideri EU prave opasnu grešku",
-    "horodatage_utc": "2026-12-16T05:30:00+00:00",
-    "source_nom": "GDELT/danas.rs",
-    "url_source": "https://www.danas.rs/svet/putin-tramp-buducnost-evrope-boris-bondarev/",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Élections et politique intérieure"
-    ],
-    "portee": "contexte",
     "nouveaute": true
   }
 ]

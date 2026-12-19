@@ -1,5 +1,20 @@
 [
   {
+    "id": "040a12dd41d51636",
+    "categorie": "quantique",
+    "titre_affiche": "Atom Computing Opens Toronto Research and Development Office for Quantum Photonics",
+    "horodatage_utc": "2026-12-18T22:35:01+00:00",
+    "source_nom": "Quantum Computing Report",
+    "url_source": "https://quantumcomputingreport.com/atom-computing-opens-toronto-research-and-development-office-for-quantum-photonics/",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Quantum Computing Report. Elle mentionne : Atom Computing. Aucun mouvement de cours notable n'accompagne cette actualité parmi les valeurs suivies.",
+    "tickers_ou_themes_lies": [
+      "Atom Computing"
+    ],
+    "portee": "actif_direct",
+    "nouveaute": true
+  },
+  {
     "id": "dadc9da7f0e20f21",
     "categorie": "quantique",
     "titre_affiche": "Google Quantum AI and KTH Estimate Parallelized Quantum Fleet Could Cut secp256k1 On-Spend Attack Time to 21 Seconds",
@@ -1790,21 +1805,6 @@
     "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Infleqtion"
-    ],
-    "portee": "actif_direct",
-    "nouveaute": false
-  },
-  {
-    "id": "2527e23f708edd09",
-    "categorie": "quantique",
-    "titre_affiche": "BMO Demonstrates Quantum Utility in Game-Theoretic Machine Learning Feature Selection on IBM Nighthawk r2",
-    "horodatage_utc": "2026-11-20T00:36:52+00:00",
-    "source_nom": "Quantum Computing Report",
-    "url_source": "https://quantumcomputingreport.com/bmo-demonstrates-quantum-utility-in-game-theoretic-machine-learning-feature-selection-on-ibm-nighthawk-r2/",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "IBM"
     ],
     "portee": "actif_direct",
     "nouveaute": false
