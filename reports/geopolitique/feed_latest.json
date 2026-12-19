@@ -1,18 +1,33 @@
 [
   {
+    "id": "48b8e46038c923d4",
+    "categorie": "geopolitique",
+    "titre_affiche": "Vance and Rubio pivot away from Trump as 2028 shadow campaign heats up",
+    "horodatage_utc": "2026-12-19T14:00:00+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/778fbc8e-fcea-45f4-999a-0cc07f0bd93e?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Élections et politique intérieure. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Élections et politique intérieure"
+    ],
+    "portee": "contexte",
+    "nouveaute": true
+  },
+  {
     "id": "1bebf532593cdc45",
     "categorie": "geopolitique",
     "titre_affiche": "Iran stand-off threatens to derail US defence bill for first time in 65 years",
     "horodatage_utc": "2026-12-19T11:00:00+00:00",
     "source_nom": "Financial Times",
     "url_source": "https://www.ft.com/content/b008e5bd-df29-46ec-962d-5b5c22b5ca2b?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Iran - États-Unis. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Iran - États-Unis"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "c8010ff1103ef2c1",
@@ -130,13 +145,13 @@
     "horodatage_utc": "2026-12-18T21:00:09+00:00",
     "source_nom": "Financial Times",
     "url_source": "https://www.ft.com/content/b48ce165-7fc3-4e72-97a3-64a7bbca7535",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Cyberattaques sur infrastructures et plateformes. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Cyberattaques sur infrastructures et plateformes"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "c5af3c0476abc69f",
@@ -1807,22 +1822,6 @@
     "analyse_interne": "Actualité relayée par GDELT/dnews.gr. Elle se rattache à : Sanctions, accords et diplomatie. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
     "tickers_ou_themes_lies": [
       "Sanctions, accords et diplomatie"
-    ],
-    "portee": "contexte",
-    "nouveaute": true
-  },
-  {
-    "id": "bd36489df7b75229",
-    "categorie": "geopolitique",
-    "titre_affiche": "Trump says relationship with Putin a positive after united kingdom diplomatic cable leak",
-    "horodatage_utc": "2026-12-16T05:30:00+00:00",
-    "source_nom": "GDELT/cambstimes.co.uk",
-    "url_source": "https://www.cambstimes.co.uk/news/national/26821785.trump-says-relationship-putin-a-positive-uk-diplomatic-cable-leak/",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Sanctions, accords et diplomatie",
-      "Élections et politique intérieure"
     ],
     "portee": "contexte",
     "nouveaute": true
