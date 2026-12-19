@@ -1,18 +1,33 @@
 [
   {
+    "id": "9712bf12f314c450",
+    "categorie": "quantique",
+    "titre_affiche": "Microsoft Accelerates Post-Quantum Cryptography Transition to End of 2027, Citing AI-Driven Cryptographic Threats",
+    "horodatage_utc": "2026-12-19T19:46:39+00:00",
+    "source_nom": "Quantum Computing Report",
+    "url_source": "https://quantumcomputingreport.com/microsoft-accelerates-post-quantum-cryptography-transition-to-end-of-2027-citing-ai-driven-cryptographic-threats/",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Quantum Computing Report. Elle mentionne : Microsoft. Aucun mouvement de cours notable n'accompagne cette actualité parmi les valeurs suivies.",
+    "tickers_ou_themes_lies": [
+      "Microsoft"
+    ],
+    "portee": "actif_direct",
+    "nouveaute": true
+  },
+  {
     "id": "8a2b044807ededeb",
     "categorie": "quantique",
     "titre_affiche": "Quantinuum’s Three Helios Preprints Signal Shift From 2D Benchmarking to 3D Physics and Adaptive Execution",
     "horodatage_utc": "2026-12-19T15:44:38+00:00",
     "source_nom": "Quantum Computing Report",
     "url_source": "https://quantumcomputingreport.com/quantinuums-three-helios-preprints-signal-shift-from-2d-benchmarking-to-3d-physics-and-adaptive-execution/",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Quantum Computing Report. Elle mentionne : Quantinuum. Aucun mouvement de cours notable n'accompagne cette actualité parmi les valeurs suivies.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Quantinuum"
     ],
     "portee": "actif_direct",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "a049c28ffe0d4e09",
@@ -21,14 +36,14 @@
     "horodatage_utc": "2026-12-19T15:12:44+00:00",
     "source_nom": "Quantum Computing Report",
     "url_source": "https://quantumcomputingreport.com/moth-benchmarks-quantum-powered-go-feature-layer-across-quantinuums-helios-and-ibms-nighthawk-r2/",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Quantum Computing Report. Elle mentionne : IBM, Quantinuum. Aucun mouvement de cours notable n'accompagne cette actualité parmi les valeurs suivies.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "IBM",
       "Quantinuum"
     ],
     "portee": "actif_direct",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "c0e20938c2860697",
@@ -37,13 +52,13 @@
     "horodatage_utc": "2026-12-19T14:46:51+00:00",
     "source_nom": "Quantum Computing Report",
     "url_source": "https://quantumcomputingreport.com/alice-bobs-shor-cuts-paper-trims-logical-qubits-toffoli-gates-and-shots-for-factoring-rsa-2048/",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Quantum Computing Report. Elle mentionne : Alice & Bob. Aucun mouvement de cours notable n'accompagne cette actualité parmi les valeurs suivies.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Alice & Bob"
     ],
     "portee": "actif_direct",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "67d0864ae6444afd",
@@ -1790,21 +1805,6 @@
     "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Nvidia",
-      "QuEra"
-    ],
-    "portee": "actif_direct",
-    "nouveaute": false
-  },
-  {
-    "id": "ad9cee7a33105b05",
-    "categorie": "quantique",
-    "titre_affiche": "University of Innsbruck, ParityQC, and QuEra Turn Rydberg Array Embeddings into Intrinsic Error-Correcting Codes",
-    "horodatage_utc": "2026-11-21T07:16:02+00:00",
-    "source_nom": "Quantum Computing Report",
-    "url_source": "https://quantumcomputingreport.com/university-of-innsbruck-parityqc-and-quera-turn-rydberg-array-embeddings-into-intrinsic-error-correcting-codes/",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
       "QuEra"
     ],
     "portee": "actif_direct",

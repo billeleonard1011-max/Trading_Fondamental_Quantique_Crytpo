@@ -1,18 +1,34 @@
 [
   {
+    "id": "21808724a09c4219",
+    "categorie": "geopolitique",
+    "titre_affiche": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
+    "horodatage_utc": "2026-12-19T18:19:58+00:00",
+    "source_nom": "CNBC Technology",
+    "url_source": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Actions et technologie, Banques, crédit et appétit pour le risque. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Actions et technologie",
+      "Banques, crédit et appétit pour le risque"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
     "id": "48b8e46038c923d4",
     "categorie": "geopolitique",
     "titre_affiche": "Vance and Rubio pivot away from Trump as 2028 shadow campaign heats up",
     "horodatage_utc": "2026-12-19T14:00:00+00:00",
     "source_nom": "Financial Times",
     "url_source": "https://www.ft.com/content/778fbc8e-fcea-45f4-999a-0cc07f0bd93e?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Élections et politique intérieure. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Élections et politique intérieure"
     ],
     "portee": "contexte",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "1bebf532593cdc45",
@@ -1809,21 +1825,6 @@
       "Russie - Ukraine"
     ],
     "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "e2c185b604ec0023",
-    "categorie": "geopolitique",
-    "titre_affiche": "G20 : Ο Τραμπ απέναντι σε Ευρώπη και Ουκρανία - Τα μηνύματα σε Πούτιν και Σι και η νέα διπλωματία των ΗΠΑ",
-    "horodatage_utc": "2026-12-16T05:30:00+00:00",
-    "source_nom": "GDELT/dnews.gr",
-    "url_source": "https://www.dnews.gr/eidhseis/kosmos/628669/g20-o-tramp-apenanti-se-evropi-kai-oukrania-ta-minymata-se-poytin-kai-si-kai-i-nea-diplomatia-ton-ipa",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par GDELT/dnews.gr. Elle se rattache à : Sanctions, accords et diplomatie. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Sanctions, accords et diplomatie"
-    ],
-    "portee": "contexte",
     "nouveaute": true
   }
 ]
