@@ -1,18 +1,33 @@
 [
   {
+    "id": "ce36d6c51df54068",
+    "categorie": "geopolitique",
+    "titre_affiche": "US intelligence points to Russia in deadly Serbian blast",
+    "horodatage_utc": "2026-12-20T12:38:04+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/62bc5695-3346-4886-86ac-966604afb562?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Russie - Ukraine. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Russie - Ukraine"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
     "id": "4d29d2793d4d7027",
     "categorie": "geopolitique",
     "titre_affiche": "Dozens injured in Israel as anti-government protests turn violent",
     "horodatage_utc": "2026-12-20T08:41:59+00:00",
     "source_nom": "Financial Times",
     "url_source": "https://www.ft.com/content/19c4617a-9541-4b41-8fb8-5fffbc22fd95?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Israël - Gaza. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Israël - Gaza"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "418031c095c5b380",
@@ -21,13 +36,13 @@
     "horodatage_utc": "2026-12-20T05:00:11+00:00",
     "source_nom": "Financial Times",
     "url_source": "https://www.ft.com/content/25f78881-262a-4393-836e-08d777bb4e1b?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Élections et politique intérieure. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Élections et politique intérieure"
     ],
     "portee": "contexte",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "b59d2390937402b6",
@@ -36,14 +51,14 @@
     "horodatage_utc": "2026-12-20T05:00:02+00:00",
     "source_nom": "Financial Times",
     "url_source": "https://ig.ft.com/iran-fightback?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Israël - Gaza, Iran - États-Unis. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Israël - Gaza",
       "Iran - États-Unis"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "bf7d5bb35217916f",
@@ -52,13 +67,13 @@
     "horodatage_utc": "2026-12-20T05:00:02+00:00",
     "source_nom": "Financial Times",
     "url_source": "https://www.ft.com/content/7be3e3f9-4015-4adf-b2e2-fb513081e4b8?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Élections et politique intérieure. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Élections et politique intérieure"
     ],
     "portee": "contexte",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "fee4a37f0db4c115",
@@ -76,19 +91,34 @@
     "nouveaute": true
   },
   {
+    "id": "264c8952dfc006ca",
+    "categorie": "geopolitique",
+    "titre_affiche": "No one wants to be Ukraine’s ambassador to Washington",
+    "horodatage_utc": "2026-12-20T05:00:02+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/85828544-660c-428b-b5a5-9d38202e6a82?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Russie - Ukraine. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Russie - Ukraine"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
     "id": "e0032dec9af32bda",
     "categorie": "geopolitique",
     "titre_affiche": "M 4.5 - 15 km SSE of Shūsh, Iran",
     "horodatage_utc": "2026-12-20T04:15:34+00:00",
     "source_nom": "USGS - seismes 4.5 et plus",
     "url_source": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7d7",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par USGS - seismes 4.5 et plus. Elle se rattache à : Iran - États-Unis. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Iran - États-Unis"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "b9bf25137d7f3f36",
@@ -1796,35 +1826,5 @@
     ],
     "portee": "influence",
     "nouveaute": true
-  },
-  {
-    "id": "7a6295099898c110",
-    "categorie": "geopolitique",
-    "titre_affiche": "Howard Lutnick: Trump’s hard-charging dealmaker in the hot seat over Nvidia",
-    "horodatage_utc": "2026-12-16T11:02:44+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b?syn-25a6b1a6=1",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Semi-conducteurs et IA (contrôles à l'export)"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "d6ecc431251b772f",
-    "categorie": "geopolitique",
-    "titre_affiche": "M 5.0 - 277 km SSW of Severo-Kuril’sk, Russia",
-    "horodatage_utc": "2026-12-16T10:44:07+00:00",
-    "source_nom": "USGS - seismes 4.5 et plus",
-    "url_source": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ia",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Russie - Ukraine"
-    ],
-    "portee": "influence",
-    "nouveaute": false
   }
 ]
