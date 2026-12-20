@@ -1,18 +1,33 @@
 [
   {
+    "id": "a85740622f38c975",
+    "categorie": "geopolitique",
+    "titre_affiche": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+    "horodatage_utc": "2026-12-20T19:06:43+00:00",
+    "source_nom": "CNBC Technology",
+    "url_source": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Semi-conducteurs et IA (contrôles à l'export). Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Semi-conducteurs et IA (contrôles à l'export)"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
     "id": "ce36d6c51df54068",
     "categorie": "geopolitique",
     "titre_affiche": "US intelligence points to Russia in deadly Serbian blast",
-    "horodatage_utc": "2026-12-20T12:38:04+00:00",
+    "horodatage_utc": "2026-12-20T18:28:16+00:00",
     "source_nom": "Financial Times",
     "url_source": "https://www.ft.com/content/62bc5695-3346-4886-86ac-966604afb562?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Russie - Ukraine. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Russie - Ukraine"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "4d29d2793d4d7027",
@@ -97,13 +112,13 @@
     "horodatage_utc": "2026-12-20T05:00:02+00:00",
     "source_nom": "Financial Times",
     "url_source": "https://www.ft.com/content/85828544-660c-428b-b5a5-9d38202e6a82?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Russie - Ukraine. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Russie - Ukraine"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "e0032dec9af32bda",
@@ -1811,20 +1826,5 @@
     ],
     "portee": "influence",
     "nouveaute": false
-  },
-  {
-    "id": "32dbc32d52be34d6",
-    "categorie": "geopolitique",
-    "titre_affiche": "Corporate America to boost prices sharply again in 2027",
-    "horodatage_utc": "2026-12-16T12:30:09+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/7d6e8cc1-1af4-4a09-92fc-2bf763587b83?syn-25a6b1a6=1",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Politique monétaire (Fed, BCE)"
-    ],
-    "portee": "influence",
-    "nouveaute": true
   }
 ]
