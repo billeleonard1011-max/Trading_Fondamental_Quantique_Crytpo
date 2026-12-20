@@ -1,15 +1,45 @@
 [
   {
+    "id": "536a77f94f3ae0ae",
+    "categorie": "geopolitique",
+    "titre_affiche": "M 4.6 - 117 km SSE of Kūh Sefīd, Iran",
+    "horodatage_utc": "2026-12-20T21:21:44+00:00",
+    "source_nom": "USGS - seismes 4.5 et plus",
+    "url_source": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7fl",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par USGS - seismes 4.5 et plus. Elle se rattache à : Iran - États-Unis. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Iran - États-Unis"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
     "id": "a85740622f38c975",
     "categorie": "geopolitique",
     "titre_affiche": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
-    "horodatage_utc": "2026-12-20T19:06:43+00:00",
+    "horodatage_utc": "2026-12-20T20:06:14+00:00",
     "source_nom": "CNBC Technology",
     "url_source": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Semi-conducteurs et IA (contrôles à l'export). Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Semi-conducteurs et IA (contrôles à l'export)"
+    ],
+    "portee": "influence",
+    "nouveaute": false
+  },
+  {
+    "id": "43a4c762549efa9b",
+    "categorie": "geopolitique",
+    "titre_affiche": "Hizbollah supporters mobilise in central Beirut, deepening government stand-off",
+    "horodatage_utc": "2026-12-20T19:36:20+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/bda7bfbd-bb32-4816-ab83-0f5774e9f28a?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Iran - États-Unis. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Iran - États-Unis"
     ],
     "portee": "influence",
     "nouveaute": true
@@ -1793,36 +1823,6 @@
     "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Politique monétaire (Fed, BCE)"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "a4069ae5aaf9e9e8",
-    "categorie": "geopolitique",
-    "titre_affiche": "Why strongmen are so weak abroad",
-    "horodatage_utc": "2026-12-16T13:24:24+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/b8e5a35f-b590-455f-b623-422c037384d9?syn-25a6b1a6=1",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Élections et politique intérieure"
-    ],
-    "portee": "contexte",
-    "nouveaute": false
-  },
-  {
-    "id": "1f3b664df8cea3d3",
-    "categorie": "geopolitique",
-    "titre_affiche": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
-    "horodatage_utc": "2026-12-16T12:55:28+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Actions et technologie"
     ],
     "portee": "influence",
     "nouveaute": false
