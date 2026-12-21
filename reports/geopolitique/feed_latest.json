@@ -1,18 +1,49 @@
 [
   {
+    "id": "773909f30c433886",
+    "categorie": "geopolitique",
+    "titre_affiche": "Nvidia customer Megaspeed could face further action in Singapore",
+    "horodatage_utc": "2026-12-21T02:02:34+00:00",
+    "source_nom": "CNBC Technology",
+    "url_source": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Semi-conducteurs et IA (contrôles à l'export). Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Semi-conducteurs et IA (contrôles à l'export)"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "171f5e7924155d5a",
+    "categorie": "geopolitique",
+    "titre_affiche": "Has Australia’s economic luck finally run out?",
+    "horodatage_utc": "2026-12-21T00:40:10+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/e3e83639-086c-47c1-97d6-02b31f2eb291?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Taux et obligations, Inflation et prix. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Taux et obligations",
+      "Inflation et prix"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
     "id": "536a77f94f3ae0ae",
     "categorie": "geopolitique",
     "titre_affiche": "M 4.6 - 117 km SSE of Kūh Sefīd, Iran",
     "horodatage_utc": "2026-12-20T21:21:44+00:00",
     "source_nom": "USGS - seismes 4.5 et plus",
     "url_source": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7fl",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par USGS - seismes 4.5 et plus. Elle se rattache à : Iran - États-Unis. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Iran - États-Unis"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "a85740622f38c975",
@@ -36,13 +67,13 @@
     "horodatage_utc": "2026-12-20T19:36:20+00:00",
     "source_nom": "Financial Times",
     "url_source": "https://www.ft.com/content/bda7bfbd-bb32-4816-ab83-0f5774e9f28a?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Iran - États-Unis. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Iran - États-Unis"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "ce36d6c51df54068",
@@ -58,6 +89,172 @@
     ],
     "portee": "influence",
     "nouveaute": false
+  },
+  {
+    "id": "2487e9dee6f2e756",
+    "categorie": "geopolitique",
+    "titre_affiche": "Cinema Vérité 2026 : Iranian documentaries bring stories of war , resilience and humanity to light",
+    "horodatage_utc": "2026-12-20T17:45:00+00:00",
+    "source_nom": "GDELT/presstv.co.uk",
+    "url_source": "https://www.presstv.co.uk/Detail/2026/12/16/783339/cinema-verit%C3%A9-announces-winners-honoring-documentaries-on-war-identity-and-human-resilience",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par GDELT/presstv.co.uk. Elle se rattache à : Iran - États-Unis. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Iran - États-Unis"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "d9f40f5c7b18a419",
+    "categorie": "geopolitique",
+    "titre_affiche": "Iran says 2 oil tankers hit sea mines in Strait of Hormuz",
+    "horodatage_utc": "2026-12-20T17:45:00+00:00",
+    "source_nom": "GDELT/aa.com.tr",
+    "url_source": "https://aa.com.tr/en/middle-east/iran-says-2-oil-tankers-hit-sea-mines-in-strait-of-hormuz/4165340",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par GDELT/aa.com.tr. Elle se rattache à : Iran - États-Unis, Tensions énergétiques. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Iran - États-Unis",
+      "Tensions énergétiques"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "de8ec8b89cb2a67f",
+    "categorie": "geopolitique",
+    "titre_affiche": "Russia kills 4 in Ukraine as Kyiv attacks Crimea Kerch Bridge with 200 drones and missiles",
+    "horodatage_utc": "2026-12-20T17:45:00+00:00",
+    "source_nom": "GDELT/wral.com",
+    "url_source": "https://www.wral.com/news/ap/1c181-russia-kills-4-in-ukraine-as-kyiv-attacks-crimeas-kerch-bridge-with-200-drones-and-missiles/",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par GDELT/wral.com. Elle se rattache à : Russie - Ukraine. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Russie - Ukraine"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "660707840da79c4c",
+    "categorie": "geopolitique",
+    "titre_affiche": "I veri numeri della folle invasione dellUcraina | la Russia ha già perso 1 , 7 milioni di soldati tra morti e feriti",
+    "horodatage_utc": "2026-12-20T17:45:00+00:00",
+    "source_nom": "GDELT/zazoom.it",
+    "url_source": "https://www.zazoom.it/2026-12-20/i-veri-numeri-della-folle-invasione-dellucraina-la-russia-ha-gia-perso-17-milioni-di-soldati-tra-morti-e-feriti/20082674/",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par GDELT/zazoom.it. Elle se rattache à : Russie - Ukraine. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Russie - Ukraine"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "15a6a4f7c61fdd58",
+    "categorie": "geopolitique",
+    "titre_affiche": "US blames Russian spies for deadly Serbian factory explosions",
+    "horodatage_utc": "2026-12-20T17:45:00+00:00",
+    "source_nom": "GDELT/westhawaiitoday.com",
+    "url_source": "https://www.westhawaiitoday.com/2026/12/20/nation-world-news/us-blames-russian-spies-for-deadly-serbian-factory-explosions/",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par GDELT/westhawaiitoday.com. Elle se rattache à : Russie - Ukraine. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Russie - Ukraine"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "8963eb8efa77492b",
+    "categorie": "geopolitique",
+    "titre_affiche": "Senate to probe how Trump took US to war in Iran",
+    "horodatage_utc": "2026-12-20T17:45:00+00:00",
+    "source_nom": "GDELT/westhawaiitoday.com",
+    "url_source": "https://www.westhawaiitoday.com/2026/12/20/nation-world-news/senate-to-probe-how-trump-took-us-to-war-in-iran/",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par GDELT/westhawaiitoday.com. Elle se rattache à : Iran - États-Unis. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Iran - États-Unis"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "cd5179569012fdac",
+    "categorie": "geopolitique",
+    "titre_affiche": "4 dead and dozens injured following Russian strikes on Ukrainian city",
+    "horodatage_utc": "2026-12-20T12:15:00+00:00",
+    "source_nom": "GDELT/politico.eu",
+    "url_source": "https://www.politico.eu/article/4-dead-dozens-injured-following-russian-strikes-ukrainian-city/",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Russie - Ukraine"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "5e60a044fcf830c6",
+    "categorie": "geopolitique",
+    "titre_affiche": "Russia kills four as Ukraine attacks Crimean bridge",
+    "horodatage_utc": "2026-12-20T12:15:00+00:00",
+    "source_nom": "GDELT/dailyliberal.com.au",
+    "url_source": "https://www.dailyliberal.com.au/story/9412558/russia-kills-four-as-ukraine-attacks-crimean-bridge/",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Russie - Ukraine"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "c955803be1cf2d61",
+    "categorie": "geopolitique",
+    "titre_affiche": "En Ukraine , le maire de Sloviansk exhorte les familles à profiter de la trêve de Noël pour évacuer la ville",
+    "horodatage_utc": "2026-12-20T12:15:00+00:00",
+    "source_nom": "GDELT/nicematin.com",
+    "url_source": "https://www.nicematin.com/societe/conflits/en-ukraine-le-maire-de-sloviansk-exhorte-les-familles-a-profiter-de-la-treve-de-noel-pour-evacuer-la-ville-10778411",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Russie - Ukraine"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "5680197610d1b286",
+    "categorie": "geopolitique",
+    "titre_affiche": "In Kharkiv , Some People collective keeps culture alive despite war – Ghanamma . com",
+    "horodatage_utc": "2026-12-20T12:15:00+00:00",
+    "source_nom": "GDELT/ghanamma.com",
+    "url_source": "https://www.ghanamma.com/2026/12/20/in-kharkiv-some-people-collective-keeps-culture-alive-despite-war-3/",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Conflits et sécurité"
+    ],
+    "portee": "contexte",
+    "nouveaute": true
+  },
+  {
+    "id": "591d8b20c15dbbf4",
+    "categorie": "geopolitique",
+    "titre_affiche": "Trump prepara i botti di fine anno a lavana ? centinaia di marines sono arrivati a guantanamo",
+    "horodatage_utc": "2026-12-20T12:15:00+00:00",
+    "source_nom": "GDELT/dagospia.com",
+    "url_source": "https://www.dagospia.com/politica/trump-prepara-i-botti-anno-l-avana-centinaia-marines-arrivati-guantanamo-497874",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Élections et politique intérieure"
+    ],
+    "portee": "contexte",
+    "nouveaute": true
   },
   {
     "id": "4d29d2793d4d7027",
@@ -1624,205 +1821,6 @@
     "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Semi-conducteurs et IA (contrôles à l'export)"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "6cbac08dfe3c1973",
-    "categorie": "geopolitique",
-    "titre_affiche": "Argentina cancels 2027 primary elections in boost to Milei",
-    "horodatage_utc": "2026-12-16T21:55:51+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/e8ebf4a9-e296-4b8d-a351-bdad5a1823ec?syn-25a6b1a6=1",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Élections et politique intérieure"
-    ],
-    "portee": "contexte",
-    "nouveaute": false
-  },
-  {
-    "id": "2b6b27adc504d120",
-    "categorie": "geopolitique",
-    "titre_affiche": "M 4.9 - 64 km NE of Ossora, Russia",
-    "horodatage_utc": "2026-12-16T21:12:01+00:00",
-    "source_nom": "USGS - seismes 4.5 et plus",
-    "url_source": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6m1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par USGS - seismes 4.5 et plus. Elle se rattache à : Russie - Ukraine. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Russie - Ukraine"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "61478482aa03837c",
-    "categorie": "geopolitique",
-    "titre_affiche": "Top Fed official warns of threat to financial stability from AI boom",
-    "horodatage_utc": "2026-12-16T21:01:39+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/23ab4256-96d2-4321-b0ef-de661412e14e?syn-25a6b1a6=1",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Politique monétaire (Fed, BCE)"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "15be3143813d0199",
-    "categorie": "geopolitique",
-    "titre_affiche": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
-    "horodatage_utc": "2026-12-16T20:33:59+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/12/16/trump-crypto-world-liberty-financial-losses.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Crypto-actifs",
-      "Élections et politique intérieure"
-    ],
-    "portee": "actif_direct",
-    "nouveaute": false
-  },
-  {
-    "id": "1b279e54f89ad5f0",
-    "categorie": "geopolitique",
-    "titre_affiche": "Alleged conman inserted himself into US-Iran talks",
-    "horodatage_utc": "2026-12-16T20:30:09+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/219b5814-aafc-4874-9586-4adc6dd5df82?syn-25a6b1a6=1",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Iran - États-Unis"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "2b194a1babd377bd",
-    "categorie": "geopolitique",
-    "titre_affiche": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
-    "horodatage_utc": "2026-12-16T19:15:44+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Actions et technologie"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "d233c4f86fd8879b",
-    "categorie": "geopolitique",
-    "titre_affiche": "Nvidia nears $17bn chip sale to Anthropic in Wall Street financing deal",
-    "horodatage_utc": "2026-12-16T19:06:40+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/37126882-07b0-4905-be2b-3f07de47f34e?syn-25a6b1a6=1",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Semi-conducteurs et IA (contrôles à l'export)"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "32ef086857b5e92b",
-    "categorie": "geopolitique",
-    "titre_affiche": "M 4.8 - 268 km SSW of Severo-Kuril’sk, Russia",
-    "horodatage_utc": "2026-12-16T18:22:00+00:00",
-    "source_nom": "USGS - seismes 4.5 et plus",
-    "url_source": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6k3",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Russie - Ukraine"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "ceba6531af9693eb",
-    "categorie": "geopolitique",
-    "titre_affiche": "Nvidia executive takes on duties of employee Huang had affair with",
-    "horodatage_utc": "2026-12-16T17:23:10+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/04bf845b-448b-40c5-b052-00b04f9f0436?syn-25a6b1a6=1",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Politique monétaire (Fed, BCE)",
-      "Semi-conducteurs et IA (contrôles à l'export)"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "92de251b5f5294f2",
-    "categorie": "geopolitique",
-    "titre_affiche": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
-    "horodatage_utc": "2026-12-16T16:39:42+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Cyberattaques sur infrastructures et plateformes"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "171e3dfaf0ebac12",
-    "categorie": "geopolitique",
-    "titre_affiche": "Iran steps up attacks on tankers around Strait of Hormuz to squeeze oil trade",
-    "horodatage_utc": "2026-12-16T16:36:33+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/4cd7dc53-ae26-4334-bc1f-3c11f7c075c6?syn-25a6b1a6=1",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Israël - Gaza",
-      "Iran - États-Unis",
-      "Tensions énergétiques"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "7e26dec3805eb3c9",
-    "categorie": "geopolitique",
-    "titre_affiche": "House Democrats seek to pause SpaceX federal funds until Ukraine Starlink probes are complete",
-    "horodatage_utc": "2026-12-16T14:45:46+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/12/16/dems-bill-would-pause-spacex-federal-funds-until-starlink-probes-done.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Russie - Ukraine"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "d6128cfd04cbaa9b",
-    "categorie": "geopolitique",
-    "titre_affiche": "Bowman, Cross Currents in the U.S. Economy and Outlook for Monetary Policy",
-    "horodatage_utc": "2026-12-16T14:00:00+00:00",
-    "source_nom": "Federal Reserve - discours et auditions",
-    "url_source": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Politique monétaire (Fed, BCE)"
     ],
     "portee": "influence",
     "nouveaute": false
