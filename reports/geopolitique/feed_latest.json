@@ -1,18 +1,124 @@
 [
   {
+    "id": "d11cbb054747a9c3",
+    "categorie": "geopolitique",
+    "titre_affiche": "AI chip export control bills up for House vote in Nvidia scandal's wake",
+    "horodatage_utc": "2026-12-21T19:15:23+00:00",
+    "source_nom": "CNBC Technology",
+    "url_source": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Semi-conducteurs et IA (contrôles à l'export). Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Semi-conducteurs et IA (contrôles à l'export)"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "80337a0e08fcc5ef",
+    "categorie": "geopolitique",
+    "titre_affiche": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
+    "horodatage_utc": "2026-12-21T18:37:32+00:00",
+    "source_nom": "CNBC Technology",
+    "url_source": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Élections et politique intérieure. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Élections et politique intérieure"
+    ],
+    "portee": "contexte",
+    "nouveaute": true
+  },
+  {
+    "id": "2510473beab68bcf",
+    "categorie": "geopolitique",
+    "titre_affiche": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
+    "horodatage_utc": "2026-12-21T15:53:48+00:00",
+    "source_nom": "CNBC Technology",
+    "url_source": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Actions et technologie. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Actions et technologie"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "d8660d0af1c87c9c",
+    "categorie": "geopolitique",
+    "titre_affiche": "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks",
+    "horodatage_utc": "2026-12-21T15:16:25+00:00",
+    "source_nom": "CNBC Technology",
+    "url_source": "https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Actions et technologie, Cyberattaques sur infrastructures et plateformes. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Actions et technologie",
+      "Cyberattaques sur infrastructures et plateformes"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "b58e83fd8db4a401",
+    "categorie": "geopolitique",
+    "titre_affiche": "Anthropic is joining the Nasdaq-100. What it means for index fund investors",
+    "horodatage_utc": "2026-12-21T13:15:01+00:00",
+    "source_nom": "CNBC Technology",
+    "url_source": "https://www.cnbc.com/2026/12/21/anthropic-nasdaq-100-index-funds.html",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Actions et technologie. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Actions et technologie"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "2a3f15e5c2729c5f",
+    "categorie": "geopolitique",
+    "titre_affiche": "The Trump presidency could implode",
+    "horodatage_utc": "2026-12-21T12:13:20+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/b3e7cf9f-5f08-4ffd-a7ca-5466e2774abb?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Élections et politique intérieure. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Élections et politique intérieure"
+    ],
+    "portee": "contexte",
+    "nouveaute": true
+  },
+  {
+    "id": "55c782aec9e5eff6",
+    "categorie": "geopolitique",
+    "titre_affiche": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
+    "horodatage_utc": "2026-12-21T11:00:00+00:00",
+    "source_nom": "BCE - communiques",
+    "url_source": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par BCE - communiques. Elle se rattache à : Politique monétaire (Fed, BCE). Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Politique monétaire (Fed, BCE)"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
     "id": "4d70b840a784d498",
     "categorie": "geopolitique",
     "titre_affiche": "Abramovich helped Kremlin build sanctions-busting network, say insiders",
     "horodatage_utc": "2026-12-21T05:00:04+00:00",
     "source_nom": "Financial Times",
     "url_source": "https://www.ft.com/content/81145e9f-60c9-48e9-9015-5d350969cbbc?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Russie - Ukraine. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Russie - Ukraine"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "773909f30c433886",
@@ -44,6 +150,21 @@
     ],
     "portee": "influence",
     "nouveaute": false
+  },
+  {
+    "id": "ffb6bdc838ccd2ba",
+    "categorie": "geopolitique",
+    "titre_affiche": "Philip R. Lane: The December 2026 monetary policy decision",
+    "horodatage_utc": "2026-12-21T00:00:00+00:00",
+    "source_nom": "BCE - communiques",
+    "url_source": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par BCE - communiques. Elle se rattache à : Politique monétaire (Fed, BCE). Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Politique monétaire (Fed, BCE)"
+    ],
+    "portee": "influence",
+    "nouveaute": true
   },
   {
     "id": "536a77f94f3ae0ae",
@@ -1699,128 +1820,6 @@
     "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Russie - Ukraine"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "e0ba8a851a1c6d85",
-    "categorie": "geopolitique",
-    "titre_affiche": "M 4.9 - 55 km ENE of Ossora, Russia",
-    "horodatage_utc": "2026-12-17T00:06:25+00:00",
-    "source_nom": "USGS - seismes 4.5 et plus",
-    "url_source": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6nv",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Russie - Ukraine"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "8fca58b1bf1bd641",
-    "categorie": "geopolitique",
-    "titre_affiche": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
-    "horodatage_utc": "2026-12-16T23:48:39+00:00",
-    "source_nom": "CNBC Finance",
-    "url_source": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Élections et politique intérieure"
-    ],
-    "portee": "contexte",
-    "nouveaute": false
-  },
-  {
-    "id": "c8eec6fa870954a5",
-    "categorie": "geopolitique",
-    "titre_affiche": "Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan",
-    "horodatage_utc": "2026-12-16T23:18:14+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/12/16/abbott-cements-legacy-with-tsmcs-22-billion-texas-expansion-plan.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Semi-conducteurs et IA (contrôles à l'export)"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "ad79fc7b6aa019cd",
-    "categorie": "geopolitique",
-    "titre_affiche": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
-    "horodatage_utc": "2026-12-16T23:11:24+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Semi-conducteurs et IA (contrôles à l'export)"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "b6fbd1364118f3d2",
-    "categorie": "geopolitique",
-    "titre_affiche": "Uber snaps record losing streak as robotaxi pressure drags on the stock",
-    "horodatage_utc": "2026-12-16T22:45:46+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/12/16/uber-stock-robotaxi-pressures.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Actions et technologie"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "ca81aab99e13e301",
-    "categorie": "geopolitique",
-    "titre_affiche": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
-    "horodatage_utc": "2026-12-16T22:44:02+00:00",
-    "source_nom": "CNBC Finance",
-    "url_source": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Taux et obligations",
-      "Banques, crédit et appétit pour le risque",
-      "Cyberattaques sur infrastructures et plateformes"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "2757f584b98172c3",
-    "categorie": "geopolitique",
-    "titre_affiche": "Charles Schwab's Thinkorswim trading platform experiencing outage",
-    "horodatage_utc": "2026-12-16T22:11:21+00:00",
-    "source_nom": "CNBC Finance",
-    "url_source": "https://www.cnbc.com/2026/12/16/charles-schwab-thinkorswim-trading-platform-issue.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Cyberattaques sur infrastructures et plateformes"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "526a07057e176e23",
-    "categorie": "geopolitique",
-    "titre_affiche": "Nvidia shares fall below $120 mark to lowest close since May 2025",
-    "horodatage_utc": "2026-12-16T22:00:23+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Actions et technologie"
     ],
     "portee": "influence",
     "nouveaute": false
