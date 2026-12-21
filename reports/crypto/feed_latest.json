@@ -1,5 +1,20 @@
 [
   {
+    "id": "bbb5ff86f047363d",
+    "categorie": "crypto",
+    "titre_affiche": "Ethereum OG moves $152 million in ETH after six years of dormancy",
+    "horodatage_utc": "2026-12-21T08:26:17+00:00",
+    "source_nom": "The Block",
+    "url_source": "https://www.theblock.co/news/markets/2026-12-21-ethereum-og-moves-152-million-worth-eth-456264",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par The Block. Elle mentionne : ETH. Le cours de ETH varie de 2.65315 % sur les dernières 24 heures.",
+    "tickers_ou_themes_lies": [
+      "ETH"
+    ],
+    "portee": "actif_direct",
+    "nouveaute": true
+  },
+  {
     "id": "cb93b37ac14f37cb",
     "categorie": "crypto",
     "titre_affiche": "Bitcoin developers clash over Hashstone quantum upgrade as Waystone co-author warns of ‘systemic risk’",
@@ -1782,21 +1797,6 @@
     "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "BTC"
-    ],
-    "portee": "actif_direct",
-    "nouveaute": false
-  },
-  {
-    "id": "f8a30342502a99fb",
-    "categorie": "crypto",
-    "titre_affiche": "Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade",
-    "horodatage_utc": "2026-12-04T15:10:31+00:00",
-    "source_nom": "CoinDesk",
-    "url_source": "https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "ETH"
     ],
     "portee": "actif_direct",
     "nouveaute": false

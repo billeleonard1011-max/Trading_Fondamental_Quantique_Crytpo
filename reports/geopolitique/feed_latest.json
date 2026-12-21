@@ -1,18 +1,33 @@
 [
   {
+    "id": "4d70b840a784d498",
+    "categorie": "geopolitique",
+    "titre_affiche": "Abramovich helped Kremlin build sanctions-busting network, say insiders",
+    "horodatage_utc": "2026-12-21T05:00:04+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/81145e9f-60c9-48e9-9015-5d350969cbbc?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Russie - Ukraine. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Russie - Ukraine"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
     "id": "773909f30c433886",
     "categorie": "geopolitique",
     "titre_affiche": "Nvidia customer Megaspeed could face further action in Singapore",
-    "horodatage_utc": "2026-12-21T02:02:34+00:00",
+    "horodatage_utc": "2026-12-21T03:38:01+00:00",
     "source_nom": "CNBC Technology",
     "url_source": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Semi-conducteurs et IA (contrôles à l'export). Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Semi-conducteurs et IA (contrôles à l'export)"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "171f5e7924155d5a",
@@ -21,14 +36,14 @@
     "horodatage_utc": "2026-12-21T00:40:10+00:00",
     "source_nom": "Financial Times",
     "url_source": "https://www.ft.com/content/e3e83639-086c-47c1-97d6-02b31f2eb291?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Taux et obligations, Inflation et prix. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Taux et obligations",
       "Inflation et prix"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "536a77f94f3ae0ae",
@@ -1806,21 +1821,6 @@
     "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Actions et technologie"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "da7f0beac1f1fadb",
-    "categorie": "geopolitique",
-    "titre_affiche": "Samsung ups Texas investment to $133 billion, will build three more chip fabs",
-    "horodatage_utc": "2026-12-16T21:58:12+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Semi-conducteurs et IA (contrôles à l'export)"
     ],
     "portee": "influence",
     "nouveaute": false
