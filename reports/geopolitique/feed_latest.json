@@ -1,5 +1,111 @@
 [
   {
+    "id": "91a93e59f277d438",
+    "categorie": "geopolitique",
+    "titre_affiche": "Chip stocks fall after House passes bill tightening AI export controls",
+    "horodatage_utc": "2026-12-22T15:58:51+00:00",
+    "source_nom": "CNBC Technology",
+    "url_source": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Semi-conducteurs et IA (contrôles à l'export), Sanctions. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Semi-conducteurs et IA (contrôles à l'export)",
+      "Sanctions"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "4e88cff19778bc53",
+    "categorie": "geopolitique",
+    "titre_affiche": "Chip stocks fall on US export curbs",
+    "horodatage_utc": "2026-12-22T15:35:12+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/e067585f-172f-41df-9175-4821b3e83215?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Semi-conducteurs et IA (contrôles à l'export). Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Semi-conducteurs et IA (contrôles à l'export)"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "1b394a663f14c68f",
+    "categorie": "geopolitique",
+    "titre_affiche": "Spanish court upholds Andrea Orcel’s Santander payout claim",
+    "horodatage_utc": "2026-12-22T15:08:52+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/fed7d6e2-1430-43e2-ad55-8d33a3ba6c0a?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Banques, crédit et appétit pour le risque. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Banques, crédit et appétit pour le risque"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "80337a0e08fcc5ef",
+    "categorie": "geopolitique",
+    "titre_affiche": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
+    "horodatage_utc": "2026-12-22T14:56:38+00:00",
+    "source_nom": "CNBC Technology",
+    "url_source": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Élections et politique intérieure"
+    ],
+    "portee": "contexte",
+    "nouveaute": false
+  },
+  {
+    "id": "22d20a07a63a2f06",
+    "categorie": "geopolitique",
+    "titre_affiche": "M 4.5 - 203 km ESE of Ust’-Kamchatsk Staryy, Russia",
+    "horodatage_utc": "2026-12-22T12:37:00+00:00",
+    "source_nom": "USGS - seismes 4.5 et plus",
+    "url_source": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7vj",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par USGS - seismes 4.5 et plus. Elle se rattache à : Russie - Ukraine. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Russie - Ukraine"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "205fd77e72c6d0a6",
+    "categorie": "geopolitique",
+    "titre_affiche": "European bank stocks set for worst year since 2022",
+    "horodatage_utc": "2026-12-22T11:00:03+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/7151c063-5106-466a-b450-fb6e15bdf00f?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Banques, crédit et appétit pour le risque. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Banques, crédit et appétit pour le risque"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "1e5b4db0ff4293bb",
+    "categorie": "geopolitique",
+    "titre_affiche": "China summons its chipmakers over threat from new US controls",
+    "horodatage_utc": "2026-12-22T08:56:04+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/c1b84838-575f-4ec2-a9f6-05d81f144bb2?syn-25a6b1a6=1",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Semi-conducteurs et IA (contrôles à l'export)"
+    ],
+    "portee": "influence",
+    "nouveaute": false
+  },
+  {
     "id": "17cde035edf893a4",
     "categorie": "geopolitique",
     "titre_affiche": "ASML shares fall 3% after House passes bill tightening AI export controls",
@@ -22,14 +128,14 @@
     "horodatage_utc": "2026-12-22T08:14:55+00:00",
     "source_nom": "Financial Times",
     "url_source": "https://www.ft.com/content/3b0a28cf-fb16-4eca-b7cc-ad0a500ea35e?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Semi-conducteurs et IA (contrôles à l'export), Sanctions. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Semi-conducteurs et IA (contrôles à l'export)",
       "Sanctions"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "9f8ebbc42095393a",
@@ -38,13 +144,13 @@
     "horodatage_utc": "2026-12-22T08:03:00+00:00",
     "source_nom": "CNBC Technology",
     "url_source": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Dollar et devises. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Dollar et devises"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "576e7d5691800e44",
@@ -63,35 +169,20 @@
     "nouveaute": false
   },
   {
-    "id": "1e5b4db0ff4293bb",
-    "categorie": "geopolitique",
-    "titre_affiche": "China summons its chipmakers over threat from new US controls",
-    "horodatage_utc": "2026-12-22T05:12:13+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/c1b84838-575f-4ec2-a9f6-05d81f144bb2?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Semi-conducteurs et IA (contrôles à l'export). Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Semi-conducteurs et IA (contrôles à l'export)"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
     "id": "f42bbb434a3b59c4",
     "categorie": "geopolitique",
     "titre_affiche": "Euro set for biggest yearly drop in more than a decade",
     "horodatage_utc": "2026-12-22T05:00:14+00:00",
     "source_nom": "Financial Times",
     "url_source": "https://www.ft.com/content/48c52399-8d00-40d8-a6a9-28c56d3ad602?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Dollar et devises, Banques, crédit et appétit pour le risque. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Dollar et devises",
       "Banques, crédit et appétit pour le risque"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "1dcb699436529240",
@@ -242,21 +333,6 @@
     ],
     "portee": "contexte",
     "nouveaute": true
-  },
-  {
-    "id": "80337a0e08fcc5ef",
-    "categorie": "geopolitique",
-    "titre_affiche": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
-    "horodatage_utc": "2026-12-21T21:04:44+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Élections et politique intérieure"
-    ],
-    "portee": "contexte",
-    "nouveaute": false
   },
   {
     "id": "74a6cce094040305",
@@ -1739,84 +1815,6 @@
     "horodatage_utc": "2026-12-17T13:06:02+00:00",
     "source_nom": "CNBC Technology",
     "url_source": "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Actions et technologie"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "f2decf80525cffc0",
-    "categorie": "geopolitique",
-    "titre_affiche": "RBC aims to elbow in to Wall Street’s lucrative hedge fund servicing business",
-    "horodatage_utc": "2026-12-17T13:00:00+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/50a3e220-fad2-4be0-b352-70d637bb9e20?syn-25a6b1a6=1",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Actions et technologie",
-      "Banques, crédit et appétit pour le risque"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "467ca079ffcf6b01",
-    "categorie": "geopolitique",
-    "titre_affiche": "Chip stocks rally ahead of Lutnick's Nvidia grilling",
-    "horodatage_utc": "2026-12-17T12:43:19+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/12/17/nvidia-lutnick-testimony-chips-tech-rebound.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Semi-conducteurs et IA (contrôles à l'export)",
-      "Sanctions"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "4c0987bd7f8b8a2e",
-    "categorie": "geopolitique",
-    "titre_affiche": "Senate Banking chair Tim Scott to ask Lutnick if U.S. was too slow to stop advanced Nvidia chips from reaching China",
-    "horodatage_utc": "2026-12-17T12:40:35+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/12/17/tim-scott-lutnick-chip-exports-china.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Semi-conducteurs et IA (contrôles à l'export)"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "ab0d8e004c3eddf7",
-    "categorie": "geopolitique",
-    "titre_affiche": "Government involvement in picking CEOs meets overwhelming opposition, CNBC survey finds",
-    "horodatage_utc": "2026-12-17T10:30:01+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/12/17/trump-nvidia-ceo-government-intervention-cnbc-survey.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Actions et technologie",
-      "Élections et politique intérieure"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "40c98f52eb56630b",
-    "categorie": "geopolitique",
-    "titre_affiche": "Wall Street under pressure as 2026 gains slip away",
-    "horodatage_utc": "2026-12-17T10:12:13+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/12/16/briefing-room-stock-markets-sell-off.html",
     "a_une_analyse_interne": false,
     "analyse_interne": null,
     "tickers_ou_themes_lies": [
