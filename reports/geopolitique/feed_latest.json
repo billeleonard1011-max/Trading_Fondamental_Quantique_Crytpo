@@ -1,5 +1,201 @@
 [
   {
+    "id": "52494d8f5ad02a17",
+    "categorie": "geopolitique",
+    "titre_affiche": "M 4.9 - 176 km SE of Vilyuchinsk, Russia",
+    "horodatage_utc": "2026-12-22T01:30:32+00:00",
+    "source_nom": "USGS - seismes 4.5 et plus",
+    "url_source": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7tf",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par USGS - seismes 4.5 et plus. Elle se rattache à : Russie - Ukraine. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Russie - Ukraine"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "eeacb758d9a1c804",
+    "categorie": "geopolitique",
+    "titre_affiche": "India looks to increase foreign ownership in public sector banks",
+    "horodatage_utc": "2026-12-22T01:30:03+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/1acd8be5-a828-401e-8a68-53f19ecfdf81?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Banques, crédit et appétit pour le risque. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Banques, crédit et appétit pour le risque"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "576e7d5691800e44",
+    "categorie": "geopolitique",
+    "titre_affiche": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
+    "horodatage_utc": "2026-12-22T01:14:14+00:00",
+    "source_nom": "CNBC Finance",
+    "url_source": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par CNBC Finance. Elle se rattache à : Catastrophes naturelles, Conflits et sécurité. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Catastrophes naturelles",
+      "Conflits et sécurité"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "6d3d1295aa6db182",
+    "categorie": "geopolitique",
+    "titre_affiche": "Small businesses are betting against their own losses. Here’s how it could pay off",
+    "horodatage_utc": "2026-12-22T01:08:17+00:00",
+    "source_nom": "CNBC Finance",
+    "url_source": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Politique monétaire (Fed, BCE)"
+    ],
+    "portee": "influence",
+    "nouveaute": false
+  },
+  {
+    "id": "ab2a20866753f18f",
+    "categorie": "geopolitique",
+    "titre_affiche": "US lawmakers vote for sweeping controls on AI chip exports to China",
+    "horodatage_utc": "2026-12-22T00:55:14+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/e517cb5f-6522-4c66-af47-6707fc99d8ae?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Semi-conducteurs et IA (contrôles à l'export). Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Semi-conducteurs et IA (contrôles à l'export)"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "2510473beab68bcf",
+    "categorie": "geopolitique",
+    "titre_affiche": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
+    "horodatage_utc": "2026-12-22T00:32:05+00:00",
+    "source_nom": "CNBC Technology",
+    "url_source": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Actions et technologie"
+    ],
+    "portee": "influence",
+    "nouveaute": false
+  },
+  {
+    "id": "4e8a63c67ee86949",
+    "categorie": "geopolitique",
+    "titre_affiche": "‘Two birds, one stone’ — Cramer says these 2 networking stocks double as cyber plays",
+    "horodatage_utc": "2026-12-22T00:12:34+00:00",
+    "source_nom": "CNBC Technology",
+    "url_source": "https://www.cnbc.com/2026/12/21/jim-cramer-says-these-2-networking-stocks-double-as-cyber-plays.html",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Cyberattaques sur infrastructures et plateformes. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Cyberattaques sur infrastructures et plateformes"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "19eb4625f847a9bf",
+    "categorie": "geopolitique",
+    "titre_affiche": "Jim Cramer breaks down the catalysts behind Wall Street’s remarkable turnaround",
+    "horodatage_utc": "2026-12-21T23:25:01+00:00",
+    "source_nom": "CNBC Technology",
+    "url_source": "https://www.cnbc.com/2026/12/21/cramer-breaks-down-catalysts-behind-wall-streets-shocking-turnaround.html",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Actions et technologie. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Actions et technologie"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "b00a9d09f443c47c",
+    "categorie": "geopolitique",
+    "titre_affiche": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+    "horodatage_utc": "2026-12-21T22:08:11+00:00",
+    "source_nom": "CNBC Technology",
+    "url_source": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Semi-conducteurs et IA (contrôles à l'export). Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Semi-conducteurs et IA (contrôles à l'export)"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "2dfdb5d03b02dda0",
+    "categorie": "geopolitique",
+    "titre_affiche": "Musk and SpaceX donation to Trump Accounts could top $20bn",
+    "horodatage_utc": "2026-12-21T21:59:01+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/f3c17260-3955-4ae3-96f8-0a94ab97c3f8?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Élections et politique intérieure. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Élections et politique intérieure"
+    ],
+    "portee": "contexte",
+    "nouveaute": true
+  },
+  {
+    "id": "80337a0e08fcc5ef",
+    "categorie": "geopolitique",
+    "titre_affiche": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
+    "horodatage_utc": "2026-12-21T21:04:44+00:00",
+    "source_nom": "CNBC Technology",
+    "url_source": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Élections et politique intérieure"
+    ],
+    "portee": "contexte",
+    "nouveaute": false
+  },
+  {
+    "id": "74a6cce094040305",
+    "categorie": "geopolitique",
+    "titre_affiche": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+    "horodatage_utc": "2026-12-21T21:00:00+00:00",
+    "source_nom": "Federal Reserve - communiques",
+    "url_source": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Politique monétaire (Fed, BCE)"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "258e5c4960ea73ca",
+    "categorie": "geopolitique",
+    "titre_affiche": "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees",
+    "horodatage_utc": "2026-12-21T20:09:14+00:00",
+    "source_nom": "CNBC Technology",
+    "url_source": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Actions et technologie"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
     "id": "d11cbb054747a9c3",
     "categorie": "geopolitique",
     "titre_affiche": "AI chip export control bills up for House vote in Nvidia scandal's wake",
@@ -15,50 +211,20 @@
     "nouveaute": true
   },
   {
-    "id": "80337a0e08fcc5ef",
-    "categorie": "geopolitique",
-    "titre_affiche": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
-    "horodatage_utc": "2026-12-21T18:37:32+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Élections et politique intérieure. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Élections et politique intérieure"
-    ],
-    "portee": "contexte",
-    "nouveaute": true
-  },
-  {
-    "id": "2510473beab68bcf",
-    "categorie": "geopolitique",
-    "titre_affiche": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
-    "horodatage_utc": "2026-12-21T15:53:48+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Actions et technologie. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Actions et technologie"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
     "id": "d8660d0af1c87c9c",
     "categorie": "geopolitique",
     "titre_affiche": "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks",
     "horodatage_utc": "2026-12-21T15:16:25+00:00",
     "source_nom": "CNBC Technology",
     "url_source": "https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Actions et technologie, Cyberattaques sur infrastructures et plateformes. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Actions et technologie",
       "Cyberattaques sur infrastructures et plateformes"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "b58e83fd8db4a401",
@@ -67,13 +233,13 @@
     "horodatage_utc": "2026-12-21T13:15:01+00:00",
     "source_nom": "CNBC Technology",
     "url_source": "https://www.cnbc.com/2026/12/21/anthropic-nasdaq-100-index-funds.html",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Actions et technologie. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Actions et technologie"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "2a3f15e5c2729c5f",
@@ -82,13 +248,13 @@
     "horodatage_utc": "2026-12-21T12:13:20+00:00",
     "source_nom": "Financial Times",
     "url_source": "https://www.ft.com/content/b3e7cf9f-5f08-4ffd-a7ca-5466e2774abb?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Élections et politique intérieure. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Élections et politique intérieure"
     ],
     "portee": "contexte",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "55c782aec9e5eff6",
@@ -97,13 +263,13 @@
     "horodatage_utc": "2026-12-21T11:00:00+00:00",
     "source_nom": "BCE - communiques",
     "url_source": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par BCE - communiques. Elle se rattache à : Politique monétaire (Fed, BCE). Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Politique monétaire (Fed, BCE)"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "4d70b840a784d498",
@@ -1655,173 +1821,5 @@
     ],
     "portee": "influence",
     "nouveaute": true
-  },
-  {
-    "id": "bedb6522b5c32bc0",
-    "categorie": "geopolitique",
-    "titre_affiche": "Democrats probe Trump DoJ’s ‘failure’ to investigate Jensen Huang case",
-    "horodatage_utc": "2026-12-17T09:45:06+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/b236bcdf-80b3-4f05-9e0c-9e54a0e0f125?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Élections et politique intérieure. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Élections et politique intérieure"
-    ],
-    "portee": "contexte",
-    "nouveaute": true
-  },
-  {
-    "id": "ef25c1a1bf386f57",
-    "categorie": "geopolitique",
-    "titre_affiche": "Philippines’ Sara Duterte removed from vice-presidency after Senate trial",
-    "horodatage_utc": "2026-12-17T09:32:30+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/a0dec830-1937-40f0-8519-c58402c6bdfd?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Élections et politique intérieure. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Élections et politique intérieure"
-    ],
-    "portee": "contexte",
-    "nouveaute": true
-  },
-  {
-    "id": "09c537a1c7021623",
-    "categorie": "geopolitique",
-    "titre_affiche": "Trump vetoes bill to release more Epstein files",
-    "horodatage_utc": "2026-12-17T06:41:55+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/ff204306-3043-48f3-b521-2dbd0bdcd169?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Élections et politique intérieure. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Élections et politique intérieure"
-    ],
-    "portee": "contexte",
-    "nouveaute": true
-  },
-  {
-    "id": "6d3d1295aa6db182",
-    "categorie": "geopolitique",
-    "titre_affiche": "Small businesses are betting against their own losses. Here’s how it could pay off",
-    "horodatage_utc": "2026-12-17T05:07:40+00:00",
-    "source_nom": "CNBC Finance",
-    "url_source": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Politique monétaire (Fed, BCE)"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "577e8af980d9873f",
-    "categorie": "geopolitique",
-    "titre_affiche": "Gulf states seek their own paths out of Iran crosshairs",
-    "horodatage_utc": "2026-12-17T05:00:17+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/e58d95df-6c8e-401b-bfba-a960f5e6dcec?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Iran - États-Unis. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Iran - États-Unis"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "c883d2bd3b9b6179",
-    "categorie": "geopolitique",
-    "titre_affiche": "The ghosts of corrections past",
-    "horodatage_utc": "2026-12-17T05:00:16+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/4ee03488-a81c-4dad-91e3-bf3e5d8b79a3?syn-25a6b1a6=1",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Politique monétaire (Fed, BCE)"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "03ce61222c943d8f",
-    "categorie": "geopolitique",
-    "titre_affiche": "US and UK banks enjoy $2.2tn boost from watered-down capital rules",
-    "horodatage_utc": "2026-12-17T05:00:16+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/ac36022c-be20-4b5e-943e-bae562df7d25?syn-25a6b1a6=1",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Banques, crédit et appétit pour le risque",
-      "Élections et politique intérieure"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "f5861f2e1de5cae5",
-    "categorie": "geopolitique",
-    "titre_affiche": "Can Nvidia remain the central bank of AI?",
-    "horodatage_utc": "2026-12-17T05:00:16+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/c414dcd8-6714-4ddd-94d1-30a7db3d9157",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Politique monétaire (Fed, BCE)",
-      "Semi-conducteurs et IA (contrôles à l'export)"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "36f2d4b866c769bb",
-    "categorie": "geopolitique",
-    "titre_affiche": "Japan interest rates could climb above 2% next year, economists say",
-    "horodatage_utc": "2026-12-17T03:51:22+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/cb076129-462c-45b9-b0a0-23aa34c68b5c?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Politique monétaire (Fed, BCE). Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Politique monétaire (Fed, BCE)"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "fbc9ffe1dbb92083",
-    "categorie": "geopolitique",
-    "titre_affiche": "Microsoft and Amazon join Trump's voluntary AI safety pact",
-    "horodatage_utc": "2026-12-17T01:22:57+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Actions et technologie",
-      "Élections et politique intérieure"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "c7641ff02390fbc5",
-    "categorie": "geopolitique",
-    "titre_affiche": "M 4.6 - 58 km ENE of Ossora, Russia",
-    "horodatage_utc": "2026-12-17T00:06:27+00:00",
-    "source_nom": "USGS - seismes 4.5 et plus",
-    "url_source": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6md",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Russie - Ukraine"
-    ],
-    "portee": "influence",
-    "nouveaute": false
   }
 ]
