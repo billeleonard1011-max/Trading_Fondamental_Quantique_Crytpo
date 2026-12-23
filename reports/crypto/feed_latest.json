@@ -1,18 +1,33 @@
 [
   {
+    "id": "80fc6991771bf7a9",
+    "categorie": "crypto",
+    "titre_affiche": "Ethereum Foundation tests whether AI can handle the network’s future upgrades",
+    "horodatage_utc": "2026-12-23T14:55:49+00:00",
+    "source_nom": "The Block",
+    "url_source": "https://www.theblock.co/news/ecosystems/2026-12-23-ethereum-foundation-tests-whether-ai-can-handle-networks-future-upgrades-456647",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par The Block. Elle mentionne : ETH. Le cours de ETH varie de 2.65315 % sur les dernières 24 heures.",
+    "tickers_ou_themes_lies": [
+      "ETH"
+    ],
+    "portee": "actif_direct",
+    "nouveaute": true
+  },
+  {
     "id": "d8c64be2f318604b",
     "categorie": "crypto",
     "titre_affiche": "Zcash, bitcoin jump after Anthropic publishes cryptography research, Circle bets $300 million on Variational, and more",
     "horodatage_utc": "2026-12-23T06:00:00+00:00",
     "source_nom": "The Block",
     "url_source": "https://www.theblock.co/newsletters/the-daily/2026-12-23-zcash-bitcoin-jump-anthropic-cryptography-research-circle-300-million-variational-more-crypto-news-456621",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par The Block. Elle mentionne : BTC. Le cours de BTC varie de 0.60492 % sur les dernières 24 heures.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "BTC"
     ],
     "portee": "actif_direct",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "87ede1e2018396df",
@@ -1779,21 +1794,6 @@
     "horodatage_utc": "2026-12-04T22:13:31+00:00",
     "source_nom": "The Block",
     "url_source": "https://www.theblock.co/news/markets/2026-12-04-strategy-mstr-stock-lowest-since-2024-bitcoin-unrealized-losses-450739",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "BTC"
-    ],
-    "portee": "actif_direct",
-    "nouveaute": false
-  },
-  {
-    "id": "ccd9b2ce5eda630b",
-    "categorie": "crypto",
-    "titre_affiche": "Bitcoin’s plunge raises liquidation risk for Trump Media’s $200 million loan",
-    "horodatage_utc": "2026-12-04T20:22:40+00:00",
-    "source_nom": "CoinDesk",
-    "url_source": "https://www.coindesk.com/markets/2026/12/04/bitcoin-s-plunge-raises-liquidation-risk-for-trump-media-s-usd200-million-loan",
     "a_une_analyse_interne": false,
     "analyse_interne": null,
     "tickers_ou_themes_lies": [

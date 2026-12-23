@@ -1,19 +1,294 @@
 [
   {
+    "id": "af4db599d9d5bf5a",
+    "categorie": "geopolitique",
+    "titre_affiche": "Trump leaves open whether he’ll sign AI chip export control bill",
+    "horodatage_utc": "2026-12-23T16:04:16+00:00",
+    "source_nom": "CNBC Technology",
+    "url_source": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Semi-conducteurs et IA (contrôles à l'export)",
+      "Sanctions"
+    ],
+    "portee": "influence",
+    "nouveaute": false
+  },
+  {
+    "id": "b31dbbf451130864",
+    "categorie": "geopolitique",
+    "titre_affiche": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
+    "horodatage_utc": "2026-12-23T15:56:31+00:00",
+    "source_nom": "CNBC Finance",
+    "url_source": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Taux et obligations",
+      "Actions et technologie",
+      "Banques, crédit et appétit pour le risque"
+    ],
+    "portee": "influence",
+    "nouveaute": false
+  },
+  {
+    "id": "9eb66d9e1ff8e24f",
+    "categorie": "geopolitique",
+    "titre_affiche": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
+    "horodatage_utc": "2026-12-23T15:55:45+00:00",
+    "source_nom": "CNBC Finance",
+    "url_source": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Cyberattaques sur infrastructures et plateformes"
+    ],
+    "portee": "influence",
+    "nouveaute": false
+  },
+  {
+    "id": "f44052579c9f7fad",
+    "categorie": "geopolitique",
+    "titre_affiche": "UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power",
+    "horodatage_utc": "2026-12-23T15:46:24+00:00",
+    "source_nom": "CNBC Technology",
+    "url_source": "https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Élections et politique intérieure. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Élections et politique intérieure"
+    ],
+    "portee": "contexte",
+    "nouveaute": true
+  },
+  {
+    "id": "378d4b87efe34c4d",
+    "categorie": "geopolitique",
+    "titre_affiche": "Russian strikes pummel Ukraine ahead of Trump’s Christmas truce",
+    "horodatage_utc": "2026-12-23T14:37:33+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/e9095e5c-0624-4aa4-88cc-e4b207265b6f?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Russie - Ukraine. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Russie - Ukraine"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "e0c2480c0fce14c0",
+    "categorie": "geopolitique",
+    "titre_affiche": "US military holds drills near Guantánamo ; pushback against Cuba action grows",
+    "horodatage_utc": "2026-12-23T14:30:00+00:00",
+    "source_nom": "GDELT/newstribune.com",
+    "url_source": "https://www.newstribune.com/news/2026/dec/23/us-military-holds-drills-near-guantanamo-pushback/",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par GDELT/newstribune.com. Elle se rattache à : Conflits et sécurité. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Conflits et sécurité"
+    ],
+    "portee": "contexte",
+    "nouveaute": true
+  },
+  {
+    "id": "6881e364d811f187",
+    "categorie": "geopolitique",
+    "titre_affiche": "Fighter jets shoot down suspected drone flying over Finland airspace",
+    "horodatage_utc": "2026-12-23T14:30:00+00:00",
+    "source_nom": "GDELT/london-now.co.uk",
+    "url_source": "https://www.london-now.co.uk/news/national/26843542.fighter-jets-shoot-suspected-drone-flying-finlands-airspace/",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par GDELT/london-now.co.uk. Elle se rattache à : Conflits et sécurité. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Conflits et sécurité"
+    ],
+    "portee": "contexte",
+    "nouveaute": true
+  },
+  {
+    "id": "082ef297cadc17ce",
+    "categorie": "geopolitique",
+    "titre_affiche": "Rutte : Rusia nuk ka gjasa të sulmojë hapur një vend të NATO - s , jemi shumë më të fortë dhe Putini e di këtë",
+    "horodatage_utc": "2026-12-23T14:30:00+00:00",
+    "source_nom": "GDELT/24-ore.com",
+    "url_source": "https://24-ore.com/rutte-rusia-nuk-ka-gjasa-te-sulmoje-hapur-nje-vend-te-nato-s-jemi-shume-me-te-forte-dhe-putini-e-di-kete/",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par GDELT/24-ore.com. Elle se rattache à : Conflits et sécurité, Élections et politique intérieure. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Conflits et sécurité",
+      "Élections et politique intérieure"
+    ],
+    "portee": "contexte",
+    "nouveaute": true
+  },
+  {
+    "id": "33e91e82f9cf4643",
+    "categorie": "geopolitique",
+    "titre_affiche": "Ahead Of Christmas Cease - Fire , Russian Attacks Kill 9 In Ukraine",
+    "horodatage_utc": "2026-12-23T14:30:00+00:00",
+    "source_nom": "GDELT/europesun.com",
+    "url_source": "http://www.europesun.com/news/279520468/ahead-of-christmas-cease-fire-russian-attacks-kill-9-in-ukraine",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par GDELT/europesun.com. Elle se rattache à : Russie - Ukraine. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Russie - Ukraine"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "5652c13615e97eaa",
+    "categorie": "geopolitique",
+    "titre_affiche": "Ukraine - Russia war latest : Moscow launches massive ballistic barrage hours before Christmas ceasefire",
+    "horodatage_utc": "2026-12-23T14:30:00+00:00",
+    "source_nom": "GDELT/independent.co.uk",
+    "url_source": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-christmas-truce-strikes-b3107395.html",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par GDELT/independent.co.uk. Elle se rattache à : Russie - Ukraine. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Russie - Ukraine"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "a960210918bb0133",
+    "categorie": "geopolitique",
+    "titre_affiche": "Φινλανδία : Καταρρίφθηκε ύποπτο ιπτάμενο αντικείμενο , πιθανώς drone , βαθιά στον εναέριο χώρο της χώρας",
+    "horodatage_utc": "2026-12-23T14:30:00+00:00",
+    "source_nom": "GDELT/skai.gr",
+    "url_source": "https://www.skai.gr/news/world/finlandia-katarrifthike-ypopto-iptameno-antikeimeno-pithanos-drone-vathia-ston-enaerio-xor",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par GDELT/skai.gr. Elle se rattache à : Conflits et sécurité. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Conflits et sécurité"
+    ],
+    "portee": "contexte",
+    "nouveaute": true
+  },
+  {
+    "id": "1ce9c87ecc69c400",
+    "categorie": "geopolitique",
+    "titre_affiche": "Američka vojna moć i dalje se besmisleno rasipa , od Trumpovih grandioznih snova nije ostalo ništa",
+    "horodatage_utc": "2026-12-23T14:30:00+00:00",
+    "source_nom": "GDELT/vecernji.hr",
+    "url_source": "https://www.vecernji.hr/vijesti/americka-vojna-moc-i-dalje-se-besmisleno-rasipa-od-trumpovih-grandioznih-snova-nije-ostalo-nista-2024952",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Élections et politique intérieure"
+    ],
+    "portee": "contexte",
+    "nouveaute": true
+  },
+  {
+    "id": "da28bd6dc57ad175",
+    "categorie": "geopolitique",
+    "titre_affiche": "World shares are mixed after chip stocks sank on Wall Street , while Brent crude falls 3 %",
+    "horodatage_utc": "2026-12-23T14:30:00+00:00",
+    "source_nom": "GDELT/sandiegouniontribune.com",
+    "url_source": "https://www.sandiegouniontribune.com/2026/12/23/wall-street-chip-stocks-crude-prices/",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Semi-conducteurs et IA (contrôles à l'export)"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "7f6111d75182f5b3",
+    "categorie": "geopolitique",
+    "titre_affiche": "COMMENTARY : Howard Lutnick just made chips scandal look even worse | Jefferson City News Tribune",
+    "horodatage_utc": "2026-12-23T14:30:00+00:00",
+    "source_nom": "GDELT/newstribune.com",
+    "url_source": "https://www.newstribune.com/news/2026/dec/23/commentary-howard-lutnick-just-made-chips-scandal/",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Semi-conducteurs et IA (contrôles à l'export)"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "a3a978f4033513f3",
+    "categorie": "geopolitique",
+    "titre_affiche": "Brussels moves to ‘reset’ ties with Israel",
+    "horodatage_utc": "2026-12-23T13:18:56+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/564fb416-f3cd-4a58-bb9c-b5724c8bea23?syn-25a6b1a6=1",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Israël - Gaza"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "7da5dae784b17c62",
+    "categorie": "geopolitique",
+    "titre_affiche": "Oil prices to fall in 2027 as Middle East exports return, Wall Street banks forecast",
+    "horodatage_utc": "2026-12-23T12:00:07+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/a7d09468-8f83-47f5-993c-4f0d947a2294?syn-25a6b1a6=1",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Moyen-Orient (région)"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "1cd5263efd873dd8",
+    "categorie": "geopolitique",
+    "titre_affiche": "Trump reportedly warns AI chip export curbs risk ‘large-scale trade war’",
+    "horodatage_utc": "2026-12-23T11:06:44+00:00",
+    "source_nom": "CNBC Technology",
+    "url_source": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Commerce international (droits de douane)",
+      "Semi-conducteurs et IA (contrôles à l'export)"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "38bb43192d678cd4",
+    "categorie": "geopolitique",
+    "titre_affiche": "PwC boss sparked concern by downing whiskey on stage with Jensen Huang",
+    "horodatage_utc": "2026-12-23T11:00:02+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/ce4a3982-07a0-4d68-9eed-19e109665276?syn-25a6b1a6=1",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Actions et technologie"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
     "id": "1496b6820e5ef8bc",
     "categorie": "geopolitique",
     "titre_affiche": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
-    "horodatage_utc": "2026-12-23T06:00:01+00:00",
+    "horodatage_utc": "2026-12-23T08:46:15+00:00",
     "source_nom": "CNBC Technology",
     "url_source": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Politique monétaire (Fed, BCE), Semi-conducteurs et IA (contrôles à l'export). Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Politique monétaire (Fed, BCE)",
       "Semi-conducteurs et IA (contrôles à l'export)"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "9382ad8d18db657a",
@@ -22,13 +297,13 @@
     "horodatage_utc": "2026-12-23T05:00:13+00:00",
     "source_nom": "Financial Times",
     "url_source": "https://www.ft.com/content/9c5caedc-cac6-44b8-bd66-176f82ecbafd?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Actions et technologie. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Actions et technologie"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "d22f6828a141c92f",
@@ -73,22 +348,6 @@
     "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Actions et technologie"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "af4db599d9d5bf5a",
-    "categorie": "geopolitique",
-    "titre_affiche": "Trump leaves open whether he’ll sign AI chip export control bill",
-    "horodatage_utc": "2026-12-22T22:38:03+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Semi-conducteurs et IA (contrôles à l'export)",
-      "Sanctions"
     ],
     "portee": "influence",
     "nouveaute": false
@@ -140,6 +399,234 @@
     "nouveaute": false
   },
   {
+    "id": "ed8bf238de9eb8e9",
+    "categorie": "geopolitique",
+    "titre_affiche": "Illa advierte a PP y Vox : Si hay una invasión de competencias de Cataluña , iremos directos al Constitucional",
+    "horodatage_utc": "2026-12-22T18:15:00+00:00",
+    "source_nom": "GDELT/elplural.com",
+    "url_source": "https://www.elplural.com/autonomias/cataluna/illa-advierte-pp-vox-si-hay-invasion-competencias-cataluna-iremos-directos-constitucional_808040102",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Conflits et sécurité"
+    ],
+    "portee": "contexte",
+    "nouveaute": true
+  },
+  {
+    "id": "d412a2abaaf1210d",
+    "categorie": "geopolitique",
+    "titre_affiche": "Zelenskyy claims first successful strike on a Russian target using a Ukrainian ballistic missile",
+    "horodatage_utc": "2026-12-22T18:15:00+00:00",
+    "source_nom": "GDELT/reflector.com",
+    "url_source": "http://www.reflector.com/news/national/zelenskyy-claims-first-successful-strike-on-a-russian-target-using-a-ukrainian-ballistic-missile/article_82781c85-ceee-5260-b7c3-09fb0e595a93.html",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Russie - Ukraine"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "d8e12c44f94e209e",
+    "categorie": "geopolitique",
+    "titre_affiche": "Meet Barry Moore , Alabama Latest Trump Sycophant",
+    "horodatage_utc": "2026-12-22T18:15:00+00:00",
+    "source_nom": "GDELT/dailykos.com",
+    "url_source": "https://www.dailykos.com/stories/2026/12/22/800145386/community/meet-barry-moore-alabamas-latest-trump-sycophant/",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Élections et politique intérieure"
+    ],
+    "portee": "contexte",
+    "nouveaute": true
+  },
+  {
+    "id": "c841386eeadddbd1",
+    "categorie": "geopolitique",
+    "titre_affiche": "Aliații NATO desfășoară sisteme anti - drone în România , pe fondul intensificării atacurilor din Marea Neagră",
+    "horodatage_utc": "2026-12-22T18:15:00+00:00",
+    "source_nom": "GDELT/cursdeguvernare.ro",
+    "url_source": "https://cursdeguvernare.ro/aliatii-nato-desfasoara-sisteme-anti-drone-in-romania-pe-fondul-intensificarii-atacurilor-din-marea-neagra.html",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Conflits et sécurité"
+    ],
+    "portee": "contexte",
+    "nouveaute": true
+  },
+  {
+    "id": "e4bd70435811b0b4",
+    "categorie": "geopolitique",
+    "titre_affiche": "Un senador demócrata advirtió que una invasión de EEUU a Cuba sería una invitación al desastre",
+    "horodatage_utc": "2026-12-22T18:15:00+00:00",
+    "source_nom": "GDELT/ambito.com",
+    "url_source": "https://www.ambito.com/mundo/un-senador-democrata-advirtio-que-una-invasion-eeuu-cuba-seria-una-invitacion-al-desastre-n6358669",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Conflits et sécurité"
+    ],
+    "portee": "contexte",
+    "nouveaute": true
+  },
+  {
+    "id": "cb6ee20097a4f231",
+    "categorie": "geopolitique",
+    "titre_affiche": "Jack Reed warns US military operation in Cuba would invite disaster – The New Statesman :: Ghana Oldest Mainstream Newspaper since 1949",
+    "horodatage_utc": "2026-12-22T18:15:00+00:00",
+    "source_nom": "GDELT/thestatesmanonline.com",
+    "url_source": "https://thestatesmanonline.com/jack-reed-warns-us-military-operation-in-cuba-would-invite-disaster/",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Conflits et sécurité"
+    ],
+    "portee": "contexte",
+    "nouveaute": true
+  },
+  {
+    "id": "7343381c3eee0df8",
+    "categorie": "geopolitique",
+    "titre_affiche": "Drops for Nvidia and other chip stocks threaten Wall Street 4 - day winning streak",
+    "horodatage_utc": "2026-12-22T18:15:00+00:00",
+    "source_nom": "GDELT/reflector.com",
+    "url_source": "http://www.reflector.com/news/national/drops-for-nvidia-and-other-chip-stocks-threaten-wall-streets-4-day-winning-streak/article_2eda43b2-b926-58af-b704-021bdd4b6321.html",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Semi-conducteurs et IA (contrôles à l'export)"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "2890a6538320ca44",
+    "categorie": "geopolitique",
+    "titre_affiche": "I let you down | Embattled NVIDIA CEO Jensen Huang pens holiday letter to employees",
+    "horodatage_utc": "2026-12-22T18:15:00+00:00",
+    "source_nom": "GDELT/whas11.com",
+    "url_source": "https://www.whas11.com/article/news/nation-world/nvidia-ceo-jensen-huang-holiday-letter-to-employees/507-6de75a59-3945-4ac0-a9f9-efc324aaae7f",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Actions et technologie"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "eaca7c060807af9b",
+    "categorie": "geopolitique",
+    "titre_affiche": "Why AMD and Nvidia shares plunged after US export controls",
+    "horodatage_utc": "2026-12-22T18:15:00+00:00",
+    "source_nom": "GDELT/news.az",
+    "url_source": "https://news.az/news/why-amd-and-nvidia-shares-plunged-after-us-export-controls",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Semi-conducteurs et IA (contrôles à l'export)",
+      "Sanctions"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "560c1d41b7d325e4",
+    "categorie": "geopolitique",
+    "titre_affiche": "Senate backs curbs on AI chip sales to China amid Nvidia scandal",
+    "horodatage_utc": "2026-12-22T18:15:00+00:00",
+    "source_nom": "GDELT/indiagazette.com",
+    "url_source": "http://www.indiagazette.com/news/279517116/senate-backs-curbs-on-ai-chip-sales-to-china-amid-nvidia-scandal",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Semi-conducteurs et IA (contrôles à l'export)"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "344aed51941cd65c",
+    "categorie": "geopolitique",
+    "titre_affiche": "EU Slams US Chip Export Control Law , Warns of Trade Fallout - Jowhar News Leader",
+    "horodatage_utc": "2026-12-22T18:15:00+00:00",
+    "source_nom": "GDELT/jowhar.com",
+    "url_source": "https://jowhar.com/eu-slams-us-chip-export-control-law-warns-of-trade-fallout/",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Semi-conducteurs et IA (contrôles à l'export)"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "2ee91a82df1c6672",
+    "categorie": "geopolitique",
+    "titre_affiche": "China warns of countermeasures if US proceeds with AI export controls",
+    "horodatage_utc": "2026-12-22T18:15:00+00:00",
+    "source_nom": "GDELT/bostonherald.com",
+    "url_source": "https://www.bostonherald.com/2026/12/22/china-countermeasures-ai-export-controls/",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Semi-conducteurs et IA (contrôles à l'export)",
+      "Sanctions"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "31f7bf0418b8d1f8",
+    "categorie": "geopolitique",
+    "titre_affiche": "Nvidia shares fall as Congress tightens chip export controls . Key technical support is holding for now",
+    "horodatage_utc": "2026-12-22T18:15:00+00:00",
+    "source_nom": "GDELT/investinglive.com",
+    "url_source": "https://investinglive.com/education/nvidia-shares-fall-as-congress-tightens-chip-export-controls-key-technical-support-is-holding-for-now/",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Semi-conducteurs et IA (contrôles à l'export)",
+      "Sanctions"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "76da5a5f582cb930",
+    "categorie": "geopolitique",
+    "titre_affiche": "Stalled rule at secretive export control office highlights U . S . AI chips dysfunction",
+    "horodatage_utc": "2026-12-22T18:15:00+00:00",
+    "source_nom": "GDELT/krcu.org",
+    "url_source": "https://www.krcu.org/2026-12-22/stalled-rule-at-secretive-export-control-office-highlights-u-s-ai-chips-dysfunction",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Semi-conducteurs et IA (contrôles à l'export)"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "8a861a14893b21a2",
+    "categorie": "geopolitique",
+    "titre_affiche": "భారత్‌ దూసుకెళ్లింది .. చూస్తూ ఉండిపోయాం .. పాక్ ప్రధాని షరీఫ్‌ వ్యాఖ్య | Pakistan PM Shehbaz Sharif Admits India Economic Growth Outpaced Pakistan BSB",
+    "horodatage_utc": "2026-12-22T18:15:00+00:00",
+    "source_nom": "GDELT/andhrajyothy.com",
+    "url_source": "https://www.andhrajyothy.com/2026/international/pakistan-pm-shehbaz-sharif-admits-india-economic-growth-outpaced-pakistan-bsb-1588216.html",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Croissance et emploi"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
     "id": "92fd41a435c6ed98",
     "categorie": "geopolitique",
     "titre_affiche": "The good, the bad and the ugly in 2026",
@@ -161,13 +648,13 @@
     "horodatage_utc": "2026-12-22T18:04:47+00:00",
     "source_nom": "Financial Times",
     "url_source": "https://www.ft.com/content/dac58685-6566-4512-bd41-4b8e249f5b81?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Conflits et sécurité. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Conflits et sécurité"
     ],
     "portee": "contexte",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "bd627d67560a6857",
@@ -1339,492 +1826,6 @@
       "Élections et politique intérieure"
     ],
     "portee": "contexte",
-    "nouveaute": false
-  },
-  {
-    "id": "aa6dafab07f693f0",
-    "categorie": "geopolitique",
-    "titre_affiche": "Schwab begins restoring Thinkorswim access after two-day outage, but cause remains unclear",
-    "horodatage_utc": "2026-12-18T15:30:19+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Cyberattaques sur infrastructures et plateformes"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "c948b503c22dafc0",
-    "categorie": "geopolitique",
-    "titre_affiche": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
-    "horodatage_utc": "2026-12-18T14:00:00+00:00",
-    "source_nom": "BCE - communiques",
-    "url_source": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Politique monétaire (Fed, BCE)"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "7b88017f29d76078",
-    "categorie": "geopolitique",
-    "titre_affiche": "Freshfields partners quit after leaked comments about Middle East",
-    "horodatage_utc": "2026-12-18T13:59:18+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/41436b6b-afee-41b8-9949-d3649164e2f7?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Moyen-Orient (région). Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Moyen-Orient (région)"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "8baaabced8d8930b",
-    "categorie": "geopolitique",
-    "titre_affiche": "Nvidia is making AI cloud providers police their customers’ customers, documents show",
-    "horodatage_utc": "2026-12-18T13:49:13+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Semi-conducteurs et IA (contrôles à l'export)",
-      "Sanctions"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "cabc40952afd735e",
-    "categorie": "geopolitique",
-    "titre_affiche": "What’s next for Nvidia after Lutnick’s grilling in Congress",
-    "horodatage_utc": "2026-12-18T13:24:32+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Actions et technologie"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "4845ad183d71f7fe",
-    "categorie": "geopolitique",
-    "titre_affiche": "M 7.2 - 78 km E of Shikotan, Russia",
-    "horodatage_utc": "2026-12-18T13:06:39+00:00",
-    "source_nom": "USGS - seismes 4.5 et plus",
-    "url_source": "https://earthquake.usgs.gov/earthquakes/eventpage/attq8rv9",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par USGS - seismes 4.5 et plus. Elle se rattache à : Russie - Ukraine, Matières premières (précieux, cuivre, pétrole). Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Russie - Ukraine",
-      "Matières premières (précieux, cuivre, pétrole)"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "79c62a61ec2a069b",
-    "categorie": "geopolitique",
-    "titre_affiche": "Historic aluminium squeeze on the LME drives up costs for manufacturers",
-    "horodatage_utc": "2026-12-18T12:13:35+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/e5a2c7d4-8a83-45f7-9dec-6a2154dd96cc?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Matières premières (précieux, cuivre, pétrole). Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Matières premières (précieux, cuivre, pétrole)"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "23ead60a502e2aff",
-    "categorie": "geopolitique",
-    "titre_affiche": "Aluminium market squeeze hits manufacturers despite global surplus",
-    "horodatage_utc": "2026-12-18T12:13:35+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/e5a2c7d4-8a83-45f7-9dec-6a2154dd96cc?syn-25a6b1a6=1",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Matières premières (précieux, cuivre, pétrole)"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "58fab6812abf2591",
-    "categorie": "geopolitique",
-    "titre_affiche": "Micron earnings test tech-fueled stock market rally",
-    "horodatage_utc": "2026-12-18T11:14:04+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/12/18/micron-earnings-tech-stock-market.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Actions et technologie"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "a5824b1eef719b03",
-    "categorie": "geopolitique",
-    "titre_affiche": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
-    "horodatage_utc": "2026-12-18T10:25:10+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Croissance et emploi"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "6eada171d4875a28",
-    "categorie": "geopolitique",
-    "titre_affiche": "ECB wage tracker at 2.7% in 2027",
-    "horodatage_utc": "2026-12-18T09:00:00+00:00",
-    "source_nom": "BCE - communiques",
-    "url_source": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Politique monétaire (Fed, BCE)"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "c5e9e22f4055d664",
-    "categorie": "geopolitique",
-    "titre_affiche": "Asian stocks post modest gains after big Wall Street jump",
-    "horodatage_utc": "2026-12-18T06:02:56+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/ac21d00c-5b60-4c5b-8d37-207ae080376f?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Actions et technologie. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Actions et technologie"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "cd651d4771d16b53",
-    "categorie": "geopolitique",
-    "titre_affiche": "France set to adopt budget after Lecornu proposes more generous pensions",
-    "horodatage_utc": "2026-12-18T05:00:31+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/a27f4008-2ba1-46a5-b9ba-357cf8f35d94?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Élections et politique intérieure. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Élections et politique intérieure"
-    ],
-    "portee": "contexte",
-    "nouveaute": true
-  },
-  {
-    "id": "fb746449faf34387",
-    "categorie": "geopolitique",
-    "titre_affiche": "Trump-linked firm sets up vehicle to invest in Bezos AI venture",
-    "horodatage_utc": "2026-12-18T05:00:23+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/8e04b1ac-10d7-41a6-9b7b-5a0bd1bb26e2?syn-25a6b1a6=1",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Élections et politique intérieure"
-    ],
-    "portee": "contexte",
-    "nouveaute": true
-  },
-  {
-    "id": "6ae66d6f99b82bcf",
-    "categorie": "geopolitique",
-    "titre_affiche": "Bank of Japan raises rates to 31-year high",
-    "horodatage_utc": "2026-12-18T04:19:52+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/d7637fa3-197f-4c83-9b13-5ce3d6488898?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Politique monétaire (Fed, BCE). Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Politique monétaire (Fed, BCE)"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "b00eb74faa8464c2",
-    "categorie": "geopolitique",
-    "titre_affiche": "M 5.2 - 52 km ENE of Ossora, Russia",
-    "horodatage_utc": "2026-12-18T04:01:33+00:00",
-    "source_nom": "USGS - seismes 4.5 et plus",
-    "url_source": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ya",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Russie - Ukraine"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "9a0b99d6d5536a8f",
-    "categorie": "geopolitique",
-    "titre_affiche": "Trump’s allies turn on each other as president’s grip on Washington slips",
-    "horodatage_utc": "2026-12-18T01:30:36+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/21a741bb-3548-47b0-8753-bcb5710b305b?syn-25a6b1a6=1",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Élections et politique intérieure"
-    ],
-    "portee": "contexte",
-    "nouveaute": false
-  },
-  {
-    "id": "4c3b493335e6ece0",
-    "categorie": "geopolitique",
-    "titre_affiche": "GOP military oversight chairman sold entire SpaceX stake as scrutiny of Musk mounts",
-    "horodatage_utc": "2026-12-17T21:40:31+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/12/17/william-timmons-spacex-stock-sale-military-contracts.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Conflits et sécurité",
-      "Élections et politique intérieure"
-    ],
-    "portee": "contexte",
-    "nouveaute": false
-  },
-  {
-    "id": "92f931ad06a61f60",
-    "categorie": "geopolitique",
-    "titre_affiche": "NYC Council passes delivery bill that targets Amazon’s package network",
-    "horodatage_utc": "2026-12-17T21:33:21+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Actions et technologie"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "e72bc8c5437d745b",
-    "categorie": "geopolitique",
-    "titre_affiche": "New York passes bill targeting Amazon delivery model",
-    "horodatage_utc": "2026-12-17T21:25:11+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/83cd8f09-9775-43af-9fce-d1703a22faf0?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Actions et technologie. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Actions et technologie"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "d78d1bcb182e6988",
-    "categorie": "geopolitique",
-    "titre_affiche": "'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel",
-    "horodatage_utc": "2026-12-17T21:15:30+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Actions et technologie",
-      "Banques, crédit et appétit pour le risque"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "5a78871cae80dc8c",
-    "categorie": "geopolitique",
-    "titre_affiche": "Nasdaq soars as traders pivot back into AI stocks in late-year rally",
-    "horodatage_utc": "2026-12-17T21:13:00+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/ad0b0a5c-df5c-404d-94d9-3af2a0d99584?syn-25a6b1a6=1",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Actions et technologie"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "54e673c7c6fccb33",
-    "categorie": "geopolitique",
-    "titre_affiche": "Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review",
-    "horodatage_utc": "2026-12-17T21:10:37+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Cyberattaques sur infrastructures et plateformes"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "f176f6fc127f68a8",
-    "categorie": "geopolitique",
-    "titre_affiche": "Lutnick blames Bessent and other Trump officials over Nvidia scandal",
-    "horodatage_utc": "2026-12-17T20:59:36+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/76c7daff-165c-48a3-9091-5a840f5c0579?syn-25a6b1a6=1",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Actions et technologie",
-      "Élections et politique intérieure"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "fa3cdca70fb6cf1c",
-    "categorie": "geopolitique",
-    "titre_affiche": "Two top Perella Weinberg rainmakers set to depart for rival Evercore",
-    "horodatage_utc": "2026-12-17T20:39:24+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/df2d51c3-8037-406d-bfb7-0e2219fe1088?syn-25a6b1a6=1",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Actions et technologie"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "3abbf2f78d136981",
-    "categorie": "geopolitique",
-    "titre_affiche": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
-    "horodatage_utc": "2026-12-17T20:30:00+00:00",
-    "source_nom": "Federal Reserve - communiques",
-    "url_source": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Politique monétaire (Fed, BCE)"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "73eaa6ed0464d7c0",
-    "categorie": "geopolitique",
-    "titre_affiche": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
-    "horodatage_utc": "2026-12-17T19:40:59+00:00",
-    "source_nom": "CNBC Finance",
-    "url_source": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Commerce international (droits de douane)",
-      "Politique monétaire (Fed, BCE)"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "178990603c139114",
-    "categorie": "geopolitique",
-    "titre_affiche": "Congress overrides Trump’s Epstein bill veto",
-    "horodatage_utc": "2026-12-17T19:30:26+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/0deb55ce-39e2-401a-a71e-8ff22cd3678c?syn-25a6b1a6=1",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Élections et politique intérieure"
-    ],
-    "portee": "contexte",
-    "nouveaute": false
-  },
-  {
-    "id": "1dc6b01e71f3b968",
-    "categorie": "geopolitique",
-    "titre_affiche": "ECB raises interest rates a quarter point to 2.75%",
-    "horodatage_utc": "2026-12-17T16:47:17+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/123215b3-f2d6-4384-893d-9215f625a83a?syn-25a6b1a6=1",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Politique monétaire (Fed, BCE)"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "de069373f9f59713",
-    "categorie": "geopolitique",
-    "titre_affiche": "House votes to override Trump’s veto of Epstein bill",
-    "horodatage_utc": "2026-12-17T16:02:54+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/0deb55ce-39e2-401a-a71e-8ff22cd3678c?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Élections et politique intérieure. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Élections et politique intérieure"
-    ],
-    "portee": "contexte",
-    "nouveaute": true
-  },
-  {
-    "id": "525fdff2ef666f21",
-    "categorie": "geopolitique",
-    "titre_affiche": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
-    "horodatage_utc": "2026-12-17T16:00:00+00:00",
-    "source_nom": "Federal Reserve - communiques",
-    "url_source": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Politique monétaire (Fed, BCE)"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "45bb29567035db77",
-    "categorie": "geopolitique",
-    "titre_affiche": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
-    "horodatage_utc": "2026-12-17T16:00:00+00:00",
-    "source_nom": "Federal Reserve - communiques",
-    "url_source": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Politique monétaire (Fed, BCE)"
-    ],
-    "portee": "influence",
     "nouveaute": false
   }
 ]
