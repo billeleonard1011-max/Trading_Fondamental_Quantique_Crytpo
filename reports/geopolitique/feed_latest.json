@@ -1,5 +1,36 @@
 [
   {
+    "id": "1496b6820e5ef8bc",
+    "categorie": "geopolitique",
+    "titre_affiche": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
+    "horodatage_utc": "2026-12-23T06:00:01+00:00",
+    "source_nom": "CNBC Technology",
+    "url_source": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Politique monétaire (Fed, BCE), Semi-conducteurs et IA (contrôles à l'export). Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Politique monétaire (Fed, BCE)",
+      "Semi-conducteurs et IA (contrôles à l'export)"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "9382ad8d18db657a",
+    "categorie": "geopolitique",
+    "titre_affiche": "The stock market winners and losers of 2026",
+    "horodatage_utc": "2026-12-23T05:00:13+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/9c5caedc-cac6-44b8-bd66-176f82ecbafd?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Actions et technologie. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Actions et technologie"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
     "id": "d22f6828a141c92f",
     "categorie": "geopolitique",
     "titre_affiche": "Trump says ‘no immediate plan’ to take new military action in Iran with Israel",
@@ -22,14 +53,14 @@
     "horodatage_utc": "2026-12-23T00:08:53+00:00",
     "source_nom": "CNBC Technology",
     "url_source": "https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Crypto-actifs, Cyberattaques sur infrastructures et plateformes. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Crypto-actifs",
       "Cyberattaques sur infrastructures et plateformes"
     ],
     "portee": "actif_direct",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "aa90b011e932fa98",
@@ -38,13 +69,13 @@
     "horodatage_utc": "2026-12-22T23:56:51+00:00",
     "source_nom": "CNBC Technology",
     "url_source": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Actions et technologie. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Actions et technologie"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "af4db599d9d5bf5a",
@@ -53,14 +84,14 @@
     "horodatage_utc": "2026-12-22T22:38:03+00:00",
     "source_nom": "CNBC Technology",
     "url_source": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Semi-conducteurs et IA (contrôles à l'export), Sanctions. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Semi-conducteurs et IA (contrôles à l'export)",
       "Sanctions"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "4e88cff19778bc53",
@@ -122,6 +153,21 @@
     ],
     "portee": "contexte",
     "nouveaute": false
+  },
+  {
+    "id": "6832726b0abf0c40",
+    "categorie": "geopolitique",
+    "titre_affiche": "2026 was a year of extremes",
+    "horodatage_utc": "2026-12-22T18:04:47+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/dac58685-6566-4512-bd41-4b8e249f5b81?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Conflits et sécurité. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Conflits et sécurité"
+    ],
+    "portee": "contexte",
+    "nouveaute": true
   },
   {
     "id": "bd627d67560a6857",
@@ -1779,52 +1825,6 @@
       "Politique monétaire (Fed, BCE)"
     ],
     "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "0220ee8fd7f4b58b",
-    "categorie": "geopolitique",
-    "titre_affiche": "Palace seeks assurances over Burnham plan to replace House of Lords",
-    "horodatage_utc": "2026-12-17T15:36:40+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/66596aa5-e3c7-4975-89ef-816f8d5bacee?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Élections et politique intérieure. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Élections et politique intérieure"
-    ],
-    "portee": "contexte",
-    "nouveaute": true
-  },
-  {
-    "id": "d2038ab3370d0d93",
-    "categorie": "geopolitique",
-    "titre_affiche": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
-    "horodatage_utc": "2026-12-17T15:15:08+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Actions et technologie",
-      "Élections et politique intérieure"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "22187c4dd3dd2185",
-    "categorie": "geopolitique",
-    "titre_affiche": "U.S. and South Korean officials reject claims Washington wanted a piece of Samsung",
-    "horodatage_utc": "2026-12-17T15:11:08+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Sanctions, accords et diplomatie"
-    ],
-    "portee": "contexte",
     "nouveaute": false
   }
 ]
