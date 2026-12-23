@@ -1,5 +1,68 @@
 [
   {
+    "id": "d22f6828a141c92f",
+    "categorie": "geopolitique",
+    "titre_affiche": "Trump says ‘no immediate plan’ to take new military action in Iran with Israel",
+    "horodatage_utc": "2026-12-23T00:45:15+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/2d65f671-24d0-4da1-8c87-6622fef0db52?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Israël - Gaza, Iran - États-Unis. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Israël - Gaza",
+      "Iran - États-Unis"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "29cd57dc28d62d07",
+    "categorie": "geopolitique",
+    "titre_affiche": "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
+    "horodatage_utc": "2026-12-23T00:08:53+00:00",
+    "source_nom": "CNBC Technology",
+    "url_source": "https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Crypto-actifs, Cyberattaques sur infrastructures et plateformes. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Crypto-actifs",
+      "Cyberattaques sur infrastructures et plateformes"
+    ],
+    "portee": "actif_direct",
+    "nouveaute": true
+  },
+  {
+    "id": "aa90b011e932fa98",
+    "categorie": "geopolitique",
+    "titre_affiche": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
+    "horodatage_utc": "2026-12-22T23:56:51+00:00",
+    "source_nom": "CNBC Technology",
+    "url_source": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Actions et technologie. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Actions et technologie"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "af4db599d9d5bf5a",
+    "categorie": "geopolitique",
+    "titre_affiche": "Trump leaves open whether he’ll sign AI chip export control bill",
+    "horodatage_utc": "2026-12-22T22:38:03+00:00",
+    "source_nom": "CNBC Technology",
+    "url_source": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Semi-conducteurs et IA (contrôles à l'export), Sanctions. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Semi-conducteurs et IA (contrôles à l'export)",
+      "Sanctions"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
     "id": "4e88cff19778bc53",
     "categorie": "geopolitique",
     "titre_affiche": "Chip stocks fall on US export curbs",
@@ -37,13 +100,13 @@
     "horodatage_utc": "2026-12-22T18:17:54+00:00",
     "source_nom": "Financial Times",
     "url_source": "https://www.ft.com/content/08d6c2f7-a5a5-47fa-bd1a-ffc2865f2af8?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Élections et politique intérieure. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Élections et politique intérieure"
     ],
     "portee": "contexte",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "92fd41a435c6ed98",
@@ -52,13 +115,13 @@
     "horodatage_utc": "2026-12-22T18:04:47+00:00",
     "source_nom": "Financial Times",
     "url_source": "https://www.ft.com/content/dac58685-6566-4512-bd41-4b8e249f5b81?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Conflits et sécurité. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Conflits et sécurité"
     ],
     "portee": "contexte",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "bd627d67560a6857",
@@ -67,13 +130,13 @@
     "horodatage_utc": "2026-12-22T17:52:32+00:00",
     "source_nom": "CNBC Technology",
     "url_source": "https://www.cnbc.com/investingclub/2026/12/22/why-jim-cramer-is-warming-up-to-the-idea-of-owning-elon-musks-spacex-.html",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Croissance et emploi. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Croissance et emploi"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "b00a9d09f443c47c",
@@ -152,6 +215,22 @@
     "nouveaute": false
   },
   {
+    "id": "f49f4cca1346357d",
+    "categorie": "geopolitique",
+    "titre_affiche": "Three Iranians killed in drone strike in Iraq",
+    "horodatage_utc": "2026-12-22T13:18:02+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/29854c6c-72c0-421f-a583-62d4f7ea1e6f?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Iran - États-Unis, Moyen-Orient (région). Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Iran - États-Unis",
+      "Moyen-Orient (région)"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
     "id": "22d20a07a63a2f06",
     "categorie": "geopolitique",
     "titre_affiche": "M 4.5 - 203 km ESE of Ust’-Kamchatsk Staryy, Russia",
@@ -179,6 +258,21 @@
       "Banques, crédit et appétit pour le risque"
     ],
     "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "a3edb86bdc29d4da",
+    "categorie": "geopolitique",
+    "titre_affiche": "Trump’s ‘most consequential accomplishment’: a new US judicial order",
+    "horodatage_utc": "2026-12-22T11:00:03+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/28fdcd65-953c-4b02-83a1-b09dff576dea?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Élections et politique intérieure. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Élections et politique intérieure"
+    ],
+    "portee": "contexte",
     "nouveaute": true
   },
   {
@@ -1729,96 +1823,6 @@
     "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Sanctions, accords et diplomatie"
-    ],
-    "portee": "contexte",
-    "nouveaute": false
-  },
-  {
-    "id": "55a28478e32a8c44",
-    "categorie": "geopolitique",
-    "titre_affiche": "New York City Council votes on delivery bill Amazon has fought for months",
-    "horodatage_utc": "2026-12-17T14:39:23+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Actions et technologie. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Actions et technologie"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "bcd9d41000a4c1ac",
-    "categorie": "geopolitique",
-    "titre_affiche": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
-    "horodatage_utc": "2026-12-17T14:30:01+00:00",
-    "source_nom": "CNBC Finance",
-    "url_source": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Banques, crédit et appétit pour le risque"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "1390aef7475ce86c",
-    "categorie": "geopolitique",
-    "titre_affiche": "Christine Lagarde, Boris Vujčić: Monetary policy statement",
-    "horodatage_utc": "2026-12-17T14:00:00+00:00",
-    "source_nom": "BCE - communiques",
-    "url_source": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Politique monétaire (Fed, BCE)"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "c0f6a67870d731a0",
-    "categorie": "geopolitique",
-    "titre_affiche": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
-    "horodatage_utc": "2026-12-17T14:00:00+00:00",
-    "source_nom": "BCE - communiques",
-    "url_source": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Politique monétaire (Fed, BCE)"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "9eb66d9e1ff8e24f",
-    "categorie": "geopolitique",
-    "titre_affiche": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
-    "horodatage_utc": "2026-12-17T13:51:23+00:00",
-    "source_nom": "CNBC Finance",
-    "url_source": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Cyberattaques sur infrastructures et plateformes"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "c8f7b0e26f9885a8",
-    "categorie": "geopolitique",
-    "titre_affiche": "AI’s new model: Breaking windows and then getting paid to fix them",
-    "horodatage_utc": "2026-12-17T13:49:19+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/76e1fe0b-338c-4afb-9da8-17d5bc9f2f33?syn-25a6b1a6=1",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Élections et politique intérieure"
     ],
     "portee": "contexte",
     "nouveaute": false
