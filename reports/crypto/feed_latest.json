@@ -1,18 +1,33 @@
 [
   {
+    "id": "8978ebd3e7be542a",
+    "categorie": "crypto",
+    "titre_affiche": "Bitcoin’s Attention Vacuum",
+    "horodatage_utc": "2026-12-23T17:27:00+00:00",
+    "source_nom": "The Block",
+    "url_source": "https://www.theblock.co/newsletters/data-and-insights/2026-12-23-data-insights-predicting-2026-bitcoins-attention-vacuum-456563",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par The Block. Elle mentionne : BTC. Le cours de BTC varie de 0.60492 % sur les dernières 24 heures.",
+    "tickers_ou_themes_lies": [
+      "BTC"
+    ],
+    "portee": "actif_direct",
+    "nouveaute": true
+  },
+  {
     "id": "80fc6991771bf7a9",
     "categorie": "crypto",
     "titre_affiche": "Ethereum Foundation tests whether AI can handle the network’s future upgrades",
     "horodatage_utc": "2026-12-23T14:55:49+00:00",
     "source_nom": "The Block",
     "url_source": "https://www.theblock.co/news/ecosystems/2026-12-23-ethereum-foundation-tests-whether-ai-can-handle-networks-future-upgrades-456647",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par The Block. Elle mentionne : ETH. Le cours de ETH varie de 2.65315 % sur les dernières 24 heures.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "ETH"
     ],
     "portee": "actif_direct",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "d8c64be2f318604b",
@@ -1779,21 +1794,6 @@
     "horodatage_utc": "2026-12-04T22:50:41+00:00",
     "source_nom": "The Block",
     "url_source": "https://www.theblock.co/news/business/2026-12-04-twenty-one-capital-leapfrogs-metaplanet-second-largest-bitcoin-treasury-btc-sinks-48000-450750",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "BTC"
-    ],
-    "portee": "actif_direct",
-    "nouveaute": false
-  },
-  {
-    "id": "e39de50558dc9df4",
-    "categorie": "crypto",
-    "titre_affiche": "Strategy’s MSTR stock continues fall as unrealized bitcoin losses near $23 billion",
-    "horodatage_utc": "2026-12-04T22:13:31+00:00",
-    "source_nom": "The Block",
-    "url_source": "https://www.theblock.co/news/markets/2026-12-04-strategy-mstr-stock-lowest-since-2024-bitcoin-unrealized-losses-450739",
     "a_une_analyse_interne": false,
     "analyse_interne": null,
     "tickers_ou_themes_lies": [
