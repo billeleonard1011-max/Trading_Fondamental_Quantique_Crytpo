@@ -1,18 +1,64 @@
 [
   {
+    "id": "449110ee0a3b8b0d",
+    "categorie": "geopolitique",
+    "titre_affiche": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+    "horodatage_utc": "2026-12-24T16:34:28+00:00",
+    "source_nom": "CNBC Finance",
+    "url_source": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par CNBC Finance. Elle se rattache à : Cyberattaques sur infrastructures et plateformes. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Cyberattaques sur infrastructures et plateformes"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "4705f4ed670a4dcf",
+    "categorie": "geopolitique",
+    "titre_affiche": "Democrats say they will oppose any US military action in Cuba",
+    "horodatage_utc": "2026-12-24T16:33:57+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/dac1d333-9042-486a-9dfe-6a31e3aacdf1?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Conflits et sécurité, Élections et politique intérieure. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Conflits et sécurité",
+      "Élections et politique intérieure"
+    ],
+    "portee": "contexte",
+    "nouveaute": true
+  },
+  {
+    "id": "aa90b011e932fa98",
+    "categorie": "geopolitique",
+    "titre_affiche": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
+    "horodatage_utc": "2026-12-24T16:11:59+00:00",
+    "source_nom": "CNBC Technology",
+    "url_source": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Actions et technologie"
+    ],
+    "portee": "influence",
+    "nouveaute": false
+  },
+  {
     "id": "b15291d938bd38d4",
     "categorie": "geopolitique",
     "titre_affiche": "Russia and Ukraine largely observe holiday ceasefire",
     "horodatage_utc": "2026-12-24T14:02:45+00:00",
     "source_nom": "Financial Times",
     "url_source": "https://www.ft.com/content/354a790d-58e5-4005-a0dc-b43c4704367c?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Russie - Ukraine. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Russie - Ukraine"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "911965ed2d2744ba",
@@ -898,21 +944,6 @@
     "nouveaute": false
   },
   {
-    "id": "aa90b011e932fa98",
-    "categorie": "geopolitique",
-    "titre_affiche": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
-    "horodatage_utc": "2026-12-22T23:56:51+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Actions et technologie"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
     "id": "4e88cff19778bc53",
     "categorie": "geopolitique",
     "titre_affiche": "Chip stocks fall on US export curbs",
@@ -1792,36 +1823,5 @@
     ],
     "portee": "influence",
     "nouveaute": false
-  },
-  {
-    "id": "2487e9dee6f2e756",
-    "categorie": "geopolitique",
-    "titre_affiche": "Cinema Vérité 2026 : Iranian documentaries bring stories of war , resilience and humanity to light",
-    "horodatage_utc": "2026-12-20T17:45:00+00:00",
-    "source_nom": "GDELT/presstv.co.uk",
-    "url_source": "https://www.presstv.co.uk/Detail/2026/12/16/783339/cinema-verit%C3%A9-announces-winners-honoring-documentaries-on-war-identity-and-human-resilience",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par GDELT/presstv.co.uk. Elle se rattache à : Iran - États-Unis. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Iran - États-Unis"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "d9f40f5c7b18a419",
-    "categorie": "geopolitique",
-    "titre_affiche": "Iran says 2 oil tankers hit sea mines in Strait of Hormuz",
-    "horodatage_utc": "2026-12-20T17:45:00+00:00",
-    "source_nom": "GDELT/aa.com.tr",
-    "url_source": "https://aa.com.tr/en/middle-east/iran-says-2-oil-tankers-hit-sea-mines-in-strait-of-hormuz/4165340",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par GDELT/aa.com.tr. Elle se rattache à : Iran - États-Unis, Tensions énergétiques. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Iran - États-Unis",
-      "Tensions énergétiques"
-    ],
-    "portee": "influence",
-    "nouveaute": true
   }
 ]
