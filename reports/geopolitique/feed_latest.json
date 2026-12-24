@@ -1,41 +1,11 @@
 [
   {
-    "id": "911965ed2d2744ba",
+    "id": "b15291d938bd38d4",
     "categorie": "geopolitique",
-    "titre_affiche": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
-    "horodatage_utc": "2026-12-24T06:41:17+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Semi-conducteurs et IA (contrôles à l'export). Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Semi-conducteurs et IA (contrôles à l'export)"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "c7102edcf23b24a2",
-    "categorie": "geopolitique",
-    "titre_affiche": "AI is accelerating cyberattacks — experts warn of even more damage in 2027",
-    "horodatage_utc": "2026-12-24T06:00:02+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Cyberattaques sur infrastructures et plateformes. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Cyberattaques sur infrastructures et plateformes"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "39d13271a47d199c",
-    "categorie": "geopolitique",
-    "titre_affiche": "US eyes $45bn windfall from EU ban on Russian LNG",
-    "horodatage_utc": "2026-12-24T05:00:27+00:00",
+    "titre_affiche": "Russia and Ukraine largely observe holiday ceasefire",
+    "horodatage_utc": "2026-12-24T14:02:45+00:00",
     "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/dc06fb37-a001-4710-bc43-ad726bc495ae?syn-25a6b1a6=1",
+    "url_source": "https://www.ft.com/content/354a790d-58e5-4005-a0dc-b43c4704367c?syn-25a6b1a6=1",
     "a_une_analyse_interne": true,
     "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Russie - Ukraine. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
     "tickers_ou_themes_lies": [
@@ -45,19 +15,64 @@
     "nouveaute": true
   },
   {
+    "id": "911965ed2d2744ba",
+    "categorie": "geopolitique",
+    "titre_affiche": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
+    "horodatage_utc": "2026-12-24T06:41:17+00:00",
+    "source_nom": "CNBC Technology",
+    "url_source": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Semi-conducteurs et IA (contrôles à l'export)"
+    ],
+    "portee": "influence",
+    "nouveaute": false
+  },
+  {
+    "id": "c7102edcf23b24a2",
+    "categorie": "geopolitique",
+    "titre_affiche": "AI is accelerating cyberattacks — experts warn of even more damage in 2027",
+    "horodatage_utc": "2026-12-24T06:00:02+00:00",
+    "source_nom": "CNBC Technology",
+    "url_source": "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Cyberattaques sur infrastructures et plateformes"
+    ],
+    "portee": "influence",
+    "nouveaute": false
+  },
+  {
+    "id": "39d13271a47d199c",
+    "categorie": "geopolitique",
+    "titre_affiche": "US eyes $45bn windfall from EU ban on Russian LNG",
+    "horodatage_utc": "2026-12-24T05:00:27+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/dc06fb37-a001-4710-bc43-ad726bc495ae?syn-25a6b1a6=1",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Russie - Ukraine"
+    ],
+    "portee": "influence",
+    "nouveaute": false
+  },
+  {
     "id": "74f0d03ef26ea26c",
     "categorie": "geopolitique",
     "titre_affiche": "Wall Street buybacks hit record $1.2tn despite AI spending boom",
     "horodatage_utc": "2026-12-24T05:00:18+00:00",
     "source_nom": "Financial Times",
     "url_source": "https://www.ft.com/content/3a95a04c-bdda-468f-ac54-5a979b1890d5",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Semi-conducteurs et IA (contrôles à l'export). Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Semi-conducteurs et IA (contrôles à l'export)"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "0f467d3144e28d2d",
@@ -66,13 +81,13 @@
     "horodatage_utc": "2026-12-24T05:00:18+00:00",
     "source_nom": "Financial Times",
     "url_source": "https://www.ft.com/content/a9ea9800-4b1d-4699-aa2f-f788aea577a4?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Élections et politique intérieure. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Élections et politique intérieure"
     ],
     "portee": "contexte",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "b50f9fac10dde91b",
@@ -1805,21 +1820,6 @@
     "tickers_ou_themes_lies": [
       "Iran - États-Unis",
       "Tensions énergétiques"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "de8ec8b89cb2a67f",
-    "categorie": "geopolitique",
-    "titre_affiche": "Russia kills 4 in Ukraine as Kyiv attacks Crimea Kerch Bridge with 200 drones and missiles",
-    "horodatage_utc": "2026-12-20T17:45:00+00:00",
-    "source_nom": "GDELT/wral.com",
-    "url_source": "https://www.wral.com/news/ap/1c181-russia-kills-4-in-ukraine-as-kyiv-attacks-crimeas-kerch-bridge-with-200-drones-and-missiles/",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par GDELT/wral.com. Elle se rattache à : Russie - Ukraine. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Russie - Ukraine"
     ],
     "portee": "influence",
     "nouveaute": true
