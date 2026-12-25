@@ -1,5 +1,20 @@
 [
   {
+    "id": "5d6199d098d48a09",
+    "categorie": "crypto",
+    "titre_affiche": "Crypto’s 12 biggest stories of 2026: From bitcoin’s bear market to Strategy’s BTC sales, tokenized stocks and the $6.3 billion Binance hack",
+    "horodatage_utc": "2026-12-25T19:01:02+00:00",
+    "source_nom": "The Block",
+    "url_source": "https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par The Block. Elle mentionne : BTC. Le cours de BTC varie de 0.60492 % sur les dernières 24 heures.",
+    "tickers_ou_themes_lies": [
+      "BTC"
+    ],
+    "portee": "actif_direct",
+    "nouveaute": true
+  },
+  {
     "id": "688560f30d1baeb7",
     "categorie": "crypto",
     "titre_affiche": "$10 , 000 In A Savings Account Earned Just $37 In 2026 . It Still Beat Bitcoin , Gold And Several Big Tech Stocks .",
@@ -1787,20 +1802,5 @@
     ],
     "portee": "actif_direct",
     "nouveaute": true
-  },
-  {
-    "id": "0643ca883258cf30",
-    "categorie": "crypto",
-    "titre_affiche": "StanChart slashes bitcoin price targets, Metaplanet could sell $320 million of its BTC, and more",
-    "horodatage_utc": "2026-12-05T04:31:00+00:00",
-    "source_nom": "The Block",
-    "url_source": "https://www.theblock.co/newsletters/the-daily/2026-12-04-stanchart-bitcoin-price-targets-metaplanet-btc-more-crypto-news-450718",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "BTC"
-    ],
-    "portee": "actif_direct",
-    "nouveaute": false
   }
 ]

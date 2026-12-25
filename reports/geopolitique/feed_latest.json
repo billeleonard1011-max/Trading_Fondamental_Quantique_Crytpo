@@ -1,18 +1,49 @@
 [
   {
+    "id": "deed0c9cf3d7009b",
+    "categorie": "geopolitique",
+    "titre_affiche": "Finland says downed object was probably a Russian cruise missile",
+    "horodatage_utc": "2026-12-25T18:54:11+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Russie - Ukraine. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Russie - Ukraine"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "c7c2358c21e40a76",
+    "categorie": "geopolitique",
+    "titre_affiche": "US chip controls would cause ‘massive shocks’ to supply chains, warns China",
+    "horodatage_utc": "2026-12-25T18:18:55+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Semi-conducteurs et IA (contrôles à l'export), Matières premières (précieux, cuivre, pétrole). Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Semi-conducteurs et IA (contrôles à l'export)",
+      "Matières premières (précieux, cuivre, pétrole)"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
     "id": "6f50ca73b9c28aa7",
     "categorie": "geopolitique",
     "titre_affiche": "Gold to recover in 2027 after savage year-end sell-off, say Wall Street banks",
     "horodatage_utc": "2026-12-25T14:00:08+00:00",
     "source_nom": "Financial Times",
     "url_source": "https://www.ft.com/content/785df7b2-734c-4cba-85da-c88e57dade7d?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Politique monétaire (Fed, BCE). Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Politique monétaire (Fed, BCE)"
     ],
     "portee": "actif_direct",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "5849b2c726813bfb",
@@ -21,14 +52,14 @@
     "horodatage_utc": "2026-12-25T12:00:01+00:00",
     "source_nom": "CNBC Technology",
     "url_source": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Actions et technologie, Cyberattaques sur infrastructures et plateformes. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Actions et technologie",
       "Cyberattaques sur infrastructures et plateformes"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "6ce188b4b398594c",
@@ -37,13 +68,13 @@
     "horodatage_utc": "2026-12-25T11:00:08+00:00",
     "source_nom": "Financial Times",
     "url_source": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Actions et technologie. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Actions et technologie"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "365a284cb0c59bbe",
@@ -1795,36 +1826,6 @@
       "Cyberattaques sur infrastructures et plateformes"
     ],
     "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "b58e83fd8db4a401",
-    "categorie": "geopolitique",
-    "titre_affiche": "Anthropic is joining the Nasdaq-100. What it means for index fund investors",
-    "horodatage_utc": "2026-12-21T13:15:01+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/12/21/anthropic-nasdaq-100-index-funds.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Actions et technologie"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "2a3f15e5c2729c5f",
-    "categorie": "geopolitique",
-    "titre_affiche": "The Trump presidency could implode",
-    "horodatage_utc": "2026-12-21T12:13:20+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/b3e7cf9f-5f08-4ffd-a7ca-5466e2774abb?syn-25a6b1a6=1",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Élections et politique intérieure"
-    ],
-    "portee": "contexte",
     "nouveaute": false
   }
 ]
