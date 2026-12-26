@@ -1,5 +1,80 @@
 [
   {
+    "id": "f0a5b3595b03b490",
+    "categorie": "geopolitique",
+    "titre_affiche": "China on course for $300bn tax record after crackdown on wealthy",
+    "horodatage_utc": "2026-12-26T05:00:20+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/9e6def1b-13f7-42bb-899a-a4dd7c20beda?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Élections et politique intérieure. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Élections et politique intérieure"
+    ],
+    "portee": "contexte",
+    "nouveaute": true
+  },
+  {
+    "id": "e467d5f20b9e87a0",
+    "categorie": "geopolitique",
+    "titre_affiche": "Saab: the Swedish defence champion riding Europe’s rearmament wave",
+    "horodatage_utc": "2026-12-26T05:00:20+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/ea3b5169-6bbb-448d-a143-76088743c921?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Conflits et sécurité. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Conflits et sécurité"
+    ],
+    "portee": "contexte",
+    "nouveaute": true
+  },
+  {
+    "id": "45c76f5794c10fcb",
+    "categorie": "geopolitique",
+    "titre_affiche": "Amazon falls further behind Starlink in satellite internet race",
+    "horodatage_utc": "2026-12-26T05:00:10+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/0a46674e-284c-41e4-8e62-940ac12d5900?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Actions et technologie. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Actions et technologie"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "c625fb83c04c606a",
+    "categorie": "geopolitique",
+    "titre_affiche": "Luxury yachts prove no safe harbour from cyber attack",
+    "horodatage_utc": "2026-12-26T05:00:10+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/39e2236b-b402-4c71-9476-c1bde3c6e13c?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Cyberattaques sur infrastructures et plateformes. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Cyberattaques sur infrastructures et plateformes"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "0c6bb54d5cc77fcf",
+    "categorie": "geopolitique",
+    "titre_affiche": "The wild year in the world’s hottest stock market",
+    "horodatage_utc": "2026-12-26T02:00:09+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/c490e10a-9e34-400b-9f79-5254abefd263?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Actions et technologie. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Actions et technologie"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
     "id": "deed0c9cf3d7009b",
     "categorie": "geopolitique",
     "titre_affiche": "Finland says downed object was probably a Russian cruise missile",
@@ -62,6 +137,21 @@
     "nouveaute": false
   },
   {
+    "id": "77483056a997afaf",
+    "categorie": "geopolitique",
+    "titre_affiche": "Trump to sign bill tightening US restrictions on Chinese AI chip access – The New Statesman :: Ghana Oldest Mainstream Newspaper since 1949",
+    "horodatage_utc": "2026-12-25T12:00:00+00:00",
+    "source_nom": "GDELT/thestatesmanonline.com",
+    "url_source": "https://thestatesmanonline.com/trump-to-sign-bill-tightening-us-restrictions-on-chinese-ai-chip-access/",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par GDELT/thestatesmanonline.com. Elle se rattache à : Semi-conducteurs et IA (contrôles à l'export). Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Semi-conducteurs et IA (contrôles à l'export)"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
     "id": "6ce188b4b398594c",
     "categorie": "geopolitique",
     "titre_affiche": "Amazon opens door to AI shopping assistants despite ad revenue threat",
@@ -87,6 +177,66 @@
     "analyse_interne": "Actualité relayée par GDELT/afghanistannews.net. Elle se rattache à : Dollar et devises. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
     "tickers_ou_themes_lies": [
       "Dollar et devises"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "c93ba9841c9eb5ec",
+    "categorie": "geopolitique",
+    "titre_affiche": "Macron calls on Iranian president to stop hostile action against France – Ghanamma . com",
+    "horodatage_utc": "2026-12-25T10:15:00+00:00",
+    "source_nom": "GDELT/ghanamma.com",
+    "url_source": "https://www.ghanamma.com/2026/12/25/macron-calls-on-iranian-president-to-stop-hostile-actions-against-france/",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par GDELT/ghanamma.com. Elle se rattache à : Iran - États-Unis. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Iran - États-Unis"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "48bc1df3bb50088d",
+    "categorie": "geopolitique",
+    "titre_affiche": "Trump says he will sign the bill tightening advanced AI chips exports",
+    "horodatage_utc": "2026-12-25T10:15:00+00:00",
+    "source_nom": "GDELT/beijingbulletin.com",
+    "url_source": "http://www.beijingbulletin.com/news/279524161/trump-says-he-will-sign-the-bill-tightening-advanced-ai-chips-exports",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par GDELT/beijingbulletin.com. Elle se rattache à : Semi-conducteurs et IA (contrôles à l'export). Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Semi-conducteurs et IA (contrôles à l'export)"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "9e0343facf334576",
+    "categorie": "geopolitique",
+    "titre_affiche": "Why Micro Center asked Nvidia Vice President Sunny Madra to sign no - export pledge while buying graphic card",
+    "horodatage_utc": "2026-12-25T10:15:00+00:00",
+    "source_nom": "GDELT/livemint.com",
+    "url_source": "https://www.livemint.com/companies/news/why-micro-center-asked-nvidia-vice-president-sunny-madra-to-sign-no-export-pledge-11798189904877.html",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Actions et technologie"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "e73dbe3f27e0d9e9",
+    "categorie": "geopolitique",
+    "titre_affiche": "Iranian , French presidents discuss regional crisis by phone",
+    "horodatage_utc": "2026-12-25T10:15:00+00:00",
+    "source_nom": "GDELT/iranherald.com",
+    "url_source": "http://www.iranherald.com/news/279524435/iranian-french-presidents-discuss-regional-crisis-by-phone",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Iran - États-Unis"
     ],
     "portee": "influence",
     "nouveaute": true
@@ -1676,156 +1826,5 @@
     ],
     "portee": "influence",
     "nouveaute": true
-  },
-  {
-    "id": "6d3d1295aa6db182",
-    "categorie": "geopolitique",
-    "titre_affiche": "Small businesses are betting against their own losses. Here’s how it could pay off",
-    "horodatage_utc": "2026-12-22T01:08:17+00:00",
-    "source_nom": "CNBC Finance",
-    "url_source": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Politique monétaire (Fed, BCE)"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "ab2a20866753f18f",
-    "categorie": "geopolitique",
-    "titre_affiche": "US lawmakers vote for sweeping controls on AI chip exports to China",
-    "horodatage_utc": "2026-12-22T00:55:14+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/e517cb5f-6522-4c66-af47-6707fc99d8ae?syn-25a6b1a6=1",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Semi-conducteurs et IA (contrôles à l'export)"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "2510473beab68bcf",
-    "categorie": "geopolitique",
-    "titre_affiche": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
-    "horodatage_utc": "2026-12-22T00:32:05+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Actions et technologie"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "4e8a63c67ee86949",
-    "categorie": "geopolitique",
-    "titre_affiche": "‘Two birds, one stone’ — Cramer says these 2 networking stocks double as cyber plays",
-    "horodatage_utc": "2026-12-22T00:12:34+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/12/21/jim-cramer-says-these-2-networking-stocks-double-as-cyber-plays.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Cyberattaques sur infrastructures et plateformes"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "19eb4625f847a9bf",
-    "categorie": "geopolitique",
-    "titre_affiche": "Jim Cramer breaks down the catalysts behind Wall Street’s remarkable turnaround",
-    "horodatage_utc": "2026-12-21T23:25:01+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/12/21/cramer-breaks-down-catalysts-behind-wall-streets-shocking-turnaround.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Actions et technologie"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "2dfdb5d03b02dda0",
-    "categorie": "geopolitique",
-    "titre_affiche": "Musk and SpaceX donation to Trump Accounts could top $20bn",
-    "horodatage_utc": "2026-12-21T21:59:01+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/f3c17260-3955-4ae3-96f8-0a94ab97c3f8?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Élections et politique intérieure. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Élections et politique intérieure"
-    ],
-    "portee": "contexte",
-    "nouveaute": true
-  },
-  {
-    "id": "74a6cce094040305",
-    "categorie": "geopolitique",
-    "titre_affiche": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
-    "horodatage_utc": "2026-12-21T21:00:00+00:00",
-    "source_nom": "Federal Reserve - communiques",
-    "url_source": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Politique monétaire (Fed, BCE)"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "258e5c4960ea73ca",
-    "categorie": "geopolitique",
-    "titre_affiche": "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees",
-    "horodatage_utc": "2026-12-21T20:09:14+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Actions et technologie"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "d11cbb054747a9c3",
-    "categorie": "geopolitique",
-    "titre_affiche": "AI chip export control bills up for House vote in Nvidia scandal's wake",
-    "horodatage_utc": "2026-12-21T19:15:23+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Semi-conducteurs et IA (contrôles à l'export). Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Semi-conducteurs et IA (contrôles à l'export)"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "d8660d0af1c87c9c",
-    "categorie": "geopolitique",
-    "titre_affiche": "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks",
-    "horodatage_utc": "2026-12-21T15:16:25+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Actions et technologie",
-      "Cyberattaques sur infrastructures et plateformes"
-    ],
-    "portee": "influence",
-    "nouveaute": false
   }
 ]
