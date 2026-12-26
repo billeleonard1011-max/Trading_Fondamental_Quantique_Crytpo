@@ -6,13 +6,13 @@
     "horodatage_utc": "2026-12-26T14:00:09+00:00",
     "source_nom": "Financial Times",
     "url_source": "https://www.ft.com/content/0ab543a7-7afb-4aa5-b743-95408def1759?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Taux et obligations. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Taux et obligations"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "0daa05bcfffcebda",
@@ -21,13 +21,13 @@
     "horodatage_utc": "2026-12-26T13:23:33+00:00",
     "source_nom": "Financial Times",
     "url_source": "https://www.ft.com/content/5ae852fa-4c64-4db0-a5c4-2fde23e9162e",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Russie - Ukraine. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Russie - Ukraine"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "f0a5b3595b03b490",
