@@ -1,5 +1,36 @@
 [
   {
+    "id": "e21d5ce171d24c51",
+    "categorie": "geopolitique",
+    "titre_affiche": "US builds up military presence near Cuba as speculation of strike mounts",
+    "horodatage_utc": "2026-12-27T20:13:52+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/8f813d2c-bb30-4ab0-8cae-f117cefe6dbb?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Conflits et sécurité, Élections et politique intérieure. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Conflits et sécurité",
+      "Élections et politique intérieure"
+    ],
+    "portee": "contexte",
+    "nouveaute": true
+  },
+  {
+    "id": "bd00bf28a6ac0846",
+    "categorie": "geopolitique",
+    "titre_affiche": "Kremlin’s war against Ukraine spills across borders",
+    "horodatage_utc": "2026-12-27T17:03:44+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/7ed8961c-0c36-46de-b256-9e3c67005e42?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Russie - Ukraine. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Russie - Ukraine"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
     "id": "66f455cd9c92bd06",
     "categorie": "geopolitique",
     "titre_affiche": "Israel kills Hizbollah commander as protests flare against Eisenkot’s government",
@@ -36,13 +67,13 @@
     "horodatage_utc": "2026-12-27T14:17:41+00:00",
     "source_nom": "CNBC Technology",
     "url_source": "https://www.cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Semi-conducteurs et IA (contrôles à l'export). Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Semi-conducteurs et IA (contrôles à l'export)"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "5e89247b8c53e168",
@@ -1790,37 +1821,6 @@
     "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Banques, crédit et appétit pour le risque. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
     "tickers_ou_themes_lies": [
       "Banques, crédit et appétit pour le risque"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "80337a0e08fcc5ef",
-    "categorie": "geopolitique",
-    "titre_affiche": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
-    "horodatage_utc": "2026-12-22T14:56:38+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Élections et politique intérieure"
-    ],
-    "portee": "contexte",
-    "nouveaute": false
-  },
-  {
-    "id": "f49f4cca1346357d",
-    "categorie": "geopolitique",
-    "titre_affiche": "Three Iranians killed in drone strike in Iraq",
-    "horodatage_utc": "2026-12-22T13:18:02+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/29854c6c-72c0-421f-a583-62d4f7ea1e6f?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Iran - États-Unis, Moyen-Orient (région). Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Iran - États-Unis",
-      "Moyen-Orient (région)"
     ],
     "portee": "influence",
     "nouveaute": true
