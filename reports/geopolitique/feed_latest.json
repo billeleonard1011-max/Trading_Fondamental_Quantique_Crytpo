@@ -1,19 +1,65 @@
 [
   {
+    "id": "346b0cdad7a5d523",
+    "categorie": "geopolitique",
+    "titre_affiche": "Student movement set to win presidency in Serbia’s new era",
+    "horodatage_utc": "2026-12-28T00:08:54+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/d82db636-c3d5-4843-bea3-8707f2d64dda?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Élections et politique intérieure. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Élections et politique intérieure"
+    ],
+    "portee": "contexte",
+    "nouveaute": true
+  },
+  {
+    "id": "85b7b91c3e45bb2a",
+    "categorie": "geopolitique",
+    "titre_affiche": "Trump says China export controls bill will become law without his signature",
+    "horodatage_utc": "2026-12-27T23:35:47+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/120bf049-ffde-40fb-bb4c-41c19b6a989d?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Semi-conducteurs et IA (contrôles à l'export), Sanctions. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Semi-conducteurs et IA (contrôles à l'export)",
+      "Sanctions"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "b7a3554f8bdb68ec",
+    "categorie": "geopolitique",
+    "titre_affiche": "Trump says he will let export-control bill become law without his signature",
+    "horodatage_utc": "2026-12-27T22:58:31+00:00",
+    "source_nom": "CNBC Technology",
+    "url_source": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Semi-conducteurs et IA (contrôles à l'export). Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Semi-conducteurs et IA (contrôles à l'export)"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
     "id": "e21d5ce171d24c51",
     "categorie": "geopolitique",
     "titre_affiche": "US builds up military presence near Cuba as speculation of strike mounts",
-    "horodatage_utc": "2026-12-27T20:13:52+00:00",
+    "horodatage_utc": "2026-12-27T22:38:57+00:00",
     "source_nom": "Financial Times",
     "url_source": "https://www.ft.com/content/8f813d2c-bb30-4ab0-8cae-f117cefe6dbb?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Conflits et sécurité, Élections et politique intérieure. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Conflits et sécurité",
       "Élections et politique intérieure"
     ],
     "portee": "contexte",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "bd00bf28a6ac0846",
@@ -1778,51 +1824,5 @@
     ],
     "portee": "influence",
     "nouveaute": false
-  },
-  {
-    "id": "9f8ebbc42095393a",
-    "categorie": "geopolitique",
-    "titre_affiche": "SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion",
-    "horodatage_utc": "2026-12-22T16:32:32+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Dollar et devises"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "f42bbb434a3b59c4",
-    "categorie": "geopolitique",
-    "titre_affiche": "Euro set for biggest yearly drop in more than a decade",
-    "horodatage_utc": "2026-12-22T16:20:50+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/48c52399-8d00-40d8-a6a9-28c56d3ad602?syn-25a6b1a6=1",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Dollar et devises",
-      "Banques, crédit et appétit pour le risque"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "1b394a663f14c68f",
-    "categorie": "geopolitique",
-    "titre_affiche": "Spanish court upholds Andrea Orcel’s Santander payout claim",
-    "horodatage_utc": "2026-12-22T15:08:52+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/fed7d6e2-1430-43e2-ad55-8d33a3ba6c0a?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Banques, crédit et appétit pour le risque. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Banques, crédit et appétit pour le risque"
-    ],
-    "portee": "influence",
-    "nouveaute": true
   }
 ]
