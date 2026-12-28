@@ -1,5 +1,113 @@
 [
   {
+    "id": "6f5c91fdd76ccdc6",
+    "categorie": "geopolitique",
+    "titre_affiche": "US attack targets Cuba’s drone and missile programme, Trump says",
+    "horodatage_utc": "2026-12-28T08:22:18+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/dd340af7-5b38-408c-b66c-db241ef2b1b5",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Conflits et sécurité, Élections et politique intérieure. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Conflits et sécurité",
+      "Élections et politique intérieure"
+    ],
+    "portee": "contexte",
+    "nouveaute": true
+  },
+  {
+    "id": "1c48831be5c07177",
+    "categorie": "geopolitique",
+    "titre_affiche": "Trump says US has launched ‘precision strike’ on Cuba",
+    "horodatage_utc": "2026-12-28T07:17:41+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/ea06101e-e5c6-45a7-847b-5936f5a9525e?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Conflits et sécurité, Élections et politique intérieure. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Conflits et sécurité",
+      "Élections et politique intérieure"
+    ],
+    "portee": "contexte",
+    "nouveaute": true
+  },
+  {
+    "id": "a890e5c9b5cf0071",
+    "categorie": "geopolitique",
+    "titre_affiche": "Singapore charges Megaspeed over Nvidia chip transfers",
+    "horodatage_utc": "2026-12-28T05:54:20+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/505f737a-3daa-4140-83c4-b9749207d811?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Semi-conducteurs et IA (contrôles à l'export). Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Semi-conducteurs et IA (contrôles à l'export)"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "5505a9db29fd6aed",
+    "categorie": "geopolitique",
+    "titre_affiche": "China puts brakes on infrastructure spending splurge",
+    "horodatage_utc": "2026-12-28T05:00:02+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/992fce09-dec7-4c4d-83ca-2202b2c031af?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Croissance et emploi. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Croissance et emploi"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "c224c5ab27663ed9",
+    "categorie": "geopolitique",
+    "titre_affiche": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
+    "horodatage_utc": "2026-12-28T04:04:59+00:00",
+    "source_nom": "CNBC Technology",
+    "url_source": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Actions et technologie. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Actions et technologie"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "911965ed2d2744ba",
+    "categorie": "geopolitique",
+    "titre_affiche": "From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026",
+    "horodatage_utc": "2026-12-28T03:51:54+00:00",
+    "source_nom": "CNBC Technology",
+    "url_source": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Semi-conducteurs et IA (contrôles à l'export)"
+    ],
+    "portee": "influence",
+    "nouveaute": false
+  },
+  {
+    "id": "90125d1550f49cf9",
+    "categorie": "geopolitique",
+    "titre_affiche": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+    "horodatage_utc": "2026-12-28T02:29:02+00:00",
+    "source_nom": "CNBC Finance",
+    "url_source": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par CNBC Finance. Elle se rattache à : Russie - Ukraine, Politique monétaire (Fed, BCE). Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Russie - Ukraine",
+      "Politique monétaire (Fed, BCE)"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
     "id": "346b0cdad7a5d523",
     "categorie": "geopolitique",
     "titre_affiche": "Student movement set to win presidency in Serbia’s new era",
@@ -31,19 +139,35 @@
     "nouveaute": true
   },
   {
+    "id": "20a1ca0c35cf4f88",
+    "categorie": "geopolitique",
+    "titre_affiche": "Trump will not sign China export controls bill but says it will become law",
+    "horodatage_utc": "2026-12-27T23:35:47+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/120bf049-ffde-40fb-bb4c-41c19b6a989d?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Semi-conducteurs et IA (contrôles à l'export), Sanctions. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Semi-conducteurs et IA (contrôles à l'export)",
+      "Sanctions"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
     "id": "b7a3554f8bdb68ec",
     "categorie": "geopolitique",
     "titre_affiche": "Trump says he will let export-control bill become law without his signature",
     "horodatage_utc": "2026-12-27T22:58:31+00:00",
     "source_nom": "CNBC Technology",
     "url_source": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Semi-conducteurs et IA (contrôles à l'export). Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Semi-conducteurs et IA (contrôles à l'export)"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "e21d5ce171d24c51",
@@ -604,21 +728,6 @@
     "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Russie - Ukraine"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "911965ed2d2744ba",
-    "categorie": "geopolitique",
-    "titre_affiche": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
-    "horodatage_utc": "2026-12-24T06:41:17+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Semi-conducteurs et IA (contrôles à l'export)"
     ],
     "portee": "influence",
     "nouveaute": false
@@ -1718,111 +1827,5 @@
     ],
     "portee": "influence",
     "nouveaute": true
-  },
-  {
-    "id": "31f7bf0418b8d1f8",
-    "categorie": "geopolitique",
-    "titre_affiche": "Nvidia shares fall as Congress tightens chip export controls . Key technical support is holding for now",
-    "horodatage_utc": "2026-12-22T18:15:00+00:00",
-    "source_nom": "GDELT/investinglive.com",
-    "url_source": "https://investinglive.com/education/nvidia-shares-fall-as-congress-tightens-chip-export-controls-key-technical-support-is-holding-for-now/",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Semi-conducteurs et IA (contrôles à l'export)",
-      "Sanctions"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "76da5a5f582cb930",
-    "categorie": "geopolitique",
-    "titre_affiche": "Stalled rule at secretive export control office highlights U . S . AI chips dysfunction",
-    "horodatage_utc": "2026-12-22T18:15:00+00:00",
-    "source_nom": "GDELT/krcu.org",
-    "url_source": "https://www.krcu.org/2026-12-22/stalled-rule-at-secretive-export-control-office-highlights-u-s-ai-chips-dysfunction",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Semi-conducteurs et IA (contrôles à l'export)"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "8a861a14893b21a2",
-    "categorie": "geopolitique",
-    "titre_affiche": "భారత్‌ దూసుకెళ్లింది .. చూస్తూ ఉండిపోయాం .. పాక్ ప్రధాని షరీఫ్‌ వ్యాఖ్య | Pakistan PM Shehbaz Sharif Admits India Economic Growth Outpaced Pakistan BSB",
-    "horodatage_utc": "2026-12-22T18:15:00+00:00",
-    "source_nom": "GDELT/andhrajyothy.com",
-    "url_source": "https://www.andhrajyothy.com/2026/international/pakistan-pm-shehbaz-sharif-admits-india-economic-growth-outpaced-pakistan-bsb-1588216.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Croissance et emploi"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "92fd41a435c6ed98",
-    "categorie": "geopolitique",
-    "titre_affiche": "The good, the bad and the ugly in 2026",
-    "horodatage_utc": "2026-12-22T18:04:47+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/dac58685-6566-4512-bd41-4b8e249f5b81?syn-25a6b1a6=1",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Conflits et sécurité"
-    ],
-    "portee": "contexte",
-    "nouveaute": false
-  },
-  {
-    "id": "6832726b0abf0c40",
-    "categorie": "geopolitique",
-    "titre_affiche": "2026 was a year of extremes",
-    "horodatage_utc": "2026-12-22T18:04:47+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/dac58685-6566-4512-bd41-4b8e249f5b81?syn-25a6b1a6=1",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Conflits et sécurité"
-    ],
-    "portee": "contexte",
-    "nouveaute": false
-  },
-  {
-    "id": "bd627d67560a6857",
-    "categorie": "geopolitique",
-    "titre_affiche": "Why Jim Cramer is warming up to the idea of owning Elon Musk’s SpaceX",
-    "horodatage_utc": "2026-12-22T17:52:32+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/investingclub/2026/12/22/why-jim-cramer-is-warming-up-to-the-idea-of-owning-elon-musks-spacex-.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Croissance et emploi"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "b00a9d09f443c47c",
-    "categorie": "geopolitique",
-    "titre_affiche": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
-    "horodatage_utc": "2026-12-22T17:04:39+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Semi-conducteurs et IA (contrôles à l'export)"
-    ],
-    "portee": "influence",
-    "nouveaute": false
   }
 ]

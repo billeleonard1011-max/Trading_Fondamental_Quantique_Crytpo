@@ -1,11 +1,11 @@
 [
   {
-    "id": "4ce4ba91f94473c1",
+    "id": "b6a5a4a249aaf474",
     "categorie": "crypto",
-    "titre_affiche": "Bitcoin mining difficulty drops 5.9%, making 2026 its first down year ever",
-    "horodatage_utc": "2026-12-27T21:20:35+00:00",
+    "titre_affiche": "Mt. Gox moves $1.66 billion worth of bitcoin to fresh wallets after six-month pause",
+    "horodatage_utc": "2026-12-28T07:01:42+00:00",
     "source_nom": "The Block",
-    "url_source": "https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880",
+    "url_source": "https://www.theblock.co/news/business/2026-12-28-mt-gox-moves-bitcoin-to-fresh-wallets-457896",
     "a_une_analyse_interne": true,
     "analyse_interne": "Actualité relayée par The Block. Elle mentionne : BTC. Le cours de BTC varie de 0.60492 % sur les dernières 24 heures.",
     "tickers_ou_themes_lies": [
@@ -13,6 +13,21 @@
     ],
     "portee": "actif_direct",
     "nouveaute": true
+  },
+  {
+    "id": "4ce4ba91f94473c1",
+    "categorie": "crypto",
+    "titre_affiche": "Bitcoin mining difficulty drops 5.9%, making 2026 its first down year ever",
+    "horodatage_utc": "2026-12-27T21:20:35+00:00",
+    "source_nom": "The Block",
+    "url_source": "https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "BTC"
+    ],
+    "portee": "actif_direct",
+    "nouveaute": false
   },
   {
     "id": "1a27907590f44045",
@@ -1780,21 +1795,6 @@
     "horodatage_utc": "2026-12-05T19:26:21+00:00",
     "source_nom": "The Block",
     "url_source": "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "BTC"
-    ],
-    "portee": "actif_direct",
-    "nouveaute": false
-  },
-  {
-    "id": "c7e31be5311a12ef",
-    "categorie": "crypto",
-    "titre_affiche": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
-    "horodatage_utc": "2026-12-05T17:56:00+00:00",
-    "source_nom": "CoinDesk",
-    "url_source": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
     "a_une_analyse_interne": false,
     "analyse_interne": null,
     "tickers_ou_themes_lies": [
