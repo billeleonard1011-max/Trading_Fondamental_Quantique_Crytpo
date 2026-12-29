@@ -1,18 +1,80 @@
 [
   {
+    "id": "c3174e7f6db9a4a6",
+    "categorie": "geopolitique",
+    "titre_affiche": "Selling fast access to Trump’s Truth Social posts probably unconstitutional, judge says",
+    "horodatage_utc": "2026-12-29T23:02:55+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/6b075cd8-0712-4931-a827-9a994b77deb9?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Actions et technologie, Élections et politique intérieure. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Actions et technologie",
+      "Élections et politique intérieure"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "2d0aee4d88a9c492",
+    "categorie": "geopolitique",
+    "titre_affiche": "Canadian miner with Trump-linked investor seeks to restart operations in Cuba",
+    "horodatage_utc": "2026-12-29T22:53:18+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/c4c3cae5-9b4b-4a4f-88e0-4d55421353e8?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Taux et obligations, Élections et politique intérieure. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Taux et obligations",
+      "Élections et politique intérieure"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "ca683326a58412c5",
+    "categorie": "geopolitique",
+    "titre_affiche": "FBI investigates theft of Google’s state of the art AI model",
+    "horodatage_utc": "2026-12-29T19:11:29+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/85a8f4da-e83f-4b60-8903-e438df930d54?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Cyberattaques sur infrastructures et plateformes. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Cyberattaques sur infrastructures et plateformes"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "e7518f28496404c7",
+    "categorie": "geopolitique",
+    "titre_affiche": "Russia and China condemn US strikes on Cuba",
+    "horodatage_utc": "2026-12-29T18:18:13+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/7443e82f-cae5-4f8d-ab7a-cc03ed3fe6cd?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Russie - Ukraine. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Russie - Ukraine"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
     "id": "4d619d58a84f0200",
     "categorie": "geopolitique",
     "titre_affiche": "Democrats have limited options to quickly halt Trump’s Cuba campaign",
     "horodatage_utc": "2026-12-29T18:00:09+00:00",
     "source_nom": "Financial Times",
     "url_source": "https://www.ft.com/content/1ad4101b-8270-4b7b-b359-288cb481b2c1?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Élections et politique intérieure. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Élections et politique intérieure"
     ],
     "portee": "contexte",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "86c7e0166dc3d582",
@@ -289,7 +351,7 @@
       "Actions et technologie"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "3d2a9649e936554c",
@@ -304,7 +366,7 @@
       "Croissance et emploi"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "d9268a9e11f71345",
@@ -335,7 +397,7 @@
       "Actions et technologie"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "a2f4c8439a80a4b4",
@@ -350,7 +412,7 @@
       "Élections et politique intérieure"
     ],
     "portee": "contexte",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "032a0c7eca5ca8fa",
@@ -1764,66 +1826,6 @@
     "horodatage_utc": "2026-12-23T21:15:00+00:00",
     "source_nom": "GDELT/knrs.iheart.com",
     "url_source": "https://knrs.iheart.com/content/2026-12-23-us-military-boat-strike-kills-two-in-caribbean/",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Conflits et sécurité"
-    ],
-    "portee": "contexte",
-    "nouveaute": true
-  },
-  {
-    "id": "5c97809f58aabfe6",
-    "categorie": "geopolitique",
-    "titre_affiche": "Persistent series of heinous acts of aggression : India slams Pakistan over airstrikes in Afghanistan",
-    "horodatage_utc": "2026-12-23T21:15:00+00:00",
-    "source_nom": "GDELT/iraqsun.com",
-    "url_source": "http://www.iraqsun.com/news/279521191/persistent-series-of-heinous-acts-of-aggression-india-slams-pakistan-over-airstrikes-in-afghanistan",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Conflits et sécurité"
-    ],
-    "portee": "contexte",
-    "nouveaute": true
-  },
-  {
-    "id": "6c8294a9b6c5aa16",
-    "categorie": "geopolitique",
-    "titre_affiche": "Des drones russes endommagent un bâtiment diplomatique canadien à Kyiv",
-    "horodatage_utc": "2026-12-23T21:15:00+00:00",
-    "source_nom": "GDELT/enbeauce.com",
-    "url_source": "https://www.enbeauce.com/actualites-nationale/alerte-des-drones-russes-endommagent-un-batiment-diplomatique-canadien-a-kyiv/42451",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Conflits et sécurité"
-    ],
-    "portee": "contexte",
-    "nouveaute": true
-  },
-  {
-    "id": "0406ff8f66ea2b83",
-    "categorie": "geopolitique",
-    "titre_affiche": "Finlândia afirma que artefato não tripulado derrubado em seu território cruzou a fronteira com a Rússia",
-    "horodatage_utc": "2026-12-23T21:15:00+00:00",
-    "source_nom": "GDELT/oglobo.globo.com",
-    "url_source": "https://oglobo.globo.com/mundo/noticia/2026/12/23/finlandia-afirma-que-artefato-nao-tripulado-derrubado-em-seu-territorio-cruzou-a-fronteira-com-a-russia.ghtml",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Russie - Ukraine"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "44e63fde07c2d666",
-    "categorie": "geopolitique",
-    "titre_affiche": "Δεύτερο πολεμικό πλοίο και αντι - drone συστήματα από την Τουρκία στη Ρουμανία",
-    "horodatage_utc": "2026-12-23T21:15:00+00:00",
-    "source_nom": "GDELT/kathimerini.com.cy",
-    "url_source": "https://kathimerini.com.cy/gr/kosmos/deytero-polemiko-ploio-kai-anti-drone-systimata-apo-tin-toyrkia-sti-roymania",
     "a_une_analyse_interne": false,
     "analyse_interne": null,
     "tickers_ou_themes_lies": [
