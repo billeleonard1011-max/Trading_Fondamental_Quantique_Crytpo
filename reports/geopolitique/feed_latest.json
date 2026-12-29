@@ -1,8 +1,99 @@
 [
   {
+    "id": "032a0c7eca5ca8fa",
+    "categorie": "geopolitique",
+    "titre_affiche": "UK cannot support US strikes on Cuba, says Miliband",
+    "horodatage_utc": "2026-12-29T09:49:06+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/7443e82f-cae5-4f8d-ab7a-cc03ed3fe6cd?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Conflits et sécurité. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Conflits et sécurité"
+    ],
+    "portee": "contexte",
+    "nouveaute": true
+  },
+  {
+    "id": "f5d14ec15396350e",
+    "categorie": "geopolitique",
+    "titre_affiche": "M 4.6 - 167 km SSW of Severo-Kuril’sk, Russia",
+    "horodatage_utc": "2026-12-29T09:31:40+00:00",
+    "source_nom": "USGS - seismes 4.5 et plus",
+    "url_source": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u96k",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par USGS - seismes 4.5 et plus. Elle se rattache à : Russie - Ukraine. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Russie - Ukraine"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "52d82fbb73d88ecc",
+    "categorie": "geopolitique",
+    "titre_affiche": "The ‘Netanyahu Intifada’",
+    "horodatage_utc": "2026-12-29T05:00:21+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/7215d45b-7f17-4ace-9317-7b24581d9b2d",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Israël - Gaza. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Israël - Gaza"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "a09152c596bc8ff3",
+    "categorie": "geopolitique",
+    "titre_affiche": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to test",
+    "horodatage_utc": "2026-12-29T04:42:42+00:00",
+    "source_nom": "CNBC Technology",
+    "url_source": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Semi-conducteurs et IA (contrôles à l'export), Sanctions. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Semi-conducteurs et IA (contrôles à l'export)",
+      "Sanctions"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "d46467e89502eea4",
+    "categorie": "geopolitique",
+    "titre_affiche": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
+    "horodatage_utc": "2026-12-29T03:44:43+00:00",
+    "source_nom": "CNBC Technology",
+    "url_source": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Iran - États-Unis"
+    ],
+    "portee": "actif_direct",
+    "nouveaute": false
+  },
+  {
     "id": "be2b33b0ab281f4e",
     "categorie": "geopolitique",
     "titre_affiche": "The six leaders running Cuba",
+    "horodatage_utc": "2026-12-29T02:22:58+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/5153bebc-6f3d-48c0-adc4-ad0711c36b72?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Sanctions, accords et diplomatie. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Sanctions, accords et diplomatie"
+    ],
+    "portee": "contexte",
+    "nouveaute": true
+  },
+  {
+    "id": "e130d91fe5271d36",
+    "categorie": "geopolitique",
+    "titre_affiche": "Who really is in charge in Cuba?",
     "horodatage_utc": "2026-12-29T02:22:58+00:00",
     "source_nom": "Financial Times",
     "url_source": "https://www.ft.com/content/5153bebc-6f3d-48c0-adc4-ad0711c36b72?syn-25a6b1a6=1",
@@ -21,14 +112,14 @@
     "horodatage_utc": "2026-12-29T01:00:01+00:00",
     "source_nom": "Financial Times",
     "url_source": "https://www.ft.com/content/170875c3-557b-4b06-a8a9-0150c325d6c0?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Actions et technologie, Banques, crédit et appétit pour le risque. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Actions et technologie",
       "Banques, crédit et appétit pour le risque"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "5c4456eff59f4b72",
@@ -37,29 +128,14 @@
     "horodatage_utc": "2026-12-29T00:52:44+00:00",
     "source_nom": "Financial Times",
     "url_source": "https://www.ft.com/content/bc6be68d-48d0-4ad6-973d-47a06588ab17?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Conflits et sécurité, Élections et politique intérieure. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Conflits et sécurité",
       "Élections et politique intérieure"
     ],
     "portee": "contexte",
-    "nouveaute": true
-  },
-  {
-    "id": "d46467e89502eea4",
-    "categorie": "geopolitique",
-    "titre_affiche": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
-    "horodatage_utc": "2026-12-29T00:21:14+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Iran - États-Unis. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Iran - États-Unis"
-    ],
-    "portee": "actif_direct",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "b21669adfb795d98",
@@ -100,13 +176,13 @@
     "horodatage_utc": "2026-12-28T18:48:58+00:00",
     "source_nom": "Financial Times",
     "url_source": "https://www.ft.com/content/3ad9198c-65d8-4c74-ae08-66cd4f5e2e10?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Conflits et sécurité. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Conflits et sécurité"
     ],
     "portee": "contexte",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "5f1e203033c37d38",
@@ -1751,84 +1827,6 @@
       "Actions et technologie"
     ],
     "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "1496b6820e5ef8bc",
-    "categorie": "geopolitique",
-    "titre_affiche": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
-    "horodatage_utc": "2026-12-23T08:46:15+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Politique monétaire (Fed, BCE)",
-      "Semi-conducteurs et IA (contrôles à l'export)"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "9382ad8d18db657a",
-    "categorie": "geopolitique",
-    "titre_affiche": "The stock market winners and losers of 2026",
-    "horodatage_utc": "2026-12-23T05:00:13+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/9c5caedc-cac6-44b8-bd66-176f82ecbafd?syn-25a6b1a6=1",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Actions et technologie"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "30e47a47de1ed746",
-    "categorie": "geopolitique",
-    "titre_affiche": "Why it takes 36 months to build a Patriot interceptor",
-    "horodatage_utc": "2026-12-23T05:00:04+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/eb962b8c-4aff-4a61-b6ba-38376061ff4d?syn-25a6b1a6=1",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Iran - États-Unis"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "d22f6828a141c92f",
-    "categorie": "geopolitique",
-    "titre_affiche": "Trump says ‘no immediate plan’ to take new military action in Iran with Israel",
-    "horodatage_utc": "2026-12-23T00:45:15+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/2d65f671-24d0-4da1-8c87-6622fef0db52?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Israël - Gaza, Iran - États-Unis. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Israël - Gaza",
-      "Iran - États-Unis"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "29cd57dc28d62d07",
-    "categorie": "geopolitique",
-    "titre_affiche": "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
-    "horodatage_utc": "2026-12-23T00:08:53+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Crypto-actifs",
-      "Cyberattaques sur infrastructures et plateformes"
-    ],
-    "portee": "actif_direct",
     "nouveaute": false
   }
 ]
