@@ -1,5 +1,35 @@
 [
   {
+    "id": "a0ee142d13b7280a",
+    "categorie": "crypto",
+    "titre_affiche": "ChatGPT Examines Which Crypto Could Outperform Bitcoin Over the Next 5 Years",
+    "horodatage_utc": "2026-12-29T17:00:00+00:00",
+    "source_nom": "GDELT/aol.com",
+    "url_source": "https://www.aol.com/articles/chatgpt-examines-crypto-could-outperform-161937000.html",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par GDELT/aol.com. Elle mentionne : BTC. Le cours de BTC varie de 0.60492 % sur les dernières 24 heures.",
+    "tickers_ou_themes_lies": [
+      "BTC"
+    ],
+    "portee": "actif_direct",
+    "nouveaute": true
+  },
+  {
+    "id": "f39e09f40ae14ca4",
+    "categorie": "crypto",
+    "titre_affiche": "Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
+    "horodatage_utc": "2026-12-29T16:17:58+00:00",
+    "source_nom": "The Block",
+    "url_source": "https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par The Block. Elle mentionne : ETH. Le cours de ETH varie de 2.65315 % sur les dernières 24 heures.",
+    "tickers_ou_themes_lies": [
+      "ETH"
+    ],
+    "portee": "actif_direct",
+    "nouveaute": true
+  },
+  {
     "id": "48a36b09442f9861",
     "categorie": "crypto",
     "titre_affiche": "Strategy skips bitcoin purchases, spends $243 million on STRC buyback as Strive adds 94 BTC",
@@ -1767,36 +1797,6 @@
     "url_source": "https://www.parkiet.com/kryptowaluty/art45593341-wyprzedaz-bitcoina-trwa-w-ciagu-miesiaca-kurs-spadl-o-blisko-polowe",
     "a_une_analyse_interne": true,
     "analyse_interne": "Actualité relayée par GDELT/parkiet.com. Elle mentionne : BTC. Le cours de BTC varie de 0.60492 % sur les dernières 24 heures.",
-    "tickers_ou_themes_lies": [
-      "BTC"
-    ],
-    "portee": "actif_direct",
-    "nouveaute": true
-  },
-  {
-    "id": "a9eec84c587560b3",
-    "categorie": "crypto",
-    "titre_affiche": "Kryptovaluutta Bitcoinin arvo romahti tekoälyyn liittyvien salaushuolien vuoksi",
-    "horodatage_utc": "2026-12-05T21:30:00+00:00",
-    "source_nom": "GDELT/kymensanomat.fi",
-    "url_source": "https://www.kymensanomat.fi/uutissuomalainen/10018590",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par GDELT/kymensanomat.fi. Elle mentionne : BTC. Le cours de BTC varie de 0.60492 % sur les dernières 24 heures.",
-    "tickers_ou_themes_lies": [
-      "BTC"
-    ],
-    "portee": "actif_direct",
-    "nouveaute": true
-  },
-  {
-    "id": "0fceee96ff666998",
-    "categorie": "crypto",
-    "titre_affiche": "Bitcoin 41 Bin Dolar Seviyesine Geriledi",
-    "horodatage_utc": "2026-12-05T21:15:00+00:00",
-    "source_nom": "GDELT/haberaktuel.com",
-    "url_source": "https://www.haberaktuel.com/bitcoin-41-bin-dolar-seviyesine-geriledi-3540112",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par GDELT/haberaktuel.com. Elle mentionne : BTC. Le cours de BTC varie de 0.60492 % sur les dernières 24 heures.",
     "tickers_ou_themes_lies": [
       "BTC"
     ],
