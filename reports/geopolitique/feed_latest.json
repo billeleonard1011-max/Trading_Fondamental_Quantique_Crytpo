@@ -1,5 +1,83 @@
 [
   {
+    "id": "be2b33b0ab281f4e",
+    "categorie": "geopolitique",
+    "titre_affiche": "The six leaders running Cuba",
+    "horodatage_utc": "2026-12-29T02:22:58+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/5153bebc-6f3d-48c0-adc4-ad0711c36b72?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Sanctions, accords et diplomatie. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Sanctions, accords et diplomatie"
+    ],
+    "portee": "contexte",
+    "nouveaute": true
+  },
+  {
+    "id": "34e8b29e73b16331",
+    "categorie": "geopolitique",
+    "titre_affiche": "Chinese stock markets hit by ‘absolutely brutal’ tech sell-off in 2026",
+    "horodatage_utc": "2026-12-29T01:00:01+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/170875c3-557b-4b06-a8a9-0150c325d6c0?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Actions et technologie, Banques, crédit et appétit pour le risque. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Actions et technologie",
+      "Banques, crédit et appétit pour le risque"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "5c4456eff59f4b72",
+    "categorie": "geopolitique",
+    "titre_affiche": "Trump set for showdown with Congress over Cuba strikes",
+    "horodatage_utc": "2026-12-29T00:52:44+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/bc6be68d-48d0-4ad6-973d-47a06588ab17?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Conflits et sécurité, Élections et politique intérieure. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Conflits et sécurité",
+      "Élections et politique intérieure"
+    ],
+    "portee": "contexte",
+    "nouveaute": true
+  },
+  {
+    "id": "d46467e89502eea4",
+    "categorie": "geopolitique",
+    "titre_affiche": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
+    "horodatage_utc": "2026-12-29T00:21:14+00:00",
+    "source_nom": "CNBC Technology",
+    "url_source": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Iran - États-Unis. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Iran - États-Unis"
+    ],
+    "portee": "actif_direct",
+    "nouveaute": true
+  },
+  {
+    "id": "b21669adfb795d98",
+    "categorie": "geopolitique",
+    "titre_affiche": "Cuba’s president leads anti-US rallies in Havana",
+    "horodatage_utc": "2026-12-28T23:27:26+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/dd340af7-5b38-408c-b66c-db241ef2b1b5?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Conflits et sécurité, Élections et politique intérieure. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Conflits et sécurité",
+      "Élections et politique intérieure"
+    ],
+    "portee": "contexte",
+    "nouveaute": true
+  },
+  {
     "id": "8a62b650f159e4eb",
     "categorie": "geopolitique",
     "titre_affiche": "Donald Trump gives Cuba a ‘short’ window to negotiate after US strikes",
@@ -11,6 +89,21 @@
     "tickers_ou_themes_lies": [
       "Conflits et sécurité",
       "Élections et politique intérieure"
+    ],
+    "portee": "contexte",
+    "nouveaute": true
+  },
+  {
+    "id": "73bcf5ba7f1f66eb",
+    "categorie": "geopolitique",
+    "titre_affiche": "US gives Cuba a ‘short’ window to negotiate after strikes",
+    "horodatage_utc": "2026-12-28T18:48:58+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/3ad9198c-65d8-4c74-ae08-66cd4f5e2e10?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Conflits et sécurité. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Conflits et sécurité"
     ],
     "portee": "contexte",
     "nouveaute": true
@@ -37,13 +130,13 @@
     "horodatage_utc": "2026-12-28T17:37:09+00:00",
     "source_nom": "Financial Times",
     "url_source": "https://www.ft.com/content/7b66a3f1-dd5a-4e67-9bec-3a2a1e0963ed?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Russie - Ukraine. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Russie - Ukraine"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "a5bd655699141fb0",
@@ -52,13 +145,13 @@
     "horodatage_utc": "2026-12-28T17:31:11+00:00",
     "source_nom": "CNBC Finance",
     "url_source": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par CNBC Finance. Elle se rattache à : Politique monétaire (Fed, BCE). Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Politique monétaire (Fed, BCE)"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "ff1f9da7b6f82d8a",
@@ -67,14 +160,14 @@
     "horodatage_utc": "2026-12-28T17:30:29+00:00",
     "source_nom": "Financial Times",
     "url_source": "https://www.ft.com/content/49049785-db1c-48c2-b9b2-7051bf2b2efb?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Banques, crédit et appétit pour le risque, Élections et politique intérieure. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Banques, crédit et appétit pour le risque",
       "Élections et politique intérieure"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "c224c5ab27663ed9",
@@ -98,13 +191,13 @@
     "horodatage_utc": "2026-12-28T15:46:07+00:00",
     "source_nom": "Financial Times",
     "url_source": "https://www.ft.com/content/5775ea9a-4ef1-463d-b6a9-e01990de0202?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Conflits et sécurité. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Conflits et sécurité"
     ],
     "portee": "contexte",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "55bdb31aac4023f1",
@@ -181,7 +274,7 @@
       "Élections et politique intérieure"
     ],
     "portee": "contexte",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "6f5c91fdd76ccdc6",
@@ -1737,96 +1830,5 @@
     ],
     "portee": "actif_direct",
     "nouveaute": false
-  },
-  {
-    "id": "4e88cff19778bc53",
-    "categorie": "geopolitique",
-    "titre_affiche": "Chip stocks fall on US export curbs",
-    "horodatage_utc": "2026-12-22T21:39:11+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/e067585f-172f-41df-9175-4821b3e83215?syn-25a6b1a6=1",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Semi-conducteurs et IA (contrôles à l'export)"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "91a93e59f277d438",
-    "categorie": "geopolitique",
-    "titre_affiche": "Chip stocks fall after House passes bill tightening AI export controls",
-    "horodatage_utc": "2026-12-22T21:20:19+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Semi-conducteurs et IA (contrôles à l'export)",
-      "Sanctions"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "408ec089682f33c6",
-    "categorie": "geopolitique",
-    "titre_affiche": "Democrats vow to block Trump administration’s cut-price sale of Red Cross HQ",
-    "horodatage_utc": "2026-12-22T18:17:54+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/08d6c2f7-a5a5-47fa-bd1a-ffc2865f2af8?syn-25a6b1a6=1",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Élections et politique intérieure"
-    ],
-    "portee": "contexte",
-    "nouveaute": false
-  },
-  {
-    "id": "ed8bf238de9eb8e9",
-    "categorie": "geopolitique",
-    "titre_affiche": "Illa advierte a PP y Vox : Si hay una invasión de competencias de Cataluña , iremos directos al Constitucional",
-    "horodatage_utc": "2026-12-22T18:15:00+00:00",
-    "source_nom": "GDELT/elplural.com",
-    "url_source": "https://www.elplural.com/autonomias/cataluna/illa-advierte-pp-vox-si-hay-invasion-competencias-cataluna-iremos-directos-constitucional_808040102",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Conflits et sécurité"
-    ],
-    "portee": "contexte",
-    "nouveaute": true
-  },
-  {
-    "id": "d412a2abaaf1210d",
-    "categorie": "geopolitique",
-    "titre_affiche": "Zelenskyy claims first successful strike on a Russian target using a Ukrainian ballistic missile",
-    "horodatage_utc": "2026-12-22T18:15:00+00:00",
-    "source_nom": "GDELT/reflector.com",
-    "url_source": "http://www.reflector.com/news/national/zelenskyy-claims-first-successful-strike-on-a-russian-target-using-a-ukrainian-ballistic-missile/article_82781c85-ceee-5260-b7c3-09fb0e595a93.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Russie - Ukraine"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "d8e12c44f94e209e",
-    "categorie": "geopolitique",
-    "titre_affiche": "Meet Barry Moore , Alabama Latest Trump Sycophant",
-    "horodatage_utc": "2026-12-22T18:15:00+00:00",
-    "source_nom": "GDELT/dailykos.com",
-    "url_source": "https://www.dailykos.com/stories/2026/12/22/800145386/community/meet-barry-moore-alabamas-latest-trump-sycophant/",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Élections et politique intérieure"
-    ],
-    "portee": "contexte",
-    "nouveaute": true
   }
 ]
