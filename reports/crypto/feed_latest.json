@@ -1,15 +1,76 @@
 [
   {
+    "id": "9c11d1f0921ed6cd",
+    "categorie": "crypto",
+    "titre_affiche": "CryptoQuant says bitcoin price could hit $99,000 in 2027 depending on Fed and quantum developments",
+    "horodatage_utc": "2026-12-31T19:01:38+00:00",
+    "source_nom": "The Block",
+    "url_source": "https://www.theblock.co/news/markets/2026-12-31-cryptoquant-says-bitcoin-price-could-hit-99000-in-2027-depending-on-fed-and-quantum-developments-458106",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par The Block. Elle mentionne : BTC. Le cours de BTC varie de 0.60492 % sur les dernières 24 heures.",
+    "tickers_ou_themes_lies": [
+      "BTC"
+    ],
+    "portee": "actif_direct",
+    "nouveaute": true
+  },
+  {
+    "id": "5c547671862b14f9",
+    "categorie": "crypto",
+    "titre_affiche": "Ethereum Fell From 80% of RWA Volume to 14%. Here’s Who Took It",
+    "horodatage_utc": "2026-12-31T17:00:00+00:00",
+    "source_nom": "The Block",
+    "url_source": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-31-ethereum-fell-from-80-of-rwa-volume-to-14-457979",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par The Block. Elle mentionne : ETH. Le cours de ETH varie de 2.65315 % sur les dernières 24 heures.",
+    "tickers_ou_themes_lies": [
+      "ETH"
+    ],
+    "portee": "actif_direct",
+    "nouveaute": true
+  },
+  {
     "id": "c0e6dabc3800de04",
     "categorie": "crypto",
     "titre_affiche": "Bittensor developers failed to apply security fix before 229,000 TAO theft, foundation says",
     "horodatage_utc": "2026-12-31T14:37:52+00:00",
     "source_nom": "The Block",
     "url_source": "https://www.theblock.co/news/ecosystems/2026-12-31-bittensor-developers-failed-to-apply-security-fix-before-229000-tao-theft-foundation-says-458084",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par The Block. Elle mentionne : TAO. Le cours de TAO varie de -0.05245 % sur les dernières 24 heures.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "TAO"
+    ],
+    "portee": "actif_direct",
+    "nouveaute": false
+  },
+  {
+    "id": "75a8b84e1854531d",
+    "categorie": "crypto",
+    "titre_affiche": "Better Buy in 2027 : XRP , Solana , or Bitcoin ?",
+    "horodatage_utc": "2026-12-31T12:30:00+00:00",
+    "source_nom": "GDELT/fool.com",
+    "url_source": "https://www.fool.com/investing/2026/12/31/better-buy-in-2027-xrp-solana-or-bitcoin/?source=iedfolrf0000001",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par GDELT/fool.com. Elle mentionne : BTC, SOL. Le cours de BTC varie de 0.60492 % sur les dernières 24 heures.",
+    "tickers_ou_themes_lies": [
+      "BTC",
+      "SOL"
+    ],
+    "portee": "actif_direct",
+    "nouveaute": true
+  },
+  {
+    "id": "09ec588713035e5d",
+    "categorie": "crypto",
+    "titre_affiche": "Bitcoin ETFs Draw $53M on Penultimate Trading Day of 2026",
+    "horodatage_utc": "2026-12-31T09:45:00+00:00",
+    "source_nom": "GDELT/cointelegraph.com",
+    "url_source": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par GDELT/cointelegraph.com. Elle mentionne : BTC. Le cours de BTC varie de 0.60492 % sur les dernières 24 heures.",
+    "tickers_ou_themes_lies": [
+      "BTC"
     ],
     "portee": "actif_direct",
     "nouveaute": true
@@ -21,13 +82,13 @@
     "horodatage_utc": "2026-12-31T09:13:35+00:00",
     "source_nom": "The Block",
     "url_source": "https://www.theblock.co/news/regulation/2026-12-31-cambodia-detains-north-korean-man-bitcoin-458079",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par The Block. Elle mentionne : BTC. Le cours de BTC varie de 0.60492 % sur les dernières 24 heures.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "BTC"
     ],
     "portee": "actif_direct",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "8026afbd0855ed3b",
@@ -162,7 +223,7 @@
       "TAO"
     ],
     "portee": "actif_direct",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "d38a281d61d60563",
@@ -207,7 +268,7 @@
       "TAO"
     ],
     "portee": "actif_direct",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "7d95c97ef683cc22",
@@ -222,7 +283,7 @@
       "BTC"
     ],
     "portee": "actif_direct",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "4079f132eec7e036",
@@ -237,7 +298,7 @@
       "TAO"
     ],
     "portee": "actif_direct",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "848c19410ca78d5d",
@@ -1742,65 +1803,5 @@
     ],
     "portee": "actif_direct",
     "nouveaute": false
-  },
-  {
-    "id": "fd10c0e4510e3374",
-    "categorie": "crypto",
-    "titre_affiche": "Spot bitcoin ETFs scoop up $418 million in biggest daily inflow in over a month",
-    "horodatage_utc": "2026-12-09T09:16:31+00:00",
-    "source_nom": "The Block",
-    "url_source": "https://www.theblock.co/news/markets/2026-12-09-spot-bitcoin-etfs-418-million-inflow-452566",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "BTC"
-    ],
-    "portee": "actif_direct",
-    "nouveaute": false
-  },
-  {
-    "id": "9f90c10c137b88af",
-    "categorie": "crypto",
-    "titre_affiche": "Stanford’s David Tse says new encryption scheme could let Bitcoin enforce complex rules without soft forks",
-    "horodatage_utc": "2026-12-09T09:01:05+00:00",
-    "source_nom": "The Block",
-    "url_source": "https://www.theblock.co/news/ecosystems/2026-12-09-david-tse-bitcoin-encryption-scheme-praxis-452558",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "BTC"
-    ],
-    "portee": "actif_direct",
-    "nouveaute": false
-  },
-  {
-    "id": "74986b7f99addbb4",
-    "categorie": "crypto",
-    "titre_affiche": "Anthropic bars Claude from cryptography-breaking work, Bitcoin developers outline post-quantum plan, and more",
-    "horodatage_utc": "2026-12-09T05:25:00+00:00",
-    "source_nom": "The Block",
-    "url_source": "https://www.theblock.co/newsletters/the-daily/2026-12-09-anthropic-claude-cryptography-bitcoin-developers-outline-post-quantum-plan-more-crypto-news-451620",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par The Block. Elle mentionne : BTC. Le cours de BTC varie de 0.60492 % sur les dernières 24 heures.",
-    "tickers_ou_themes_lies": [
-      "BTC"
-    ],
-    "portee": "actif_direct",
-    "nouveaute": true
-  },
-  {
-    "id": "2172b6cbf720e796",
-    "categorie": "crypto",
-    "titre_affiche": "GameStop empties bitcoin treasury, selling 3,858 BTC at $85,200 per coin",
-    "horodatage_utc": "2026-12-09T04:14:28+00:00",
-    "source_nom": "The Block",
-    "url_source": "https://www.theblock.co/news/business/2026-12-08-gamestop-exits-bitcoin-treasury-452545",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par The Block. Elle mentionne : BTC. Le cours de BTC varie de 0.60492 % sur les dernières 24 heures.",
-    "tickers_ou_themes_lies": [
-      "BTC"
-    ],
-    "portee": "actif_direct",
-    "nouveaute": true
   }
 ]

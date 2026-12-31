@@ -1,18 +1,33 @@
 [
   {
+    "id": "46461c8ceacf7e2e",
+    "categorie": "quantique",
+    "titre_affiche": "Artificial intelligence in 2026 : A year of shifting agency , authority , autonomy and authenticity",
+    "horodatage_utc": "2026-12-31T14:15:00+00:00",
+    "source_nom": "GDELT/americanbazaaronline.com",
+    "url_source": "https://americanbazaaronline.com/2026/12/31/artificial-intelligence-in-2026-495735/",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par GDELT/americanbazaaronline.com. Elle mentionne : Intel. Aucun mouvement de cours notable n'accompagne cette actualité parmi les valeurs suivies.",
+    "tickers_ou_themes_lies": [
+      "Intel"
+    ],
+    "portee": "actif_direct",
+    "nouveaute": true
+  },
+  {
     "id": "1dd77c909568e39e",
     "categorie": "quantique",
     "titre_affiche": "IBM Collaborates with California on $5 Million Quantum FAST Challenge Awards Across 28 Campuses",
     "horodatage_utc": "2026-12-31T11:49:40+00:00",
     "source_nom": "Quantum Computing Report",
     "url_source": "https://quantumcomputingreport.com/ibm-collaborates-with-california-on-5-million-quantum-fast-challenge-awards-across-28-campuses/",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Quantum Computing Report. Elle mentionne : IBM. Aucun mouvement de cours notable n'accompagne cette actualité parmi les valeurs suivies.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "IBM"
     ],
     "portee": "actif_direct",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "2b412885e71ac58a",
@@ -21,13 +36,13 @@
     "horodatage_utc": "2026-12-31T05:45:00+00:00",
     "source_nom": "GDELT/insidermonkey.com",
     "url_source": "https://www.insidermonkey.com/news/ionq-inc-ionq-is-suddenly-surging-heres-why-1883268/",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par GDELT/insidermonkey.com. Elle mentionne : IONQ. Aucun mouvement de cours notable n'accompagne cette actualité parmi les valeurs suivies.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "IONQ"
     ],
     "portee": "actif_direct",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "2b5f2dbfaf52eaea",
@@ -36,13 +51,13 @@
     "horodatage_utc": "2026-12-31T02:00:00+00:00",
     "source_nom": "GDELT/techtimes.com",
     "url_source": "https://www.techtimes.com/articles/333132/20261229/indias-108-qubit-quantum-computer-accepted-rigetti-says-units-fidelity-goes-unreported.htm",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par GDELT/techtimes.com. Elle mentionne : RGTI. Aucun mouvement de cours notable n'accompagne cette actualité parmi les valeurs suivies.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "RGTI"
     ],
     "portee": "actif_direct",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "acc9bcc5273c5cf3",
@@ -51,14 +66,14 @@
     "horodatage_utc": "2026-12-31T00:00:00+00:00",
     "source_nom": "GDELT/fool.com",
     "url_source": "https://www.fool.com/investing/2026/12/30/rigetti-computing-vs-ionq-which-is-the-better-quantum-computing-stock-to-own-for-the-next-5-years/?source=iedfolrf0000001",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par GDELT/fool.com. Elle mentionne : RGTI, IONQ. Aucun mouvement de cours notable n'accompagne cette actualité parmi les valeurs suivies.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "RGTI",
       "IONQ"
     ],
     "portee": "actif_direct",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "6584394de0cccd9e",
@@ -1791,22 +1806,6 @@
     "a_une_analyse_interne": true,
     "analyse_interne": "Actualité relayée par Quantum Computing Report. Elle mentionne : Quantinuum. Aucun mouvement de cours notable n'accompagne cette actualité parmi les valeurs suivies.",
     "tickers_ou_themes_lies": [
-      "Quantinuum"
-    ],
-    "portee": "actif_direct",
-    "nouveaute": true
-  },
-  {
-    "id": "2632c5321d88b906",
-    "categorie": "quantique",
-    "titre_affiche": "Standard Chartered Expands Quantum Computing Research Programme with Oxford Quantum Circuits, Quantinuum, Rigetti, and Qubitra",
-    "horodatage_utc": "2026-12-02T06:31:34+00:00",
-    "source_nom": "Quantum Computing Report",
-    "url_source": "https://quantumcomputingreport.com/standard-chartered-expands-quantum-computing-research-programme-with-oxford-quantum-circuits-quantinuum-rigetti-and-qubitra/",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Quantum Computing Report. Elle mentionne : RGTI, Quantinuum. Aucun mouvement de cours notable n'accompagne cette actualité parmi les valeurs suivies.",
-    "tickers_ou_themes_lies": [
-      "RGTI",
       "Quantinuum"
     ],
     "portee": "actif_direct",
