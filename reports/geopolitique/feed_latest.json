@@ -1,17 +1,47 @@
 [
   {
+    "id": "fafb149d52f6d051",
+    "categorie": "geopolitique",
+    "titre_affiche": "Inside India newsletter: Gold’s worst drop since 2013 puts India’s booming loan industry at risk",
+    "horodatage_utc": "2026-12-31T00:24:13+00:00",
+    "source_nom": "CNBC Technology",
+    "url_source": "https://www.cnbc.com/2026/12/31/india-gold-loan-bain-blackstone.html",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Or et métaux précieux. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Or et métaux précieux"
+    ],
+    "portee": "actif_direct",
+    "nouveaute": true
+  },
+  {
     "id": "a0d7f51954dc52c8",
     "categorie": "geopolitique",
     "titre_affiche": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
-    "horodatage_utc": "2026-12-30T20:33:34+00:00",
+    "horodatage_utc": "2026-12-30T22:21:39+00:00",
     "source_nom": "CNBC Technology",
     "url_source": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par CNBC Technology. Elle se rattache à : Élections et politique intérieure. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Élections et politique intérieure"
     ],
     "portee": "contexte",
+    "nouveaute": false
+  },
+  {
+    "id": "c0ff2ab8166ec8de",
+    "categorie": "geopolitique",
+    "titre_affiche": "US stocks slip after Fed minutes hint at further rate rises",
+    "horodatage_utc": "2026-12-30T21:14:13+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/f68a9c97-3391-4b6b-9108-01383187b6bf?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Politique monétaire (Fed, BCE). Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Politique monétaire (Fed, BCE)"
+    ],
+    "portee": "influence",
     "nouveaute": true
   },
   {
@@ -329,7 +359,7 @@
       "Banques, crédit et appétit pour le risque"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "47fa5ea1b86f1de9",
@@ -436,7 +466,7 @@
       "Politique monétaire (Fed, BCE)"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "37b48b3884202648",
@@ -617,7 +647,7 @@
       "Matières premières (précieux, cuivre, pétrole)"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "7433303ec7feb36b",
@@ -632,7 +662,7 @@
       "Actions et technologie"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "96fec12bed0930b6",
@@ -903,7 +933,7 @@
       "Élections et politique intérieure"
     ],
     "portee": "contexte",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "76063e8a517382b3",
@@ -918,6 +948,21 @@
       "Iran - États-Unis"
     ],
     "portee": "actif_direct",
+    "nouveaute": false
+  },
+  {
+    "id": "056e007e93d3839f",
+    "categorie": "geopolitique",
+    "titre_affiche": "China advanced options to assault Taiwan, says Pentagon",
+    "horodatage_utc": "2026-12-30T15:16:47+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/552872be-eb20-4701-b502-966645aa9b8d?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Conflits et sécurité. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Conflits et sécurité"
+    ],
+    "portee": "contexte",
     "nouveaute": true
   },
   {
@@ -1776,51 +1821,6 @@
       "Conflits et sécurité"
     ],
     "portee": "contexte",
-    "nouveaute": false
-  },
-  {
-    "id": "5f1e203033c37d38",
-    "categorie": "geopolitique",
-    "titre_affiche": "Strikes on Cuba draw outrage from US lawmakers",
-    "horodatage_utc": "2026-12-28T17:49:54+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/bc6be68d-48d0-4ad6-973d-47a06588ab17?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Conflits et sécurité. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Conflits et sécurité"
-    ],
-    "portee": "contexte",
-    "nouveaute": true
-  },
-  {
-    "id": "b5f8272768e464d2",
-    "categorie": "geopolitique",
-    "titre_affiche": "Putin admits Russian missile strayed into Finnish airspace",
-    "horodatage_utc": "2026-12-28T17:37:09+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/7b66a3f1-dd5a-4e67-9bec-3a2a1e0963ed?syn-25a6b1a6=1",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Russie - Ukraine"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "a5bd655699141fb0",
-    "categorie": "geopolitique",
-    "titre_affiche": "From AI bets to oil shocks: Turbulent 2026 in six charts",
-    "horodatage_utc": "2026-12-28T17:31:11+00:00",
-    "source_nom": "CNBC Finance",
-    "url_source": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Politique monétaire (Fed, BCE)"
-    ],
-    "portee": "influence",
     "nouveaute": false
   }
 ]
