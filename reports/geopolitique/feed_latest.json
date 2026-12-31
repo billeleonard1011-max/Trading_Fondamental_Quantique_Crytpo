@@ -1,18 +1,50 @@
 [
   {
+    "id": "88a13e1495def63a",
+    "categorie": "geopolitique",
+    "titre_affiche": "Oil and Treasury yields jump as Trump weighs new strikes on Iran",
+    "horodatage_utc": "2026-12-31T16:30:17+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Iran - États-Unis, Politique monétaire (Fed, BCE). Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Iran - États-Unis",
+      "Politique monétaire (Fed, BCE)"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
     "id": "6f38f5204b4c34fa",
     "categorie": "geopolitique",
     "titre_affiche": "M 6.0 - 144 km S of Boyolangu, Indonesia",
-    "horodatage_utc": "2026-12-31T08:12:03+00:00",
+    "horodatage_utc": "2026-12-31T13:39:12+00:00",
     "source_nom": "USGS - seismes 4.5 et plus",
     "url_source": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9hv",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par USGS - seismes 4.5 et plus. Elle se rattache à : Matières premières (précieux, cuivre, pétrole). Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Matières premières (précieux, cuivre, pétrole)"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
+  },
+  {
+    "id": "733e23110fa44367",
+    "categorie": "geopolitique",
+    "titre_affiche": "Copper surges after Trump imposes new tariff",
+    "horodatage_utc": "2026-12-31T09:49:40+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b?syn-25a6b1a6=1",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Matières premières (précieux, cuivre, pétrole)",
+      "Commerce international (droits de douane)"
+    ],
+    "portee": "influence",
+    "nouveaute": false
   },
   {
     "id": "6db955f57ed716ed",
@@ -580,22 +612,6 @@
     "nouveaute": true
   },
   {
-    "id": "733e23110fa44367",
-    "categorie": "geopolitique",
-    "titre_affiche": "Copper surges after Trump imposes new tariff",
-    "horodatage_utc": "2026-12-31T06:15:06+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b?syn-25a6b1a6=1",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Matières premières (précieux, cuivre, pétrole)",
-      "Commerce international (droits de douane)"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
     "id": "8b2c175375a502e7",
     "categorie": "geopolitique",
     "titre_affiche": "Oil rises on fears of fresh Iran attack",
@@ -654,7 +670,7 @@
       "Banques, crédit et appétit pour le risque"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "8f26c6c84aa5703e",
@@ -669,7 +685,7 @@
       "Crypto-actifs"
     ],
     "portee": "actif_direct",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "e6efb6e676cc7d7e",
@@ -1795,21 +1811,6 @@
     "horodatage_utc": "2026-12-30T15:15:00+00:00",
     "source_nom": "GDELT/kjzz.org",
     "url_source": "https://www.kjzz.org/politics/2026-12-30/arizona-elected-officials-defend-taiwans-sovereignty-after-trump-says-the-island-is-part-of-china",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Élections et politique intérieure"
-    ],
-    "portee": "contexte",
-    "nouveaute": true
-  },
-  {
-    "id": "38004acde5f0db65",
-    "categorie": "geopolitique",
-    "titre_affiche": "Nikki Haley breaks with Trump over his decision to attack Cuba on Monday",
-    "horodatage_utc": "2026-12-30T15:15:00+00:00",
-    "source_nom": "GDELT/foxnews.com",
-    "url_source": "https://www.foxnews.com/politics/nikki-haley-speaks-out-against-cuba-strike-says-gop-must-focus-what-makes-party-strong",
     "a_une_analyse_interne": false,
     "analyse_interne": null,
     "tickers_ou_themes_lies": [

@@ -1,5 +1,35 @@
 [
   {
+    "id": "c0e6dabc3800de04",
+    "categorie": "crypto",
+    "titre_affiche": "Bittensor developers failed to apply security fix before 229,000 TAO theft, foundation says",
+    "horodatage_utc": "2026-12-31T14:37:52+00:00",
+    "source_nom": "The Block",
+    "url_source": "https://www.theblock.co/news/ecosystems/2026-12-31-bittensor-developers-failed-to-apply-security-fix-before-229000-tao-theft-foundation-says-458084",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par The Block. Elle mentionne : TAO. Le cours de TAO varie de -0.05245 % sur les dernières 24 heures.",
+    "tickers_ou_themes_lies": [
+      "TAO"
+    ],
+    "portee": "actif_direct",
+    "nouveaute": true
+  },
+  {
+    "id": "e7f8192af7683957",
+    "categorie": "crypto",
+    "titre_affiche": "Cambodia detains North Korean man over fraud, money laundering charges linked to $1.2 billion in bitcoin transfers: report",
+    "horodatage_utc": "2026-12-31T09:13:35+00:00",
+    "source_nom": "The Block",
+    "url_source": "https://www.theblock.co/news/regulation/2026-12-31-cambodia-detains-north-korean-man-bitcoin-458079",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par The Block. Elle mentionne : BTC. Le cours de BTC varie de 0.60492 % sur les dernières 24 heures.",
+    "tickers_ou_themes_lies": [
+      "BTC"
+    ],
+    "portee": "actif_direct",
+    "nouveaute": true
+  },
+  {
     "id": "8026afbd0855ed3b",
     "categorie": "crypto",
     "titre_affiche": "Bitcoin Purchase | Company Announcement",
@@ -1772,35 +1802,5 @@
     ],
     "portee": "actif_direct",
     "nouveaute": true
-  },
-  {
-    "id": "de8a17aa85f40d2f",
-    "categorie": "crypto",
-    "titre_affiche": "Strategy says Bitcoin quantum upgrade could take until mid-2027 as dormant coins pose challenge: Mizuho",
-    "horodatage_utc": "2026-12-08T22:16:53+00:00",
-    "source_nom": "The Block",
-    "url_source": "https://www.theblock.co/news/markets/2026-12-08-strategy-bitcoin-quantum-upgrade-migration-2027-mizuho-451618",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "BTC"
-    ],
-    "portee": "actif_direct",
-    "nouveaute": false
-  },
-  {
-    "id": "65340149bd8ad0f9",
-    "categorie": "crypto",
-    "titre_affiche": "Solana on track to ‘smash’ its post-quantum security deadlines, Anza CEO says",
-    "horodatage_utc": "2026-12-08T18:56:21+00:00",
-    "source_nom": "The Block",
-    "url_source": "https://www.theblock.co/news/ecosystems/2026-12-08-solana-track-smash-post-quantum-security-deadlines-anza-ceo-says-451564",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "SOL"
-    ],
-    "portee": "actif_direct",
-    "nouveaute": false
   }
 ]

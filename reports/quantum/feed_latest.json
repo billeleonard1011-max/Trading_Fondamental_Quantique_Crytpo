@@ -1,5 +1,20 @@
 [
   {
+    "id": "1dd77c909568e39e",
+    "categorie": "quantique",
+    "titre_affiche": "IBM Collaborates with California on $5 Million Quantum FAST Challenge Awards Across 28 Campuses",
+    "horodatage_utc": "2026-12-31T11:49:40+00:00",
+    "source_nom": "Quantum Computing Report",
+    "url_source": "https://quantumcomputingreport.com/ibm-collaborates-with-california-on-5-million-quantum-fast-challenge-awards-across-28-campuses/",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Quantum Computing Report. Elle mentionne : IBM. Aucun mouvement de cours notable n'accompagne cette actualité parmi les valeurs suivies.",
+    "tickers_ou_themes_lies": [
+      "IBM"
+    ],
+    "portee": "actif_direct",
+    "nouveaute": true
+  },
+  {
     "id": "2b412885e71ac58a",
     "categorie": "quantique",
     "titre_affiche": "IonQ Inc . ( IONQ ) is Suddenly Surging . Here Why",
@@ -1793,21 +1808,6 @@
     "tickers_ou_themes_lies": [
       "RGTI",
       "Quantinuum"
-    ],
-    "portee": "actif_direct",
-    "nouveaute": true
-  },
-  {
-    "id": "d860bdc57ec858bd",
-    "categorie": "quantique",
-    "titre_affiche": "Quantum Machines Releases End-to-End Latency Telemetry for OPX1000 and NVIDIA CUDA-Q QEC Decoding Over NVQLink",
-    "horodatage_utc": "2026-12-02T05:30:36+00:00",
-    "source_nom": "Quantum Computing Report",
-    "url_source": "https://quantumcomputingreport.com/quantum-machines-releases-end-to-end-latency-telemetry-for-opx1000-and-nvidia-cuda-q-qec-decoding-over-nvqlink/",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Quantum Computing Report. Elle mentionne : Nvidia. Aucun mouvement de cours notable n'accompagne cette actualité parmi les valeurs suivies.",
-    "tickers_ou_themes_lies": [
-      "Nvidia"
     ],
     "portee": "actif_direct",
     "nouveaute": true
