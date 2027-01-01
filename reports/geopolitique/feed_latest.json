@@ -1,15 +1,46 @@
 [
   {
-    "id": "8d66c18875f27f61",
+    "id": "cb24b085f2b21db9",
     "categorie": "geopolitique",
-    "titre_affiche": "Trump says ‘nothing imminent’ on Iran",
-    "horodatage_utc": "2027-01-01T02:55:23+00:00",
+    "titre_affiche": "US auto suppliers seek a future beyond the car industry as Trump tariffs bite",
+    "horodatage_utc": "2027-01-01T11:00:09+00:00",
     "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/5f3fc329-58a8-4fd6-bba2-ca1a603dd800",
+    "url_source": "https://www.ft.com/content/a39a715b-f113-4e21-9c59-83eb1c817cea?syn-25a6b1a6=1",
     "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Iran - États-Unis. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Commerce international (droits de douane). Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
     "tickers_ou_themes_lies": [
-      "Iran - États-Unis"
+      "Commerce international (droits de douane)"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "1ae4d1407b576cf6",
+    "categorie": "geopolitique",
+    "titre_affiche": "Big economies set to withstand AI jobs disruption in 2027, FT poll finds",
+    "horodatage_utc": "2027-01-01T05:00:19+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/be786d1e-2ac9-4f7f-a899-f5fbe545ae13?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Croissance et emploi. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Croissance et emploi"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "928aece8d433f04a",
+    "categorie": "geopolitique",
+    "titre_affiche": "Switzerland’s surplus bankers: unemployment in sector hits record high",
+    "horodatage_utc": "2027-01-01T05:00:09+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/51a1277d-bdf7-4604-a83d-5680abcfea41?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Banques, crédit et appétit pour le risque, Croissance et emploi. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Banques, crédit et appétit pour le risque",
+      "Croissance et emploi"
     ],
     "portee": "influence",
     "nouveaute": true
@@ -18,16 +49,31 @@
     "id": "60fa30b90a89d1d7",
     "categorie": "geopolitique",
     "titre_affiche": "Trump to hit Canadian cars with 35% tariff in escalation of trade war",
-    "horodatage_utc": "2026-12-31T23:41:46+00:00",
+    "horodatage_utc": "2027-01-01T03:19:36+00:00",
     "source_nom": "Financial Times",
     "url_source": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Commerce international (droits de douane). Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Commerce international (droits de douane)"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
+  },
+  {
+    "id": "8d66c18875f27f61",
+    "categorie": "geopolitique",
+    "titre_affiche": "Trump says ‘nothing imminent’ on Iran",
+    "horodatage_utc": "2027-01-01T02:55:23+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/5f3fc329-58a8-4fd6-bba2-ca1a603dd800",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Iran - États-Unis"
+    ],
+    "portee": "influence",
+    "nouveaute": false
   },
   {
     "id": "88a13e1495def63a",
@@ -1774,52 +1820,6 @@
       "Moyen-Orient (région)"
     ],
     "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "d47be1b5d7358f49",
-    "categorie": "geopolitique",
-    "titre_affiche": "Trump Called Putin My Friend Just Weeks Before the Russian Leader Condemned US Military Strikes on Cuba",
-    "horodatage_utc": "2026-12-30T20:00:00+00:00",
-    "source_nom": "GDELT/ibtimes.co.uk",
-    "url_source": "https://www.ibtimes.co.uk/putin-condemns-us-strikes-cuba-trump-friend-1842025",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Russie - Ukraine",
-      "Conflits majeurs"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "e8477c581fa160da",
-    "categorie": "geopolitique",
-    "titre_affiche": "Cuban government seeks to intimidate dissenters after US strike",
-    "horodatage_utc": "2026-12-30T20:00:00+00:00",
-    "source_nom": "GDELT/orlandosentinel.com",
-    "url_source": "https://www.orlandosentinel.com/2026/12/30/cuban-government-intimidate-dissenters/",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Élections et politique intérieure"
-    ],
-    "portee": "contexte",
-    "nouveaute": true
-  },
-  {
-    "id": "ee31f9e05252e22c",
-    "categorie": "geopolitique",
-    "titre_affiche": "Putin już zdecydował . Nie chce Polski przy stole negocjacyjnym",
-    "horodatage_utc": "2026-12-30T20:00:00+00:00",
-    "source_nom": "GDELT/wnp.pl",
-    "url_source": "https://www.wnp.pl/bezpieczenstwo/putin-juz-zdecydowal-nie-chce-polski-przy-stole-negocjacyjnym,1134361.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Élections et politique intérieure"
-    ],
-    "portee": "contexte",
     "nouveaute": true
   }
 ]
