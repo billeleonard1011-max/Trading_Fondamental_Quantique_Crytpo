@@ -1,5 +1,51 @@
 [
   {
+    "id": "8d66c18875f27f61",
+    "categorie": "geopolitique",
+    "titre_affiche": "Trump says ‘nothing imminent’ on Iran",
+    "horodatage_utc": "2027-01-01T02:55:23+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/5f3fc329-58a8-4fd6-bba2-ca1a603dd800",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Iran - États-Unis. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Iran - États-Unis"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "60fa30b90a89d1d7",
+    "categorie": "geopolitique",
+    "titre_affiche": "Trump to hit Canadian cars with 35% tariff in escalation of trade war",
+    "horodatage_utc": "2026-12-31T23:41:46+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Commerce international (droits de douane). Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Commerce international (droits de douane)"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "88a13e1495def63a",
+    "categorie": "geopolitique",
+    "titre_affiche": "Oil and Treasury yields jump as Trump weighs new strikes on Iran",
+    "horodatage_utc": "2026-12-31T23:03:47+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Iran - États-Unis",
+      "Moyen-Orient (région)"
+    ],
+    "portee": "influence",
+    "nouveaute": false
+  },
+  {
     "id": "63970208179169d0",
     "categorie": "geopolitique",
     "titre_affiche": "Trump to hit Canadian cars and parts with 35% tariff",
@@ -138,22 +184,6 @@
     "nouveaute": true
   },
   {
-    "id": "88a13e1495def63a",
-    "categorie": "geopolitique",
-    "titre_affiche": "Oil and Treasury yields jump as Trump weighs new strikes on Iran",
-    "horodatage_utc": "2026-12-31T21:31:54+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Iran - États-Unis",
-      "Moyen-Orient (région)"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
     "id": "9b2915f81ff7da1d",
     "categorie": "geopolitique",
     "titre_affiche": "Putins Jaungada uzrunā draud uzvarēt un nebilst ne vārda par mieru",
@@ -213,7 +243,7 @@
       "Catastrophes naturelles"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "733e23110fa44367",
@@ -440,7 +470,7 @@
       "Semi-conducteurs et IA (contrôles à l'export)"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "a706ac3a3563cfd9",
@@ -666,7 +696,7 @@
       "Actions et technologie"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "6db955f57ed716ed",
@@ -1790,36 +1820,6 @@
       "Élections et politique intérieure"
     ],
     "portee": "contexte",
-    "nouveaute": true
-  },
-  {
-    "id": "290b971573650136",
-    "categorie": "geopolitique",
-    "titre_affiche": "Russia , Ukraine swap more prisoners despite mutual attacks before brief ceasefire begins",
-    "horodatage_utc": "2026-12-30T20:00:00+00:00",
-    "source_nom": "GDELT/adn.com",
-    "url_source": "https://www.adn.com/nation-world/2026/12/30/russia-ukraine-swap-more-prisoners-despite-mutual-attacks-before-brief-ceasefire-begins/",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Russie - Ukraine"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "68e8a3877491f3e2",
-    "categorie": "geopolitique",
-    "titre_affiche": "Wall Street futures subdued as AI jitters persist ; Fed minutes on tap",
-    "horodatage_utc": "2026-12-30T20:00:00+00:00",
-    "source_nom": "GDELT/mvariety.com",
-    "url_source": "https://www.mvariety.com/business/business_news/wall-street-futures-subdued-as-ai-jitters-persist-fed-minutes-on-tap/article_1d724a16-c699-498d-93df-e016d04f27cf.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Politique monétaire (Fed, BCE)"
-    ],
-    "portee": "influence",
     "nouveaute": true
   }
 ]
