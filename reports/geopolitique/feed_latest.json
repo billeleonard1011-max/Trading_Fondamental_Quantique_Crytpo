@@ -1,5 +1,53 @@
 [
   {
+    "id": "8bdf7893d7358ddf",
+    "categorie": "geopolitique",
+    "titre_affiche": "UK withdraws diplomats from Iran as fears rise of new US military strikes",
+    "horodatage_utc": "2027-01-01T18:47:19+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/fa0f9e88-429f-482d-9386-7221529e1506?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Iran - États-Unis, Conflits majeurs. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Iran - États-Unis",
+      "Conflits majeurs"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "22563d6c76850014",
+    "categorie": "geopolitique",
+    "titre_affiche": "US spy chiefs outline Cuban drone programme as Trump pressed to justify strikes",
+    "horodatage_utc": "2027-01-01T18:31:22+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/7473531f-33d5-4d9e-a89d-22665fa9ad0d?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Conflits et sécurité, Élections et politique intérieure. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Conflits et sécurité",
+      "Élections et politique intérieure"
+    ],
+    "portee": "contexte",
+    "nouveaute": true
+  },
+  {
+    "id": "a31cd28694a177b3",
+    "categorie": "geopolitique",
+    "titre_affiche": "Trump, Cuba and a recipe for global conflict",
+    "horodatage_utc": "2027-01-01T14:19:19+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/065c1514-0498-46a5-a3df-0e6c93dc016a?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Conflits et sécurité, Élections et politique intérieure. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Conflits et sécurité",
+      "Élections et politique intérieure"
+    ],
+    "portee": "contexte",
+    "nouveaute": true
+  },
+  {
     "id": "cb24b085f2b21db9",
     "categorie": "geopolitique",
     "titre_affiche": "US auto suppliers seek a future beyond the car industry as Trump tariffs bite",
@@ -21,12 +69,27 @@
     "horodatage_utc": "2027-01-01T05:00:19+00:00",
     "source_nom": "Financial Times",
     "url_source": "https://www.ft.com/content/be786d1e-2ac9-4f7f-a899-f5fbe545ae13?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Croissance et emploi. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Croissance et emploi"
     ],
     "portee": "influence",
+    "nouveaute": false
+  },
+  {
+    "id": "a89f1849615f3f83",
+    "categorie": "geopolitique",
+    "titre_affiche": "Trump rekindles a decades-old dream for Miami’s Cuban exiles",
+    "horodatage_utc": "2027-01-01T05:00:19+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/bb1cc352-1e00-4351-9a54-f9c8a5e05555?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Élections et politique intérieure. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Élections et politique intérieure"
+    ],
+    "portee": "contexte",
     "nouveaute": true
   },
   {
@@ -36,14 +99,14 @@
     "horodatage_utc": "2027-01-01T05:00:09+00:00",
     "source_nom": "Financial Times",
     "url_source": "https://www.ft.com/content/51a1277d-bdf7-4604-a83d-5680abcfea41?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Banques, crédit et appétit pour le risque, Croissance et emploi. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Banques, crédit et appétit pour le risque",
       "Croissance et emploi"
     ],
     "portee": "influence",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "60fa30b90a89d1d7",
@@ -1759,67 +1822,6 @@
       "Sanctions, accords et diplomatie"
     ],
     "portee": "contexte",
-    "nouveaute": true
-  },
-  {
-    "id": "63c4009fc9176ac8",
-    "categorie": "geopolitique",
-    "titre_affiche": "Casa Blanca confirma que Costa Rica firmó declaración que respalda el argumento de Trump para atacar a Cuba",
-    "horodatage_utc": "2026-12-30T20:00:00+00:00",
-    "source_nom": "GDELT/nacion.com",
-    "url_source": "https://www.nacion.com/politica/casa-blanca-confirma-que-costa-rica-firmo/4R34X4LDKRA5DP4FWZRO2PILKM/story/",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Élections et politique intérieure"
-    ],
-    "portee": "contexte",
-    "nouveaute": true
-  },
-  {
-    "id": "5186a00465cb6830",
-    "categorie": "geopolitique",
-    "titre_affiche": "Cuban president vows never to surrender as world leaders condemn Trump airstrikes",
-    "horodatage_utc": "2026-12-30T20:00:00+00:00",
-    "source_nom": "GDELT/aol.co.uk",
-    "url_source": "https://www.aol.co.uk/articles/cuban-president-vows-never-surrender-192249000.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Conflits et sécurité",
-      "Élections et politique intérieure"
-    ],
-    "portee": "contexte",
-    "nouveaute": true
-  },
-  {
-    "id": "97a05cf974852ef8",
-    "categorie": "geopolitique",
-    "titre_affiche": "4 Theorien , warum sich Putin bei Finnland entschuldigt",
-    "horodatage_utc": "2026-12-30T20:00:00+00:00",
-    "source_nom": "GDELT/watson.ch",
-    "url_source": "https://www.watson.ch/international/russland/575574144-4-theorien-warum-sich-putin-bei-finnland-entschuldigt",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Élections et politique intérieure"
-    ],
-    "portee": "contexte",
-    "nouveaute": true
-  },
-  {
-    "id": "220c957c8f7a7bb7",
-    "categorie": "geopolitique",
-    "titre_affiche": "Hezbollah supporters block Beirut roads as protests enter 30th day",
-    "horodatage_utc": "2026-12-30T20:00:00+00:00",
-    "source_nom": "GDELT/presstv.co.uk",
-    "url_source": "https://www.presstv.co.uk/Detail/2026/12/30/784464/hezbollah-supporters-block-beirut-roads-as-protest-rallies-enter-30th-day",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Moyen-Orient (région)"
-    ],
-    "portee": "influence",
     "nouveaute": true
   }
 ]
