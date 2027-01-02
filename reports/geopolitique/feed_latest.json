@@ -1,5 +1,38 @@
 [
   {
+    "id": "69c8a2c5162e760b",
+    "categorie": "geopolitique",
+    "titre_affiche": "US and Israel launch new strikes on Iran as Middle East war reignites",
+    "horodatage_utc": "2027-01-01T23:14:46+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Israël - Gaza, Iran - États-Unis, Moyen-Orient (région). Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Israël - Gaza",
+      "Iran - États-Unis",
+      "Moyen-Orient (région)"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "22563d6c76850014",
+    "categorie": "geopolitique",
+    "titre_affiche": "US spy chiefs outline Cuban drone programme as Trump pressed to justify strikes",
+    "horodatage_utc": "2027-01-01T21:57:45+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/7473531f-33d5-4d9e-a89d-22665fa9ad0d?syn-25a6b1a6=1",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Conflits et sécurité",
+      "Élections et politique intérieure"
+    ],
+    "portee": "contexte",
+    "nouveaute": false
+  },
+  {
     "id": "8bdf7893d7358ddf",
     "categorie": "geopolitique",
     "titre_affiche": "UK withdraws diplomats from Iran as fears rise of new US military strikes",
@@ -16,36 +49,20 @@
     "nouveaute": true
   },
   {
-    "id": "22563d6c76850014",
-    "categorie": "geopolitique",
-    "titre_affiche": "US spy chiefs outline Cuban drone programme as Trump pressed to justify strikes",
-    "horodatage_utc": "2027-01-01T18:31:22+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/7473531f-33d5-4d9e-a89d-22665fa9ad0d?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Conflits et sécurité, Élections et politique intérieure. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Conflits et sécurité",
-      "Élections et politique intérieure"
-    ],
-    "portee": "contexte",
-    "nouveaute": true
-  },
-  {
     "id": "a31cd28694a177b3",
     "categorie": "geopolitique",
     "titre_affiche": "Trump, Cuba and a recipe for global conflict",
     "horodatage_utc": "2027-01-01T14:19:19+00:00",
     "source_nom": "Financial Times",
     "url_source": "https://www.ft.com/content/065c1514-0498-46a5-a3df-0e6c93dc016a?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Conflits et sécurité, Élections et politique intérieure. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
     "tickers_ou_themes_lies": [
       "Conflits et sécurité",
       "Élections et politique intérieure"
     ],
     "portee": "contexte",
-    "nouveaute": true
+    "nouveaute": false
   },
   {
     "id": "cb24b085f2b21db9",
@@ -87,6 +104,22 @@
     "a_une_analyse_interne": true,
     "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Élections et politique intérieure. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
     "tickers_ou_themes_lies": [
+      "Élections et politique intérieure"
+    ],
+    "portee": "contexte",
+    "nouveaute": true
+  },
+  {
+    "id": "e07fdd72cbcc7927",
+    "categorie": "geopolitique",
+    "titre_affiche": "Miami’s Cuban exiles fear another disappointment after Trump air strikes",
+    "horodatage_utc": "2027-01-01T05:00:19+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/bb1cc352-1e00-4351-9a54-f9c8a5e05555?syn-25a6b1a6=1",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Conflits et sécurité, Élections et politique intérieure. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Conflits et sécurité",
       "Élections et politique intérieure"
     ],
     "portee": "contexte",
@@ -1786,36 +1819,6 @@
     "horodatage_utc": "2026-12-30T20:00:00+00:00",
     "source_nom": "GDELT/executivedigest.sapo.pt",
     "url_source": "https://executivedigest.sapo.pt/portugal-lembra-compromisso-com-a-paz-de-guterres-enquanto-secretario-geral-da-onu/",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Sanctions, accords et diplomatie"
-    ],
-    "portee": "contexte",
-    "nouveaute": true
-  },
-  {
-    "id": "d3dd4fa6760ac30d",
-    "categorie": "geopolitique",
-    "titre_affiche": "Russie - Ukraine : 350 prisonniers de chaque camp échangés mercredi",
-    "horodatage_utc": "2026-12-30T20:00:00+00:00",
-    "source_nom": "GDELT/fr.euronews.com",
-    "url_source": "https://fr.euronews.com/2026/12/30/russie-ukraine-700-prisonniers-echanges-de-chaque-cote-avant-la-treve",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Russie - Ukraine"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "f7181edadd44490d",
-    "categorie": "geopolitique",
-    "titre_affiche": "Mayoría del Consejo de Seguridad de la ONU rechaza ataque de Estados Unidos contra Cuba , pero no adopta sanciones",
-    "horodatage_utc": "2026-12-30T20:00:00+00:00",
-    "source_nom": "GDELT/rancherita.com.mx",
-    "url_source": "https://rancherita.com.mx/noticias/detalles/201743/mayoria-del-consejo-de-seguridad-de-la-onu-rechaza-ataque-de-estados-unidos-contra-cuba-pero-no-adopta-sanciones.html",
     "a_une_analyse_interne": false,
     "analyse_interne": null,
     "tickers_ou_themes_lies": [
