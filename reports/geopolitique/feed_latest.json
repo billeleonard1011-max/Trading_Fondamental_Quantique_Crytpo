@@ -1,5 +1,838 @@
 [
   {
+    "id": "49582a82a760e934",
+    "categorie": "geopolitique",
+    "titre_affiche": "Trump warns strikes on Iran not finished amid Burnham appeal for restraint",
+    "horodatage_utc": "2027-01-02T08:00:00+00:00",
+    "source_nom": "GDELT/nwemail.co.uk",
+    "url_source": "https://www.nwemail.co.uk/news/national/26860073.trump-warns-strikes-iran-not-finished-amid-burnhams-appeal-restraint/",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par GDELT/nwemail.co.uk. Elle se rattache à : Iran - États-Unis. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Iran - États-Unis"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "ba2d8c1fe6ab60fb",
+    "categorie": "geopolitique",
+    "titre_affiche": "US and Israel strike Iran in major escalation of war",
+    "horodatage_utc": "2027-01-02T08:00:00+00:00",
+    "source_nom": "GDELT/northerndailyleader.com.au",
+    "url_source": "https://www.northerndailyleader.com.au/story/9416285/us-and-israel-strike-iran-in-major-escalation-of-war/",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par GDELT/northerndailyleader.com.au. Elle se rattache à : Israël - Gaza, Iran - États-Unis. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Israël - Gaza",
+      "Iran - États-Unis"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "0cc39c4b66b57c0d",
+    "categorie": "geopolitique",
+    "titre_affiche": "Acts of aggression constitute a violation of UN Charter : Iran calls US strikes",
+    "horodatage_utc": "2027-01-02T08:00:00+00:00",
+    "source_nom": "GDELT/arabherald.com",
+    "url_source": "http://www.arabherald.com/news/279538650/acts-of-aggression-constitute-a-violation-of-un-charter-iran-calls-us-strikes-crime-against-humanity",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par GDELT/arabherald.com. Elle se rattache à : Iran - États-Unis. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Iran - États-Unis"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "09131f0930bbc740",
+    "categorie": "geopolitique",
+    "titre_affiche": "TIMELINE : Key moments in the Iran war as US and Israel resume strikes",
+    "horodatage_utc": "2027-01-02T08:00:00+00:00",
+    "source_nom": "GDELT/upnorthlive.com",
+    "url_source": "https://upnorthlive.com/news/nation-world/timeline-key-moments-iran-war-first-strikes-collapsed-deal-operation-epic-fury-strait-of-hormuz-ayotollah-khamenei-memorandum-of-understanding-israel-middle-east-economy-fighting",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par GDELT/upnorthlive.com. Elle se rattache à : Israël - Gaza, Iran - États-Unis. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Israël - Gaza",
+      "Iran - États-Unis"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "cd84a875f160a07a",
+    "categorie": "geopolitique",
+    "titre_affiche": "World News : US , Israel strike Iran in major escalation of 10 - month - old war",
+    "horodatage_utc": "2027-01-02T08:00:00+00:00",
+    "source_nom": "GDELT/gdnonline.com",
+    "url_source": "https://www.gdnonline.com:443/Details/1417483",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par GDELT/gdnonline.com. Elle se rattache à : Israël - Gaza, Iran - États-Unis. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Israël - Gaza",
+      "Iran - États-Unis"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "24ece02a6b7a756b",
+    "categorie": "geopolitique",
+    "titre_affiche": "Trump has withering putdown for Iran supreme leader",
+    "horodatage_utc": "2027-01-02T08:00:00+00:00",
+    "source_nom": "GDELT/dailymail.com",
+    "url_source": "https://www.dailymail.com/news/article-16406665/Trump-withering-putdown-Irans-supreme-leader-targeting-tyrant-cowered-bunker.html",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par GDELT/dailymail.com. Elle se rattache à : Iran - États-Unis. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Iran - États-Unis"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "855f013088e34a5a",
+    "categorie": "geopolitique",
+    "titre_affiche": "US and Israel resume strikes on Iran as tensions escalate – Ghanamma . com",
+    "horodatage_utc": "2027-01-02T08:00:00+00:00",
+    "source_nom": "GDELT/ghanamma.com",
+    "url_source": "https://www.ghanamma.com/2027/01/02/us-and-israel-resume-strikes-on-iran-as-tensions-escalate-12/",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par GDELT/ghanamma.com. Elle se rattache à : Israël - Gaza, Iran - États-Unis. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Israël - Gaza",
+      "Iran - États-Unis"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "ed61b77e750a3729",
+    "categorie": "geopolitique",
+    "titre_affiche": "US and Israel relaunch campaign against Iran and target key leaders , as unpopular war escalates anew",
+    "horodatage_utc": "2027-01-02T08:00:00+00:00",
+    "source_nom": "GDELT/idahopress.com",
+    "url_source": "http://www.idahopress.com/news/world/us-and-israel-relaunch-campaign-against-iran-and-target-key-leaders-as-unpopular-war-escalates/article_b73a0007-1396-56f4-8cc4-34a7b2f8736d.html",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par GDELT/idahopress.com. Elle se rattache à : Israël - Gaza, Iran - États-Unis. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
+    "tickers_ou_themes_lies": [
+      "Israël - Gaza",
+      "Iran - États-Unis"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "8ace2b2e60b2085c",
+    "categorie": "geopolitique",
+    "titre_affiche": "US and Israel launch joint campaign against Iran as unpopular war intensifies again",
+    "horodatage_utc": "2027-01-02T08:00:00+00:00",
+    "source_nom": "GDELT/idahopress.com",
+    "url_source": "http://www.idahopress.com/news/world/us-and-israel-launch-joint-campaign-against-iran-as-unpopular-war-intensifies-again/article_8c1a9cf1-1da5-5c8c-9008-c793e228ec8b.html",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Israël - Gaza",
+      "Iran - États-Unis"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "63cc0f60dbc4e502",
+    "categorie": "geopolitique",
+    "titre_affiche": "US , Israel launch airstrikes against Iran as Trump reignites conflict – Ghanamma . com",
+    "horodatage_utc": "2027-01-02T08:00:00+00:00",
+    "source_nom": "GDELT/ghanamma.com",
+    "url_source": "https://www.ghanamma.com/2027/01/02/us-israel-launch-airstrikes-against-iran-as-trump-reignites-conflict-5/",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Israël - Gaza",
+      "Iran - États-Unis"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "71869eda61442bc2",
+    "categorie": "geopolitique",
+    "titre_affiche": "US and Israel launch wave of new strikes on Iran , reigniting Middle East war",
+    "horodatage_utc": "2027-01-02T08:00:00+00:00",
+    "source_nom": "GDELT/thejournal.ie",
+    "url_source": "https://www.thejournal.ie:443/us-israel-launch-wave-of-new-strikes-on-iran-7272587-Jan2027/",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Israël - Gaza",
+      "Iran - États-Unis",
+      "Moyen-Orient (région)"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "35cdd16f5e6bd0bc",
+    "categorie": "geopolitique",
+    "titre_affiche": "S . Korea ready to mobilise all resources amid fresh US - Israeli strikes on Iran",
+    "horodatage_utc": "2027-01-02T08:00:00+00:00",
+    "source_nom": "GDELT/mangalorean.com",
+    "url_source": "https://www.mangalorean.com/s-korea-ready-to-mobilise-all-resources-amid-fresh-us-israeli-strikes-on-iran/",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Israël - Gaza",
+      "Iran - États-Unis"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "9c2142ee97f61f62",
+    "categorie": "geopolitique",
+    "titre_affiche": "British Airways cancels Heathrow flights to Middle East including Dubai as Trump launches strikes on Iran",
+    "horodatage_utc": "2027-01-02T08:00:00+00:00",
+    "source_nom": "GDELT/aol.co.uk",
+    "url_source": "https://www.aol.co.uk/articles/british-airways-cancels-heathrow-flights-070919000.html",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Iran - États-Unis",
+      "Moyen-Orient (région)"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "c3922597ab02ddc8",
+    "categorie": "geopolitique",
+    "titre_affiche": "The U . S . and Israel have launched new strikes against Iran – Ghanamma . com",
+    "horodatage_utc": "2027-01-02T08:00:00+00:00",
+    "source_nom": "GDELT/ghanamma.com",
+    "url_source": "https://www.ghanamma.com/2027/01/02/the-u-s-and-israel-have-launched-new-strikes-against-iran-15/",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Israël - Gaza",
+      "Iran - États-Unis"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "a7a404ae258e328a",
+    "categorie": "geopolitique",
+    "titre_affiche": "Democrats Vow Every Constitutional Tool to Stop Trump on New Iran Strikes",
+    "horodatage_utc": "2027-01-02T08:00:00+00:00",
+    "source_nom": "GDELT/newsweek.com",
+    "url_source": "https://www.newsweek.com/democrats-vow-every-constitutional-tool-to-stop-trump-on-new-iran-strikes-12912258",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Iran - États-Unis"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "f6a50bb5d4363701",
+    "categorie": "geopolitique",
+    "titre_affiche": "Saudi Arabia condemns ⁠irresponsible Iran strikes",
+    "horodatage_utc": "2027-01-02T08:00:00+00:00",
+    "source_nom": "GDELT/illawarramercury.com.au",
+    "url_source": "https://www.illawarramercury.com.au/story/9416348/saudi-arabia-condemns-irresponsible-iran-strikes/",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Iran - États-Unis"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "2bcda286451852b1",
+    "categorie": "geopolitique",
+    "titre_affiche": "Iran - Angriffe : Demokraten wollen Trumps Krieg im Kongress stoppen",
+    "horodatage_utc": "2027-01-02T08:00:00+00:00",
+    "source_nom": "GDELT/merkur.de",
+    "url_source": "https://www.merkur.de/politik/demokraten-wollen-trump-bei-neuen-iran-angriffen-mit-jedem-verfassungsmaessigen-mittel-stoppen-zr-94661648.html",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Iran - États-Unis"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "eb0e8b159cb48fa6",
+    "categorie": "geopolitique",
+    "titre_affiche": "Oil prices set to surge as Trump resumes Iran strikes , global emergency reserves run low",
+    "horodatage_utc": "2027-01-02T08:00:00+00:00",
+    "source_nom": "GDELT/moneycontrol.com",
+    "url_source": "https://www.moneycontrol.com/news/business/oil-prices-set-to-surge-as-trump-resumes-iran-strikes-global-emergency-reserves-run-low-14115283.html",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Iran - États-Unis"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "8f87206eef508559",
+    "categorie": "geopolitique",
+    "titre_affiche": "Act of aggression : Iran envoy to India says Tehran will make US miserable with response to strikes",
+    "horodatage_utc": "2027-01-02T08:00:00+00:00",
+    "source_nom": "GDELT/arabherald.com",
+    "url_source": "http://www.arabherald.com/news/279538568/act-of-aggression-iran-envoy-to-india-says-tehran-will-make-us-miserable-with-response-to-strikes",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Iran - États-Unis"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "52ca0fbbd1b995b2",
+    "categorie": "geopolitique",
+    "titre_affiche": "US , Israel launch fresh airstrikes against Iran in major escalation of prolonged conflict",
+    "horodatage_utc": "2027-01-02T08:00:00+00:00",
+    "source_nom": "GDELT/news24.com",
+    "url_source": "https://www.news24.com/world/us-israel-launch-fresh-airstrikes-against-iran-in-major-escalation-of-prolonged-conflict-20270102/",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Israël - Gaza",
+      "Iran - États-Unis"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "1eb59f737565056a",
+    "categorie": "geopolitique",
+    "titre_affiche": "What to know about the mother of all bomb used against Iran",
+    "horodatage_utc": "2027-01-02T08:00:00+00:00",
+    "source_nom": "GDELT/wokv.com",
+    "url_source": "https://www.wokv.com/news/politics/look-mother-all/XV73N6P2EU327NGIZ6ZWEKQK6U/",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Iran - États-Unis"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "c2e1bb74ae422fe4",
+    "categorie": "geopolitique",
+    "titre_affiche": "US drops mother of all bomb on Iran for first time",
+    "horodatage_utc": "2027-01-02T08:00:00+00:00",
+    "source_nom": "GDELT/northerndailyleader.com.au",
+    "url_source": "https://www.northerndailyleader.com.au/story/9416332/us-drops-mother-of-all-bombs-on-iran-for-first-time/",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Iran - États-Unis"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "016ab91c7353122c",
+    "categorie": "geopolitique",
+    "titre_affiche": "US , Israel Relaunch Campaign Against Iran And Target Key Leaders , As Unpopular War Escalates Anew",
+    "horodatage_utc": "2027-01-02T08:00:00+00:00",
+    "source_nom": "GDELT/dailyexcelsior.com",
+    "url_source": "https://www.dailyexcelsior.com/us-israel-relaunch-campaign-against-iran-and-target-key-leaders-as-unpopular-war-escalates-anew/",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Israël - Gaza",
+      "Iran - États-Unis"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "34e03ccf85738052",
+    "categorie": "geopolitique",
+    "titre_affiche": "Here where things stand as US and Israel attack Iran and Tehran responds",
+    "horodatage_utc": "2027-01-02T08:00:00+00:00",
+    "source_nom": "GDELT/idahopress.com",
+    "url_source": "http://www.idahopress.com/ap_news/us/heres-where-things-stand-as-us-and-israel-attack-iran-and-tehran-responds/article_2116ddb7-b6b7-52e0-adb5-6ffc9e5de214.html",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Israël - Gaza",
+      "Iran - États-Unis"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "35dfbdbaf4b7be3c",
+    "categorie": "geopolitique",
+    "titre_affiche": "Iran responds with missiles as US and Israel launch fresh strikes – Ghanamma . com",
+    "horodatage_utc": "2027-01-02T08:00:00+00:00",
+    "source_nom": "GDELT/ghanamma.com",
+    "url_source": "https://www.ghanamma.com/2027/01/02/iran-responds-with-missiles-as-us-and-israel-launch-fresh-strikes-15/",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Israël - Gaza",
+      "Iran - États-Unis"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "2c15f4819ce4db7e",
+    "categorie": "geopolitique",
+    "titre_affiche": "İrana saldırı başladı , İsrailde sirenler çalıyor : Trump , Uzun bekleyiş bitti , ekonominizi yok ederiz dedi",
+    "horodatage_utc": "2027-01-02T08:00:00+00:00",
+    "source_nom": "GDELT/ogunhaber.com",
+    "url_source": "https://ogunhaber.com/dunya/irana-saldiri-basladi-israilde-sirenler-caliyor-trump-uzun-bekleyis-bitti-ekonominizi-yok-ederiz-dedi-3005044h.html",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Iran - États-Unis"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "d8f6541fa8eaad05",
+    "categorie": "geopolitique",
+    "titre_affiche": "US and Israel launch joint campaign against Iran as unpopular war intensifies anew",
+    "horodatage_utc": "2027-01-02T08:00:00+00:00",
+    "source_nom": "GDELT/texarkanagazette.com",
+    "url_source": "https://www.texarkanagazette.com/news/2027/jan/01/us-and-israel-launch-joint-campaign-against-iran/",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Israël - Gaza",
+      "Iran - États-Unis"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "ed11f61cf7505f4e",
+    "categorie": "geopolitique",
+    "titre_affiche": "US dropped mother of all bomb on Iran for first time , says official",
+    "horodatage_utc": "2027-01-02T08:00:00+00:00",
+    "source_nom": "GDELT/dailymail.com",
+    "url_source": "https://www.dailymail.com/news/article-16406681/US-dropped-mother-bombs-Iran-time.html",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Iran - États-Unis"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "48c5489752c6273f",
+    "categorie": "geopolitique",
+    "titre_affiche": "As US strikes Iran , White House claims Tehran assassination plot against Trump , senior officials",
+    "horodatage_utc": "2027-01-02T08:00:00+00:00",
+    "source_nom": "GDELT/arabherald.com",
+    "url_source": "http://www.arabherald.com/news/279538326/as-us-strikes-iran-white-house-claims-tehran-assassination-plot-against-trump-senior-officials",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Iran - États-Unis"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "6ac00553a958767c",
+    "categorie": "geopolitique",
+    "titre_affiche": "U . S . and Israel launch fresh strikes against Iran – NBC 7 San Diego",
+    "horodatage_utc": "2027-01-02T08:00:00+00:00",
+    "source_nom": "GDELT/nbcsandiego.com",
+    "url_source": "https://www.nbcsandiego.com/news/national-international/us-israel-joint-strikes-iran/4120525/",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Israël - Gaza",
+      "Iran - États-Unis"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "bfecdddacec2a485",
+    "categorie": "geopolitique",
+    "titre_affiche": "Trump : Iranian Leaders May Have Died In U . S . Strike",
+    "horodatage_utc": "2027-01-02T08:00:00+00:00",
+    "source_nom": "GDELT/600kcol.iheart.com",
+    "url_source": "https://600kcol.iheart.com/content/2027-01-02-trump-iranian-leaders-may-have-died-in-us-strike/",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Iran - États-Unis"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "d1d2333459b37126",
+    "categorie": "geopolitique",
+    "titre_affiche": "ABD İran ı vurdu ! Çok sayıda kentte patlama sesleri – Netinternet Haber",
+    "horodatage_utc": "2027-01-02T08:00:00+00:00",
+    "source_nom": "GDELT/netinternethaber.com",
+    "url_source": "https://netinternethaber.com/abd-irani-vurdu-cok-sayida-kentte-patlama-sesleri/",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Iran - États-Unis"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "1b1eda01c340092e",
+    "categorie": "geopolitique",
+    "titre_affiche": "Global Tensions Escalate : Is World War III Imminent ?",
+    "horodatage_utc": "2027-01-02T08:00:00+00:00",
+    "source_nom": "GDELT/almontasaf.net",
+    "url_source": "https://www.almontasaf.net/news156583.html",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Conflits et sécurité"
+    ],
+    "portee": "contexte",
+    "nouveaute": true
+  },
+  {
+    "id": "6a97c8ebde55b41b",
+    "categorie": "geopolitique",
+    "titre_affiche": "Cơ sở hạt nhân Fordow bị tấn công , Iran yêu cầu Hội đồng Bảo an Liên hợp quốc họp khẩn",
+    "horodatage_utc": "2027-01-02T08:00:00+00:00",
+    "source_nom": "GDELT/baomoi.com",
+    "url_source": "https://baomoi.com/co-so-hat-nhan-fordow-bi-tan-cong-iran-yeu-cau-hoi-dong-bao-an-lien-hop-quoc-hop-khan-c56905636.epi",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Iran - États-Unis"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "9da25b5b17c30334",
+    "categorie": "geopolitique",
+    "titre_affiche": "US and Israel relaunch campaign against Iran and target key leaders",
+    "horodatage_utc": "2027-01-02T08:00:00+00:00",
+    "source_nom": "GDELT/wokv.com",
+    "url_source": "https://www.wokv.com/news/politics/us-israel-relaunch/WWKT2X3ABY2DBAFNQRGRP3SG7U/",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Israël - Gaza",
+      "Iran - États-Unis"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "6a5c3656cb56cc95",
+    "categorie": "geopolitique",
+    "titre_affiche": "What Happened to Ukraine Space Industry After the Soviet Union ?",
+    "horodatage_utc": "2027-01-02T08:00:00+00:00",
+    "source_nom": "GDELT/kyivpost.com",
+    "url_source": "https://www.kyivpost.com/post/92568",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Russie - Ukraine"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "62d20f3c54898248",
+    "categorie": "geopolitique",
+    "titre_affiche": "James Green : Trump atacou Cuba para desviar o foco do caso Epstein",
+    "horodatage_utc": "2027-01-02T08:00:00+00:00",
+    "source_nom": "GDELT/brasil247.com",
+    "url_source": "https://www.brasil247.com/entrevistas/james-green-trump-atacou-cuba-para-desviar-o-foco-do-caso-epstein/",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Élections et politique intérieure"
+    ],
+    "portee": "contexte",
+    "nouveaute": true
+  },
+  {
+    "id": "93af246d039ce0d7",
+    "categorie": "geopolitique",
+    "titre_affiche": "US chip curbs on China set to become law , risking renewed trade tensions",
+    "horodatage_utc": "2027-01-02T08:00:00+00:00",
+    "source_nom": "GDELT/hot96.com",
+    "url_source": "https://hot96.com/2027/01/01/us-chip-curbs-on-china-set-to-become-law-risking-renewed-trade-tensions/",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Semi-conducteurs et IA (contrôles à l'export)"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "98281eb7826eee70",
+    "categorie": "geopolitique",
+    "titre_affiche": "US Restricts China Access to AI Chips Following NVIDIA Scandal",
+    "horodatage_utc": "2027-01-02T07:45:00+00:00",
+    "source_nom": "GDELT/deccanchronicle.com",
+    "url_source": "https://www.deccanchronicle.com/world/us-restricts-chinas-access-to-ai-chips-following-nvidia-scandal-2019359",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Semi-conducteurs et IA (contrôles à l'export)"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "9215b058b74afdde",
+    "categorie": "geopolitique",
+    "titre_affiche": "US tightens curbs on China access to AI chips following Nvidia scandal",
+    "horodatage_utc": "2027-01-02T07:30:00+00:00",
+    "source_nom": "GDELT/freemalaysiatoday.com",
+    "url_source": "https://www.freemalaysiatoday.com/category/business/2027/01/02/trump-allows-law-tightening-curbs-on-china-s-access-to-ai-chips-after-nvidia-scandal",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Semi-conducteurs et IA (contrôles à l'export)"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "b7460dd4172c1484",
+    "categorie": "geopolitique",
+    "titre_affiche": "U . S . restricts China access to AI chips following Nvidia scandal",
+    "horodatage_utc": "2027-01-02T07:15:00+00:00",
+    "source_nom": "GDELT/thehindu.com",
+    "url_source": "https://www.thehindu.com/news/international/us-restricts-chinas-access-to-ai-chips-following-nvidia-scandal/article71882798.ece",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Semi-conducteurs et IA (contrôles à l'export)"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "c380adfe8f069e83",
+    "categorie": "geopolitique",
+    "titre_affiche": "Trade deficit widens 18 % to $22 . 8b",
+    "horodatage_utc": "2027-01-02T07:15:00+00:00",
+    "source_nom": "GDELT/tribune.com.pk",
+    "url_source": "https://tribune.com.pk/story/2648507/trade-deficit-widens-18-to-228b",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Commerce international (droits de douane)"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "25f3d895f62877e0",
+    "categorie": "geopolitique",
+    "titre_affiche": "Donald Trump says he will not sign US export controls bill on chips that will ban China access to US chip ; what will happen if he does not veto the bill by January 8",
+    "horodatage_utc": "2027-01-02T07:00:00+00:00",
+    "source_nom": "GDELT/timesofindia.indiatimes.com",
+    "url_source": "https://timesofindia.indiatimes.com/technology/tech-news/donald-trump-says-he-will-not-sign-us-export-controls-bill-on-chips-that-will-ban-chinas-access-to-us-chip-what-will-happen-if-he-does-not-veto-the-bill-by-january-8/articleshow/137239332.cms",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Semi-conducteurs et IA (contrôles à l'export)",
+      "Sanctions"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "8a0a1292b85a3c4b",
+    "categorie": "geopolitique",
+    "titre_affiche": "Manufacturing sector in fast - growth mode still , but challenges loom : TIER",
+    "horodatage_utc": "2027-01-02T06:30:00+00:00",
+    "source_nom": "GDELT/focustaiwan.tw",
+    "url_source": "https://focustaiwan.tw/business/202701020005",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Croissance et emploi"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "90639625e91c2427",
+    "categorie": "geopolitique",
+    "titre_affiche": "Trump gambles against battle-hardened Iran",
+    "horodatage_utc": "2027-01-02T06:19:12+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/01183fa8-c6a2-4106-98cb-d3b879bd9219?syn-25a6b1a6=1",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Iran - États-Unis"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "5a1623d523ef97a5",
+    "categorie": "geopolitique",
+    "titre_affiche": "Top bank resets gold price target for 2027",
+    "horodatage_utc": "2027-01-02T05:15:00+00:00",
+    "source_nom": "GDELT/aol.com",
+    "url_source": "https://www.aol.com/articles/top-bank-resets-gold-price-003300000.html",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Or et métaux précieux",
+      "Banques, crédit et appétit pour le risque"
+    ],
+    "portee": "actif_direct",
+    "nouveaute": true
+  },
+  {
+    "id": "d7fd3ebdc4566d48",
+    "categorie": "geopolitique",
+    "titre_affiche": "Trump’s $12bn critical minerals scheme struggles to land import deals",
+    "horodatage_utc": "2027-01-02T05:00:21+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/bffc22de-4530-4c97-9213-6dac391d81a5?syn-25a6b1a6=1",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Élections et politique intérieure"
+    ],
+    "portee": "contexte",
+    "nouveaute": true
+  },
+  {
+    "id": "f1b72630a4f45ed4",
+    "categorie": "geopolitique",
+    "titre_affiche": "Trump pins legacy on revival of Iran war",
+    "horodatage_utc": "2027-01-02T04:08:13+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/b7d2e8a5-a02a-42ac-a1dd-1584455cd311?syn-25a6b1a6=1",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Iran - États-Unis"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "ebbb45f816b2c1e4",
+    "categorie": "geopolitique",
+    "titre_affiche": "Congress vs Trump: the battle begins",
+    "horodatage_utc": "2027-01-02T03:53:24+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/6bc16f2a-7ec0-4594-aae4-815ec422362e?syn-25a6b1a6=1",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Iran - États-Unis"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "9bdbd7cc1b936c3c",
+    "categorie": "geopolitique",
+    "titre_affiche": "US , Israel launch new airstrikes against Iran after months - long lull in fighting - Middle East and Africa",
+    "horodatage_utc": "2027-01-02T03:00:00+00:00",
+    "source_nom": "GDELT/thejakartapost.com",
+    "url_source": "http://www.thejakartapost.com/world/2027/01/02/us-israel-launch-new-airstrikes-against-iran-after-months-long-lull-in-fighting",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Israël - Gaza",
+      "Iran - États-Unis",
+      "Moyen-Orient (région)"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "f231771a1426d501",
+    "categorie": "geopolitique",
+    "titre_affiche": "International Business : Trump chip restrictions threaten fresh China tensions",
+    "horodatage_utc": "2027-01-02T02:45:00+00:00",
+    "source_nom": "GDELT/gdnonline.com",
+    "url_source": "https://www.gdnonline.com:443/Details/1417429",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Semi-conducteurs et IA (contrôles à l'export)"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "9cb2c973f4a09715",
+    "categorie": "geopolitique",
+    "titre_affiche": "RBI $167 billion forex mobilisation : How NRIs contributed nearly $80 of every $100 raised",
+    "horodatage_utc": "2027-01-02T01:45:00+00:00",
+    "source_nom": "GDELT/businesstoday.in",
+    "url_source": "https://www.businesstoday.in/nri/invest/story/rbis-167-billion-forex-mobilisation-how-nris-contributed-nearly-80-of-every-100-raised-576789-2027-01-02",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Conflits et sécurité"
+    ],
+    "portee": "contexte",
+    "nouveaute": true
+  },
+  {
+    "id": "dd7d12037a73fe76",
+    "categorie": "geopolitique",
+    "titre_affiche": "Prediction : Nvidia Will Cut Forward Guidance Within the First Few Months of 2027",
+    "horodatage_utc": "2027-01-02T00:00:00+00:00",
+    "source_nom": "GDELT/aol.com",
+    "url_source": "https://www.aol.com/articles/prediction-nvidia-cut-forward-guidance-225302000.html",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Actions et technologie"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "5f1914216ce1404f",
+    "categorie": "geopolitique",
+    "titre_affiche": "From the Assassination of Rafik Hariri to the Fall of the Assad Regime : Twenty Years of Reshaping the Middle East",
+    "horodatage_utc": "2027-01-01T23:45:00+00:00",
+    "source_nom": "GDELT/iraqsun.com",
+    "url_source": "http://www.iraqsun.com/news/279537922/from-the-assassination-of-rafik-hariri-to-the-fall-of-the-assad-regime-twenty-years-of-reshaping-the-middle-east",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Moyen-Orient (région)"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
     "id": "69c8a2c5162e760b",
     "categorie": "geopolitique",
     "titre_affiche": "US and Israel launch new strikes on Iran as Middle East war reignites",
@@ -12,6 +845,84 @@
       "Israël - Gaza",
       "Iran - États-Unis",
       "Moyen-Orient (région)"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "35e2b5b57611e50d",
+    "categorie": "geopolitique",
+    "titre_affiche": "US and Israel launch strikes on Iran as Middle East war reignites",
+    "horodatage_utc": "2027-01-01T23:14:46+00:00",
+    "source_nom": "Financial Times",
+    "url_source": "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Israël - Gaza",
+      "Iran - États-Unis",
+      "Moyen-Orient (région)"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "5e8586de4ba123a8",
+    "categorie": "geopolitique",
+    "titre_affiche": "From Today , EU Bans Imports of Russian LNG - Novinite . com",
+    "horodatage_utc": "2027-01-01T23:00:00+00:00",
+    "source_nom": "GDELT/novinite.com",
+    "url_source": "https://www.novinite.com/view_news.php?id=242277",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Russie - Ukraine"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "74e73c8bdbaeb814",
+    "categorie": "geopolitique",
+    "titre_affiche": "Democrats to combat tariffs in Congress , but have limited sway over Trump auto rate hikes",
+    "horodatage_utc": "2027-01-01T22:45:00+00:00",
+    "source_nom": "GDELT/cbc.ca",
+    "url_source": "https://www.cbc.ca/news/world/democrats-combat-tariffs-congress-9.7479037",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Politique monétaire (Fed, BCE)",
+      "Commerce international (droits de douane)"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "10b7c3a93e1a4805",
+    "categorie": "geopolitique",
+    "titre_affiche": "After Cuba attack , stock market Santa rally skips town",
+    "horodatage_utc": "2027-01-01T22:15:00+00:00",
+    "source_nom": "GDELT/berkshireeagle.com",
+    "url_source": "https://www.berkshireeagle.com/businesscolumnist/after-attack-on-cuba-the-santa-rally-skips-town/5711631",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Actions et technologie"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "9b16a30068dfe0f0",
+    "categorie": "geopolitique",
+    "titre_affiche": "Huawei looks to swerve ASML tool restrictions with its own patented EUV technology",
+    "horodatage_utc": "2027-01-01T22:15:00+00:00",
+    "source_nom": "GDELT/techradar.com",
+    "url_source": "https://www.techradar.com/pro/huawei-looks-to-swerve-asml-tool-restrictions-with-its-own-patented-euv-technology",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Semi-conducteurs et IA (contrôles à l'export)"
     ],
     "portee": "influence",
     "nouveaute": true
@@ -33,6 +944,144 @@
     "nouveaute": false
   },
   {
+    "id": "c5fcf0b9904dab23",
+    "categorie": "geopolitique",
+    "titre_affiche": "How to Invest in Rare Earths in 2027 : 3 Stocks to Know",
+    "horodatage_utc": "2027-01-01T21:00:00+00:00",
+    "source_nom": "GDELT/fool.com",
+    "url_source": "https://www.fool.com/investing/2027/01/01/how-to-invest-in-rare-earths-in-2027-3-stocks-to-know/?source=iedfolrf0000001",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Matières premières (précieux, cuivre, pétrole)"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "480564d5f297da5e",
+    "categorie": "geopolitique",
+    "titre_affiche": "Gold Had a Terrible 2026 . Can It Rebound in the New Year ?",
+    "horodatage_utc": "2027-01-01T21:00:00+00:00",
+    "source_nom": "GDELT/fool.com",
+    "url_source": "https://www.fool.com/investing/2027/01/01/gold-had-a-terrible-2026-can-it-rebound-in-the-new-year/?source=iedfolrf0000001",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Or et métaux précieux"
+    ],
+    "portee": "actif_direct",
+    "nouveaute": true
+  },
+  {
+    "id": "76a427eda279cbb5",
+    "categorie": "geopolitique",
+    "titre_affiche": "Clinton warnt vor Trump - Krieg – „ In den nächsten zwei bis vier Wochen",
+    "horodatage_utc": "2027-01-01T20:15:00+00:00",
+    "source_nom": "GDELT/derwesten.de",
+    "url_source": "https://www.derwesten.de/politik/clinton-warnt-trump-kuba-militaer-zwei-bis-vier-wochen-hillary-id302223229.html",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Élections et politique intérieure"
+    ],
+    "portee": "contexte",
+    "nouveaute": true
+  },
+  {
+    "id": "a1fbfa215183e103",
+    "categorie": "geopolitique",
+    "titre_affiche": "CBI chief dismisses Bessent Iran liquidity claims as manufacturing a win for Trump",
+    "horodatage_utc": "2027-01-01T19:30:00+00:00",
+    "source_nom": "GDELT/presstv.co.uk",
+    "url_source": "https://www.presstv.co.uk/Detail/2027/01/01/784601/cbi-chief-dismisses-bessents-remarks-on-irans-liquidity-growth-as-manufacturing-win-for-trump",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Iran - États-Unis",
+      "Politique monétaire (Fed, BCE)"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "666ab83d7cb855f9",
+    "categorie": "geopolitique",
+    "titre_affiche": "Up The Escalation Ladder : Beijing Vows Retaliation After Trump Bans Chinese Cars From US",
+    "horodatage_utc": "2027-01-01T19:15:00+00:00",
+    "source_nom": "GDELT/zerohedge.com",
+    "url_source": "https://www.zerohedge.com/geopolitical/escalation-ladder-beijing-vows-retaliation-after-trump-bans-chinese-cars-us",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Conflits et sécurité",
+      "Élections et politique intérieure"
+    ],
+    "portee": "contexte",
+    "nouveaute": true
+  },
+  {
+    "id": "e3c85c80d9767490",
+    "categorie": "geopolitique",
+    "titre_affiche": "Tom Stevenson | What does Trump want from Cuba ?",
+    "horodatage_utc": "2027-01-01T19:15:00+00:00",
+    "source_nom": "GDELT/lrb.co.uk",
+    "url_source": "https://www.lrb.co.uk/blog/2027/january/what-does-trump-want-from-cuba",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Élections et politique intérieure"
+    ],
+    "portee": "contexte",
+    "nouveaute": true
+  },
+  {
+    "id": "fbfa6a067e3818d3",
+    "categorie": "geopolitique",
+    "titre_affiche": "Britain evacuates staff from Iran after Donald Trump teases fresh round of US strikes",
+    "horodatage_utc": "2027-01-01T19:15:00+00:00",
+    "source_nom": "GDELT/dailymail.com",
+    "url_source": "https://www.dailymail.com/news/article-16406055/Britain-evacuates-staff-Iran-Donald-Trump-teases-US-strikes.html",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Iran - États-Unis"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "a71376ab50c624a4",
+    "categorie": "geopolitique",
+    "titre_affiche": "US Cuba attack : Gina Rinehart and Trump show why we should bet on war , not AI , in 2027",
+    "horodatage_utc": "2027-01-01T19:15:00+00:00",
+    "source_nom": "GDELT/brisbanetimes.com.au",
+    "url_source": "https://www.brisbanetimes.com.au/business/companies/gina-rinehart-and-trump-show-why-we-should-bet-on-war-not-ai-in-2027-20270102-p61p6i.html",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Conflits et sécurité",
+      "Élections et politique intérieure"
+    ],
+    "portee": "contexte",
+    "nouveaute": true
+  },
+  {
+    "id": "348ff8285fd3f57f",
+    "categorie": "geopolitique",
+    "titre_affiche": "HOW MALAWI CAN COME OUT OF PERENNIAL FOREIGN CURRENCY SHORTAGES",
+    "horodatage_utc": "2027-01-01T19:00:00+00:00",
+    "source_nom": "GDELT/maravipost.com",
+    "url_source": "https://www.maravipost.com/how-malawi-can-come-out-of-perennial-foreign-currency-shortages/",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Dollar et devises"
+    ],
+    "portee": "influence",
+    "nouveaute": true
+  },
+  {
     "id": "8bdf7893d7358ddf",
     "categorie": "geopolitique",
     "titre_affiche": "UK withdraws diplomats from Iran as fears rise of new US military strikes",
@@ -46,6 +1095,36 @@
       "Conflits majeurs"
     ],
     "portee": "influence",
+    "nouveaute": true
+  },
+  {
+    "id": "f3fdb61ff256e89c",
+    "categorie": "geopolitique",
+    "titre_affiche": "Beijing vows countermeasure after Trump announces 15 - year ban on Chinese car sales – Ghanamma . com",
+    "horodatage_utc": "2027-01-01T18:15:00+00:00",
+    "source_nom": "GDELT/ghanamma.com",
+    "url_source": "https://www.ghanamma.com/2027/01/01/beijing-vows-countermeasures-after-trump-announces-15-year-ban-on-chinese-car-sales-4/",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Élections et politique intérieure"
+    ],
+    "portee": "contexte",
+    "nouveaute": true
+  },
+  {
+    "id": "28a76b7f0a23781b",
+    "categorie": "geopolitique",
+    "titre_affiche": "Gold and Silver Enter 2027 on Uneven Note ; MCX Sees Fresh Buying Interest – The Indian Awaaz",
+    "horodatage_utc": "2027-01-01T17:30:00+00:00",
+    "source_nom": "GDELT/theindianawaaz.com",
+    "url_source": "https://theindianawaaz.com/gold-and-silver-enter-2027-on-uneven-note-mcx-sees-fresh-buying-interest/",
+    "a_une_analyse_interne": false,
+    "analyse_interne": null,
+    "tickers_ou_themes_lies": [
+      "Or et métaux précieux"
+    ],
+    "portee": "actif_direct",
     "nouveaute": true
   },
   {
@@ -763,1068 +1842,6 @@
       "Sanctions"
     ],
     "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "2aba53fcac92e674",
-    "categorie": "geopolitique",
-    "titre_affiche": "Advanced Micro Devices vs . Taiwan Semiconductor Manufacturing : Which Stock Is a Better Buy for 2027 ?",
-    "horodatage_utc": "2026-12-31T14:15:00+00:00",
-    "source_nom": "GDELT/fool.com",
-    "url_source": "https://www.fool.com/coverage/better-buy/2026/12/31/advanced-micro-devices-vs-taiwan-semiconductor-manufacturing-which-stock-is-a-better-buy-for-2027/?source=iedfolrf0000001",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Semi-conducteurs et IA (contrôles à l'export)"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "437512b3dbdabc03",
-    "categorie": "geopolitique",
-    "titre_affiche": "Report : China Intensified Preparations for Taiwan Invasion",
-    "horodatage_utc": "2026-12-31T14:00:00+00:00",
-    "source_nom": "GDELT/wmal.com",
-    "url_source": "https://www.wmal.com/2026/12/31/report-china-intensified-preparations-for-taiwan-invasion/",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Conflits et sécurité"
-    ],
-    "portee": "contexte",
-    "nouveaute": true
-  },
-  {
-    "id": "407c5b31081e5e7e",
-    "categorie": "geopolitique",
-    "titre_affiche": "Iran warns it is locked and loaded and ready for war as it claimed Trump is preparing to resume military action",
-    "horodatage_utc": "2026-12-31T14:00:00+00:00",
-    "source_nom": "GDELT/dailymail.com",
-    "url_source": "https://www.dailymail.com/news/article-16404009/Iran-warns-locked-loaded-ready-war-claimed-Trump-preparing-resume-military-action.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Iran - États-Unis"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "6f38f5204b4c34fa",
-    "categorie": "geopolitique",
-    "titre_affiche": "M 6.0 - 144 km S of Boyolangu, Indonesia",
-    "horodatage_utc": "2026-12-31T13:39:12+00:00",
-    "source_nom": "USGS - seismes 4.5 et plus",
-    "url_source": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9hv",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Matières premières (précieux, cuivre, pétrole)"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "16748ea2567496de",
-    "categorie": "geopolitique",
-    "titre_affiche": "Missing the cut: how Wall Street’s bid to revive LIV Golf unravelled",
-    "horodatage_utc": "2026-12-31T11:00:07+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/e127fbc7-1ce8-4d12-86cf-592f4e77b16e?syn-25a6b1a6=1",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Actions et technologie"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "6db955f57ed716ed",
-    "categorie": "geopolitique",
-    "titre_affiche": "Oil top gainer among commodities in 2026 , precious metals take a beating",
-    "horodatage_utc": "2026-12-31T08:00:00+00:00",
-    "source_nom": "GDELT/thehindubusinessline.com",
-    "url_source": "https://www.thehindubusinessline.com/markets/commodities/oil-top-gainer-among-commodities-in-2026-precious-metals-take-a-beating/article71875351.ece",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par GDELT/thehindubusinessline.com. Elle se rattache à : Matières premières (précieux, cuivre, pétrole). Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Matières premières (précieux, cuivre, pétrole)"
-    ],
-    "portee": "actif_direct",
-    "nouveaute": true
-  },
-  {
-    "id": "acb3d691fa486210",
-    "categorie": "geopolitique",
-    "titre_affiche": "CIA bombshell undercuts Trump : Cuba drones could not even strike the US",
-    "horodatage_utc": "2026-12-31T08:00:00+00:00",
-    "source_nom": "GDELT/bankingnews.gr",
-    "url_source": "https://www.bankingnews.gr/diethni/articles/920134/cia-bombshell-undercuts-trump-cubas-drones-could-not-even-strike-the-us-no-direct-threat",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par GDELT/bankingnews.gr. Elle se rattache à : Conflits et sécurité, Élections et politique intérieure. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Conflits et sécurité",
-      "Élections et politique intérieure"
-    ],
-    "portee": "contexte",
-    "nouveaute": true
-  },
-  {
-    "id": "a92c30890ed4af76",
-    "categorie": "geopolitique",
-    "titre_affiche": "Bericht : Trump erwägt neue Angriffe gegen Iran",
-    "horodatage_utc": "2026-12-31T08:00:00+00:00",
-    "source_nom": "GDELT/finanznachrichten.de",
-    "url_source": "https://www.finanznachrichten.de/nachrichten-2026-12/70495186-bericht-trump-erwaegt-neue-angriffe-gegen-iran-003.htm",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par GDELT/finanznachrichten.de. Elle se rattache à : Iran - États-Unis. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Iran - États-Unis"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "ae3252d55b88469f",
-    "categorie": "geopolitique",
-    "titre_affiche": "Estonia avertizează că Rusia modernizează piste de decolare și aterizare la mai puțin de 200 de kilometri de granița sa",
-    "horodatage_utc": "2026-12-31T07:45:00+00:00",
-    "source_nom": "GDELT/rador.ro",
-    "url_source": "https://www.rador.ro/2026/12/31/estonia-avertizeaza-ca-rusia-modernizeaza-piste-de-decolare-si-aterizare-la-mai-putin-de-200-de-kilometri-de-granita-sa/",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par GDELT/rador.ro. Elle se rattache à : Élections et politique intérieure. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Élections et politique intérieure"
-    ],
-    "portee": "contexte",
-    "nouveaute": true
-  },
-  {
-    "id": "b0a6b9cc85f84de3",
-    "categorie": "geopolitique",
-    "titre_affiche": "Kim Jong Un condena ataque a Cuba pero defiende relación con Trump – EntornoInteligente . com",
-    "horodatage_utc": "2026-12-31T07:45:00+00:00",
-    "source_nom": "GDELT/entornointeligente.com",
-    "url_source": "https://www.entornointeligente.com/kim-jong-un-condena-ataque-a-cuba-pero-defiende-relacion-con-trump-2/",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par GDELT/entornointeligente.com. Elle se rattache à : Élections et politique intérieure. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Élections et politique intérieure"
-    ],
-    "portee": "contexte",
-    "nouveaute": true
-  },
-  {
-    "id": "a9da32b0e9ae8e18",
-    "categorie": "geopolitique",
-    "titre_affiche": "Opinion : AI chips scandal is worse than Watergate | News , Sports , Jobs - Lawrence Journal - World : news , information , headlines and events in Lawrence , Kansas",
-    "horodatage_utc": "2026-12-31T07:45:00+00:00",
-    "source_nom": "GDELT/ljworld.com",
-    "url_source": "https://www2.ljworld.com/opinion/national-columns/2026/dec/30/opinion-ai-chips-scandal-is-worse-than-watergate/",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par GDELT/ljworld.com. Elle se rattache à : Semi-conducteurs et IA (contrôles à l'export). Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Semi-conducteurs et IA (contrôles à l'export)"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "550677093bd8a2b0",
-    "categorie": "geopolitique",
-    "titre_affiche": "Przegląd wydarzeń z nocy : Kuba zaprzecza negocjacjom z united states , Trump myśli o ataku na Iran",
-    "horodatage_utc": "2026-12-31T07:30:00+00:00",
-    "source_nom": "GDELT/rp.pl",
-    "url_source": "https://www.rp.pl/przeglad-wydarzen-z-nocy/art45703001-wegierski-minister-mowi-o-wejsciu-do-strefy-euro-kuba-nie-rozmawiamy-z-usa",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par GDELT/rp.pl. Elle se rattache à : Iran - États-Unis. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Iran - États-Unis"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "8611cdeb20db60b6",
-    "categorie": "geopolitique",
-    "titre_affiche": "The Media Line : Trump Convenes High - Level Iran Meeting as Israel Prepares for Possible Renewed Fighting",
-    "horodatage_utc": "2026-12-31T07:30:00+00:00",
-    "source_nom": "GDELT/taylorvilledailynews.com",
-    "url_source": "https://www.taylorvilledailynews.com/the-media-line-trump-convenes-high-level-iran-meeting-as-israel-prepares-for-possible-renewed-fighting/",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Israël - Gaza",
-      "Iran - États-Unis"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "ad9b41aab371d0a8",
-    "categorie": "geopolitique",
-    "titre_affiche": "Azeri Light drops to $91 . 95 per barrel at Italy Augusta port",
-    "horodatage_utc": "2026-12-31T07:30:00+00:00",
-    "source_nom": "GDELT/trend.az",
-    "url_source": "https://www.trend.az/azerbaijan/4263175.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Pétrole et énergie"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "5cc796eb1294fcfa",
-    "categorie": "geopolitique",
-    "titre_affiche": "US / Israel - Iran War : Key Updates UAE Residents Must Know Amid Gulf Tensions",
-    "horodatage_utc": "2026-12-31T07:30:00+00:00",
-    "source_nom": "GDELT/gulfnews.com",
-    "url_source": "https://gulfnews.com/uae/usisrael-iran-war-what-uae-residents-need-to-know-today-dec-31-2026-1.500801256",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Israël - Gaza",
-      "Iran - États-Unis"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "e4ce400410c976c5",
-    "categorie": "geopolitique",
-    "titre_affiche": "Donald Trump weighs renewed military action against Iran amid White House divisions",
-    "horodatage_utc": "2026-12-31T07:30:00+00:00",
-    "source_nom": "GDELT/jpost.com",
-    "url_source": "https://www.jpost.com/international/article-919889",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Iran - États-Unis"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "32cde5545fcf7b7f",
-    "categorie": "geopolitique",
-    "titre_affiche": "Iran Says Seven Tankers Caught Fire After Hitting Naval Mines in Hormuz",
-    "horodatage_utc": "2026-12-31T07:30:00+00:00",
-    "source_nom": "GDELT/english.aawsat.com",
-    "url_source": "https://english.aawsat.com/world/5358737-iran-says-seven-tankers-caught-fire-after-hitting-naval-mines-hormuz",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Iran - États-Unis"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "75f2c5ce8a75f557",
-    "categorie": "geopolitique",
-    "titre_affiche": "Trump weighs new military strikes against Iran",
-    "horodatage_utc": "2026-12-31T07:30:00+00:00",
-    "source_nom": "GDELT/samaa.tv",
-    "url_source": "https://www.samaa.tv/2087363143-trump-weighs-resuming-major-military-strikes-against-iran",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Iran - États-Unis",
-      "Conflits majeurs"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "4377a4c63477c4ba",
-    "categorie": "geopolitique",
-    "titre_affiche": "Middle East war : Trump weighs new Iran strikes ; blast heard in Riyadh after aerial threat alert",
-    "horodatage_utc": "2026-12-31T07:30:00+00:00",
-    "source_nom": "GDELT/gulfnews.com",
-    "url_source": "https://gulfnews.com/world/mena/middle-east-war-trump-weighs-new-iran-strikes-blast-heard-in-riyadh-after-aerial-threat-alert-1.500801180",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Iran - États-Unis",
-      "Moyen-Orient (région)"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "39c9ca4069b01f83",
-    "categorie": "geopolitique",
-    "titre_affiche": "Rusia trimite încă 4 . 000 de soldați în Kaliningrad , la graniţele NATO . Putin trebuie să arate oligarhilor că exercită un control",
-    "horodatage_utc": "2026-12-31T07:30:00+00:00",
-    "source_nom": "GDELT/antena3.ro",
-    "url_source": "https://www.antena3.ro/externe/planul-lui-putin-in-apropierea-granitelor-nato-4-000-de-soldati-in-plus-in-kaliningrad-avertismentul-lansat-de-un-oficial-al-aliantei-816595.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Conflits et sécurité",
-      "Élections et politique intérieure"
-    ],
-    "portee": "contexte",
-    "nouveaute": true
-  },
-  {
-    "id": "02639acff57c4bae",
-    "categorie": "geopolitique",
-    "titre_affiche": "Guterres bows out after a decade , as United Nations enters 2027 in crisis",
-    "horodatage_utc": "2026-12-31T07:30:00+00:00",
-    "source_nom": "GDELT/aol.co.uk",
-    "url_source": "https://www.aol.co.uk/articles/guterres-bows-decade-united-nations-070524000.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Sanctions, accords et diplomatie"
-    ],
-    "portee": "contexte",
-    "nouveaute": true
-  },
-  {
-    "id": "27a060031238b675",
-    "categorie": "geopolitique",
-    "titre_affiche": "M 6.0 - 50 km WNW of San Antonio de los Cobres, Argentina",
-    "horodatage_utc": "2026-12-31T07:26:52+00:00",
-    "source_nom": "USGS - seismes 4.5 et plus",
-    "url_source": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9d2",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Matières premières (précieux, cuivre, pétrole)"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "5c7c13464edddd82",
-    "categorie": "geopolitique",
-    "titre_affiche": "Arab News | Oil prices up nearly 4 % following report that US is weighing new Iran strikes",
-    "horodatage_utc": "2026-12-31T07:15:00+00:00",
-    "source_nom": "GDELT/arabnews.com",
-    "url_source": "https://www.arabnews.com/business/oil-prices-up-nearly-4-following-report-that-us-is-weighing-new-iran-strikes-3018372",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Iran - États-Unis"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "ac790341d7abfe3e",
-    "categorie": "geopolitique",
-    "titre_affiche": "Oil Supply Likely To Outpace Demand In 2027 After Turbulent Year Marked By Iran Conflict | Peak Oil News and Message Boards",
-    "horodatage_utc": "2026-12-31T07:15:00+00:00",
-    "source_nom": "GDELT/peakoil.com",
-    "url_source": "https://peakoil.com/business/oil-supply-likely-to-outpace-demand-in-2027-after-turbulent-year-marked-by-iran-conflict",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Iran - États-Unis",
-      "Tensions énergétiques"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "110e3e97356748cf",
-    "categorie": "geopolitique",
-    "titre_affiche": "India gas demand may recover gradually as Qatar supplies return , LNG prices ease : Report",
-    "horodatage_utc": "2026-12-31T07:15:00+00:00",
-    "source_nom": "GDELT/bignewsnetwork.com",
-    "url_source": "http://www.bignewsnetwork.com/news/279535006/india-gas-demand-may-recover-gradually-as-qatar-supplies-return-lng-prices-ease-report",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Pétrole et énergie"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "f6adb07171778811",
-    "categorie": "geopolitique",
-    "titre_affiche": "Arab News | Iran : Fire breaks out in 7 tankers after colliding with naval mines in the Strait of Hormuz",
-    "horodatage_utc": "2026-12-31T07:15:00+00:00",
-    "source_nom": "GDELT/arabnews.com",
-    "url_source": "https://www.arabnews.com/middle-east/iran-says-seven-tankers-caught-fire-after-hitting-naval-mines-in-hormuz-3018371",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Iran - États-Unis",
-      "Tensions énergétiques"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "27d3c2459b5ad2cc",
-    "categorie": "geopolitique",
-    "titre_affiche": "Trump holds security talks on fresh Iran strikes",
-    "horodatage_utc": "2026-12-31T07:15:00+00:00",
-    "source_nom": "GDELT/morungexpress.com",
-    "url_source": "https://www.morungexpress.com/trump-holds-security-talks-on-fresh-iran-strikes",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Iran - États-Unis"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "fbbdbc4053ea8e94",
-    "categorie": "geopolitique",
-    "titre_affiche": "Brent petrolün varili 87 , 68 dolardan işlem görüyor",
-    "horodatage_utc": "2026-12-31T07:15:00+00:00",
-    "source_nom": "GDELT/ekonomi.haber7.com",
-    "url_source": "https://ekonomi.haber7.com/ekonomi/haber/3689381-brent-petrolun-varili-8768-dolardan-islem-goruyor",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Pétrole et énergie"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "1eb744fd2bf9cc88",
-    "categorie": "geopolitique",
-    "titre_affiche": "Baystreet . ca - $320 Billion LNG Investment Boom Revives Oversupply Fears",
-    "horodatage_utc": "2026-12-31T07:15:00+00:00",
-    "source_nom": "GDELT/baystreet.ca",
-    "url_source": "https://baystreet.ca/articles/commodities/126398/320-Billion-LNG-Investment-Boom-Revives-Oversupply-Fears",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Pétrole et énergie"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "3f72a8f15a93f897",
-    "categorie": "geopolitique",
-    "titre_affiche": "Trump mulling fresh military strikes against Iran : reports",
-    "horodatage_utc": "2026-12-31T07:15:00+00:00",
-    "source_nom": "GDELT/geo.tv",
-    "url_source": "https://www.geo.tv/latest/697134-trump-mulling-fresh-military-strikes-against-iran-reports",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Iran - États-Unis",
-      "Conflits majeurs"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "ab802f9a5b91158c",
-    "categorie": "geopolitique",
-    "titre_affiche": "Urgent : Iran says 7 tankers caught fire after hitting naval mines in Strait of Hormuz",
-    "horodatage_utc": "2026-12-31T07:15:00+00:00",
-    "source_nom": "GDELT/bignewsnetwork.com",
-    "url_source": "http://www.bignewsnetwork.com/news/279535022/urgent-iran-says-7-tankers-caught-fire-after-hitting-naval-mines-in-strait-of-hormuz",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Iran - États-Unis",
-      "Tensions énergétiques"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "6fd4dda41089b153",
-    "categorie": "geopolitique",
-    "titre_affiche": "Outgunned and under fire , Cuba banks on popular resistance",
-    "horodatage_utc": "2026-12-31T07:15:00+00:00",
-    "source_nom": "GDELT/koreaherald.com",
-    "url_source": "https://www.koreaherald.com/article/10985502",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Banques, crédit et appétit pour le risque"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "782938dd586c0aa6",
-    "categorie": "geopolitique",
-    "titre_affiche": "Si Ťin - pching chce pokračovať v úzkej spolupráci s Putinom . Čína a Rusko hlásia rekordný vzájomný obchod",
-    "horodatage_utc": "2026-12-31T07:15:00+00:00",
-    "source_nom": "GDELT/hnonline.sk",
-    "url_source": "https://hnonline.sk/svet/96321013-si-tin-pching-chce-pokracovat-v-uzkej-spolupraci-s-putinom-cina-a-rusko-hlasia-rekordny-vzajomny-obchod",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Élections et politique intérieure"
-    ],
-    "portee": "contexte",
-    "nouveaute": true
-  },
-  {
-    "id": "2516056881b6a079",
-    "categorie": "geopolitique",
-    "titre_affiche": "Beijing Signals Measured First Move as U . S . Chip Curbs Take Effect – Thailand Business News",
-    "horodatage_utc": "2026-12-31T07:15:00+00:00",
-    "source_nom": "GDELT/thailand-business-news.com",
-    "url_source": "https://www.thailand-business-news.com/china/348611-beijing-signals-measured-first-move-as-u-s-chip-curbs-take-effect",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Semi-conducteurs et IA (contrôles à l'export)"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "c4cd4e6507b80046",
-    "categorie": "geopolitique",
-    "titre_affiche": "Hormuz , Ukraine and India demand put $100 oil back on the table",
-    "horodatage_utc": "2026-12-31T07:00:00+00:00",
-    "source_nom": "GDELT/azernews.az",
-    "url_source": "https://www.azernews.az/analysis/270172.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Russie - Ukraine"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "f93cffbe84bf1b0d",
-    "categorie": "geopolitique",
-    "titre_affiche": "Oil braces for 2027 surplus as year ends on fresh Iran threats",
-    "horodatage_utc": "2026-12-31T07:00:00+00:00",
-    "source_nom": "GDELT/freemalaysiatoday.com",
-    "url_source": "https://www.freemalaysiatoday.com/category/business/2026/12/31/oil-braces-for-2027-surplus-as-year-ends-on-fresh-iran-threats",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Iran - États-Unis"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "1e19b6233be497a7",
-    "categorie": "geopolitique",
-    "titre_affiche": "World bids farewell to year of war , AI fears and climate devastation",
-    "horodatage_utc": "2026-12-31T07:00:00+00:00",
-    "source_nom": "GDELT/philstar.com",
-    "url_source": "https://www.philstar.com/world/2026/12/31/2580200/world-bids-farewell-year-war-ai-fears-and-climate-devastation",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Conflits et sécurité"
-    ],
-    "portee": "contexte",
-    "nouveaute": true
-  },
-  {
-    "id": "8024e74eff4250e0",
-    "categorie": "geopolitique",
-    "titre_affiche": "Dow Jones Top Energy Headlines at 12 AM ET : Oil Prices Fall as U . S . Inventory Build Outweighs Risks in the Middle East | Trump ...",
-    "horodatage_utc": "2026-12-31T07:00:00+00:00",
-    "source_nom": "GDELT/morningstar.com",
-    "url_source": "https://www.morningstar.com/news/dow-jones/2026123118/dow-jones-top-energy-headlines-at-12-am-et-oil-prices-fall-as-us-inventory-build-outweighs-risks-in-the-middle-east-trump",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Moyen-Orient (région)"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "2406e558856a466d",
-    "categorie": "geopolitique",
-    "titre_affiche": "NVIDIA $4 . 5B Batam Data Center Starts Amid US Curbs",
-    "horodatage_utc": "2026-12-31T07:00:00+00:00",
-    "source_nom": "GDELT/indonesia-investments.com",
-    "url_source": "https://www.indonesia-investments.com/news/todays-headlines/nvidia-s-4.5-billion-batam-data-center-enters-construction-amid-us-export-curbs/item10084",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Actions et technologie"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "c9be0bd374fab510",
-    "categorie": "geopolitique",
-    "titre_affiche": "Tech Rally Lifts Emerging - Market Stocks as Chip Concerns Ease",
-    "horodatage_utc": "2026-12-31T06:30:00+00:00",
-    "source_nom": "GDELT/livemint.com",
-    "url_source": "https://www.livemint.com/market/tech-rally-lifts-emerging-market-stocks-as-chip-concerns-ease-11798696145354.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Semi-conducteurs et IA (contrôles à l'export)"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "83dfd740677ba359",
-    "categorie": "geopolitique",
-    "titre_affiche": "China rehearsed keeping U . S . forces out of a Taiwan conflict , Pentagon says",
-    "horodatage_utc": "2026-12-31T06:30:00+00:00",
-    "source_nom": "GDELT/cnbc.com",
-    "url_source": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Conflits et sécurité"
-    ],
-    "portee": "contexte",
-    "nouveaute": true
-  },
-  {
-    "id": "8b2c175375a502e7",
-    "categorie": "geopolitique",
-    "titre_affiche": "Oil rises on fears of fresh Iran attack",
-    "horodatage_utc": "2026-12-31T06:06:35+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Iran - États-Unis",
-      "Conflits majeurs"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "abd7715fd450cc56",
-    "categorie": "geopolitique",
-    "titre_affiche": "Chinese engines are powering new wave of Russian drones , experts say",
-    "horodatage_utc": "2026-12-31T06:00:00+00:00",
-    "source_nom": "GDELT/aol.co.uk",
-    "url_source": "https://www.aol.co.uk/articles/chinese-engines-powering-wave-russian-050043000.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Russie - Ukraine"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "632ed64a923e2c07",
-    "categorie": "geopolitique",
-    "titre_affiche": "Semiconductor Equipment : China Chip Industry Depends on Foreign Equipment as New US Export Curbs Loom , ETTelecom",
-    "horodatage_utc": "2026-12-31T05:30:00+00:00",
-    "source_nom": "GDELT/telecom.economictimes.indiatimes.com",
-    "url_source": "https://telecom.economictimes.indiatimes.com/news/devices/china-reliant-on-foreign-chipmaking-gear-as-us-curbs-loom/137186216",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Semi-conducteurs et IA (contrôles à l'export)"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "612dea033dd2fe84",
-    "categorie": "geopolitique",
-    "titre_affiche": "‘Beaten and exhausted’: hedge funds suffer in AI rout",
-    "horodatage_utc": "2026-12-31T05:00:27+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/90747535-c5b4-4a80-871f-792f4df55066?syn-25a6b1a6=1",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Banques, crédit et appétit pour le risque"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "8f26c6c84aa5703e",
-    "categorie": "geopolitique",
-    "titre_affiche": "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
-    "horodatage_utc": "2026-12-31T03:26:20+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Crypto-actifs"
-    ],
-    "portee": "actif_direct",
-    "nouveaute": false
-  },
-  {
-    "id": "e6efb6e676cc7d7e",
-    "categorie": "geopolitique",
-    "titre_affiche": "Asian stocks track Wall Street lower as rollercoaster year ends",
-    "horodatage_utc": "2026-12-31T03:00:00+00:00",
-    "source_nom": "GDELT/freemalaysiatoday.com",
-    "url_source": "https://www.freemalaysiatoday.com/category/business/2026/12/31/asian-stocks-track-wall-street-lower-as-rollercoaster-year-ends",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Actions et technologie"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "6312c5d5ba7888f0",
-    "categorie": "geopolitique",
-    "titre_affiche": "China set to start with measured retaliation to US chip move",
-    "horodatage_utc": "2026-12-31T03:00:00+00:00",
-    "source_nom": "GDELT/moneycontrol.com",
-    "url_source": "https://www.moneycontrol.com/world/china-set-to-start-with-measured-retaliation-to-us-chip-move-article-14114154.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Semi-conducteurs et IA (contrôles à l'export)"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "9ec14e2119bd4026",
-    "categorie": "geopolitique",
-    "titre_affiche": "Sen . Bank Tyler Law Signed by President Trump",
-    "horodatage_utc": "2026-12-31T03:00:00+00:00",
-    "source_nom": "GDELT/wibc.com",
-    "url_source": "https://wibc.com/906821/sen-banks-tylers-law-signed-by-president-trump/",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Banques, crédit et appétit pour le risque",
-      "Élections et politique intérieure"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "2b5f2dbfaf52eaea",
-    "categorie": "geopolitique",
-    "titre_affiche": "India 108 - Qubit Quantum Computer Accepted , Rigetti Says , but Unit Fidelity Goes Unreported",
-    "horodatage_utc": "2026-12-31T02:00:00+00:00",
-    "source_nom": "GDELT/techtimes.com",
-    "url_source": "https://www.techtimes.com/articles/333132/20261229/indias-108-qubit-quantum-computer-accepted-rigetti-says-units-fidelity-goes-unreported.htm",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Informatique quantique"
-    ],
-    "portee": "actif_direct",
-    "nouveaute": true
-  },
-  {
-    "id": "a0558019a148a6c2",
-    "categorie": "geopolitique",
-    "titre_affiche": "Google Expects 2027 TPU Output to Match Nvidia ; Rubin Chip Lists Nearly Triple Training Peak",
-    "horodatage_utc": "2026-12-31T02:00:00+00:00",
-    "source_nom": "GDELT/techtimes.com",
-    "url_source": "https://www.techtimes.com/articles/333174/20261230/google-expects-2027-tpu-output-match-nvidia-rubin-chip-lists-nearly-triple-training-peak.htm",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Semi-conducteurs et IA (contrôles à l'export)"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "fafb149d52f6d051",
-    "categorie": "geopolitique",
-    "titre_affiche": "Inside India newsletter: Gold’s worst drop since 2013 puts India’s booming loan industry at risk",
-    "horodatage_utc": "2026-12-31T00:24:13+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/12/31/india-gold-loan-bain-blackstone.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Or et métaux précieux"
-    ],
-    "portee": "actif_direct",
-    "nouveaute": false
-  },
-  {
-    "id": "28a4a7a421a0452e",
-    "categorie": "geopolitique",
-    "titre_affiche": "Rogue agents , data centers , Nvidia : 3 AI stories from 2026",
-    "horodatage_utc": "2026-12-31T00:00:00+00:00",
-    "source_nom": "GDELT/wpbf.com",
-    "url_source": "https://www.wpbf.com/article/rogue-agents-data-centers-the-huang-affair-3-themes-that-defined-ai-in-2026/74818755",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Actions et technologie"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "42448295bdfaf859",
-    "categorie": "geopolitique",
-    "titre_affiche": "The fight for Ukraine runs through Congress",
-    "horodatage_utc": "2026-12-31T00:00:00+00:00",
-    "source_nom": "GDELT/thedailyworld.com",
-    "url_source": "https://www.thedailyworld.com/2026/12/30/the-fight-for-ukraine-runs-through-congress/",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Russie - Ukraine"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "4c17cfc83394014f",
-    "categorie": "geopolitique",
-    "titre_affiche": "Manifest Larceny : Trump and Co . Make a Grab for Cuba",
-    "horodatage_utc": "2026-12-30T23:00:00+00:00",
-    "source_nom": "GDELT/washingtonspectator.org",
-    "url_source": "https://washingtonspectator.org/manifest-larceny-trump-and-co-make-a-grab-for-cuba/",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Élections et politique intérieure"
-    ],
-    "portee": "contexte",
-    "nouveaute": true
-  },
-  {
-    "id": "44fb9628b50c308a",
-    "categorie": "geopolitique",
-    "titre_affiche": "Can Sanctions on Israel Stop Illegal West Bank Settlements ?",
-    "horodatage_utc": "2026-12-30T23:00:00+00:00",
-    "source_nom": "GDELT/theintercept.com",
-    "url_source": "https://theintercept.com/2026/12/29/israel-palestine-west-bank-settlements-sanctions/",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Israël - Gaza"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "4f24bed452d44fa3",
-    "categorie": "geopolitique",
-    "titre_affiche": "US strands Iranian officials in Thailand , Istanbul after they escaped for vacation",
-    "horodatage_utc": "2026-12-30T22:30:00+00:00",
-    "source_nom": "GDELT/nypost.com",
-    "url_source": "https://nypost.com/2026/12/30/us-news/us-strands-iranian-officials-in-thailand-istanbul-after-they-escaped-for-vacation/",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Iran - États-Unis"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "a0d7f51954dc52c8",
-    "categorie": "geopolitique",
-    "titre_affiche": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
-    "horodatage_utc": "2026-12-30T22:21:39+00:00",
-    "source_nom": "CNBC Technology",
-    "url_source": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Élections et politique intérieure"
-    ],
-    "portee": "contexte",
-    "nouveaute": false
-  },
-  {
-    "id": "cda4abee2f3c4ef2",
-    "categorie": "geopolitique",
-    "titre_affiche": "A new law will bar advanced AI chip sales to China starting Jan . 1 . Here what to know .",
-    "horodatage_utc": "2026-12-30T22:15:00+00:00",
-    "source_nom": "GDELT/cbsnews.com",
-    "url_source": "https://www.cbsnews.com/news/export-controls-modernization-act-ai-chips-china/",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Semi-conducteurs et IA (contrôles à l'export)"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "f386af5fbb25ae5f",
-    "categorie": "geopolitique",
-    "titre_affiche": "US strands Iranian officials in Thialand , Istanbul after they escaped for vacation",
-    "horodatage_utc": "2026-12-30T22:00:00+00:00",
-    "source_nom": "GDELT/nypost.com",
-    "url_source": "https://nypost.com/2026/12/30/us-news/us-strands-iranian-officials-in-thialand-istanbul-after-they-escaped-for-vacation/",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Iran - États-Unis"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "7c17f014e4437b65",
-    "categorie": "geopolitique",
-    "titre_affiche": "China - backed car plant could expose Vietnam to U . S . and EU trade restrictions",
-    "horodatage_utc": "2026-12-30T21:45:00+00:00",
-    "source_nom": "GDELT/rfa.org",
-    "url_source": "https://www.rfa.org/english/vietnam/2026/12/30/vietnam-china-automotive-plant/",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Commerce international (droits de douane)"
-    ],
-    "portee": "influence",
-    "nouveaute": false
-  },
-  {
-    "id": "c0ff2ab8166ec8de",
-    "categorie": "geopolitique",
-    "titre_affiche": "US stocks slip after Fed minutes hint at further rate rises",
-    "horodatage_utc": "2026-12-30T21:14:13+00:00",
-    "source_nom": "Financial Times",
-    "url_source": "https://www.ft.com/content/f68a9c97-3391-4b6b-9108-01383187b6bf?syn-25a6b1a6=1",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Financial Times. Elle se rattache à : Politique monétaire (Fed, BCE). Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Politique monétaire (Fed, BCE)"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "d765f062ab18676b",
-    "categorie": "geopolitique",
-    "titre_affiche": "NC gas tax goes up Friday",
-    "horodatage_utc": "2026-12-30T20:15:00+00:00",
-    "source_nom": "GDELT/thetimesnews.com",
-    "url_source": "https://www.thetimesnews.com/nc-gas-tax-goes-up-friday/article_8ad577dd-8733-5eb5-9de5-69da02ed5818.html",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par GDELT/thetimesnews.com. Elle se rattache à : Pétrole et énergie. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Pétrole et énergie"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "2d203b9caf78f5af",
-    "categorie": "geopolitique",
-    "titre_affiche": "BODIES RETURNED : Israel Hands Over Remains Of Six Terrorists Killed In Foiled Infiltration Attempt Along Syrian Border",
-    "horodatage_utc": "2026-12-30T20:15:00+00:00",
-    "source_nom": "GDELT/theyeshivaworld.com",
-    "url_source": "https://www.theyeshivaworld.com/news/israel-news/2643163/bodies-returned-israel-hands-over-remains-of-six-terrorists-killed-in-foiled-infiltration-attempt-along-syrian-border.html",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par GDELT/theyeshivaworld.com. Elle se rattache à : Israël - Gaza. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Israël - Gaza"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "8dba11876cb61b24",
-    "categorie": "geopolitique",
-    "titre_affiche": "Ukraine and Russia swap hundreds of prisoners before brief ceasefire begins",
-    "horodatage_utc": "2026-12-30T20:15:00+00:00",
-    "source_nom": "GDELT/wiltshiretimes.co.uk",
-    "url_source": "https://www.wiltshiretimes.co.uk/news/national/26856121.ukraine-russia-swap-hundreds-prisoners-brief-ceasefire-begins/",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par GDELT/wiltshiretimes.co.uk. Elle se rattache à : Russie - Ukraine. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Russie - Ukraine"
-    ],
-    "portee": "influence",
-    "nouveaute": true
-  },
-  {
-    "id": "2f656c220a6acf5e",
-    "categorie": "geopolitique",
-    "titre_affiche": "Airstrikes reported across Yemen and Saudi Arabia , and other Mideast news",
-    "horodatage_utc": "2026-12-30T20:15:00+00:00",
-    "source_nom": "GDELT/hngnews.com",
-    "url_source": "http://www.hngnews.com/nation_world/airstrikes-reported-across-yemen-and-saudi-arabia-and-other-mideast-news/article_0bcd8bb2-333f-516e-9474-b633ad7f47fa.html",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par GDELT/hngnews.com. Elle se rattache à : Conflits et sécurité. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Conflits et sécurité"
-    ],
-    "portee": "contexte",
-    "nouveaute": true
-  },
-  {
-    "id": "daa85f53e8622cb0",
-    "categorie": "geopolitique",
-    "titre_affiche": "En el Escudo de las Américas , Rubio guarda silencio sobre sus contactos con Cuba y Trump eleva las amenazas al régimen",
-    "horodatage_utc": "2026-12-30T20:15:00+00:00",
-    "source_nom": "GDELT/telemundo.com",
-    "url_source": "https://www.telemundo.com/noticias/noticias-telemundo/internacional/en-el-escudo-de-las-americas-rubio-guarda-silencio-sobre-sus-contactos-rcna617089",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par GDELT/telemundo.com. Elle se rattache à : Élections et politique intérieure. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Élections et politique intérieure"
-    ],
-    "portee": "contexte",
-    "nouveaute": true
-  },
-  {
-    "id": "cca6bb897246ebab",
-    "categorie": "geopolitique",
-    "titre_affiche": "Dunedin rally to condemn US airstrikes on Cuba",
-    "horodatage_utc": "2026-12-30T20:15:00+00:00",
-    "source_nom": "GDELT/odt.co.nz",
-    "url_source": "https://www.odt.co.nz/news/dunedin/dunedin-rally-to-condemn-us-airstrikes-on-cuba-hiz8b5bk",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par GDELT/odt.co.nz. Elle se rattache à : Conflits et sécurité. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Conflits et sécurité"
-    ],
-    "portee": "contexte",
-    "nouveaute": true
-  },
-  {
-    "id": "ed5d036e33e68377",
-    "categorie": "geopolitique",
-    "titre_affiche": "Cuba vows never to kneel before US in wake of airstrike",
-    "horodatage_utc": "2026-12-30T20:15:00+00:00",
-    "source_nom": "GDELT/timesofmalta.com",
-    "url_source": "https://timesofmalta.com/article/cuba-vows-never-kneel-us-wake-airstrike.1139259",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par GDELT/timesofmalta.com. Elle se rattache à : Conflits et sécurité. Aucune mesure récente de l'intensité de ce sujet n'est disponible.",
-    "tickers_ou_themes_lies": [
-      "Conflits et sécurité"
-    ],
-    "portee": "contexte",
-    "nouveaute": true
-  },
-  {
-    "id": "7f82bd509e7e4682",
-    "categorie": "geopolitique",
-    "titre_affiche": "Portugal lembra compromisso com a paz de Guterres enquanto secretário - geral da ONU",
-    "horodatage_utc": "2026-12-30T20:00:00+00:00",
-    "source_nom": "GDELT/executivedigest.sapo.pt",
-    "url_source": "https://executivedigest.sapo.pt/portugal-lembra-compromisso-com-a-paz-de-guterres-enquanto-secretario-geral-da-onu/",
-    "a_une_analyse_interne": false,
-    "analyse_interne": null,
-    "tickers_ou_themes_lies": [
-      "Sanctions, accords et diplomatie"
-    ],
-    "portee": "contexte",
     "nouveaute": true
   }
 ]

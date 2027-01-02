@@ -1,5 +1,35 @@
 [
   {
+    "id": "a555aec995810055",
+    "categorie": "quantique",
+    "titre_affiche": "Prediction : A $1 , 000 Investment in IonQ Today Will Be Worth This Much by the End of 2027 ( In a Best - Case Scenario )",
+    "horodatage_utc": "2027-01-02T00:00:00+00:00",
+    "source_nom": "GDELT/fool.com",
+    "url_source": "https://www.fool.com/investing/2027/01/01/prediction-a-usd1-000-investment-in-ionq-today-will-be-worth-this-much-by-the-end-of-2027-in-a-best-case-scenario/?source=iedfolrf0000001",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par GDELT/fool.com. Elle mentionne : IONQ. Aucun mouvement de cours notable n'accompagne cette actualité parmi les valeurs suivies.",
+    "tickers_ou_themes_lies": [
+      "IONQ"
+    ],
+    "portee": "actif_direct",
+    "nouveaute": true
+  },
+  {
+    "id": "34c082afe36b68ed",
+    "categorie": "quantique",
+    "titre_affiche": "D - Wave Quantum ( NYSE : QBTS ) First Gate - Model Sale Reshapes Its Commercial Story Amid Sector Momentum",
+    "horodatage_utc": "2027-01-01T11:00:00+00:00",
+    "source_nom": "GDELT/foreignpolicyjournal.com",
+    "url_source": "https://www.foreignpolicyjournal.com/2027/01/01/d-wave-quantums-nyse-qbts-first-gate-model-sale-reshapes-its-commercial-story-amid-sector-momentum/",
+    "a_une_analyse_interne": true,
+    "analyse_interne": "Actualité relayée par GDELT/foreignpolicyjournal.com. Elle mentionne : QBTS. Aucun mouvement de cours notable n'accompagne cette actualité parmi les valeurs suivies.",
+    "tickers_ou_themes_lies": [
+      "QBTS"
+    ],
+    "portee": "actif_direct",
+    "nouveaute": true
+  },
+  {
     "id": "46461c8ceacf7e2e",
     "categorie": "quantique",
     "titre_affiche": "Artificial intelligence in 2026 : A year of shifting agency , authority , autonomy and authenticity",
@@ -1777,36 +1807,6 @@
     "analyse_interne": "Actualité relayée par Quantum Computing Report. Elle mentionne : IBM. Aucun mouvement de cours notable n'accompagne cette actualité parmi les valeurs suivies.",
     "tickers_ou_themes_lies": [
       "IBM"
-    ],
-    "portee": "actif_direct",
-    "nouveaute": true
-  },
-  {
-    "id": "319892b257c4095c",
-    "categorie": "quantique",
-    "titre_affiche": "Welinq Benchmarks Fault-Tolerant Distributed Lattice Surgery and 10× Faster GPU Error Sampling with NVIDIA CUDA-Q",
-    "horodatage_utc": "2026-12-03T00:05:18+00:00",
-    "source_nom": "Quantum Computing Report",
-    "url_source": "https://quantumcomputingreport.com/welinq-benchmarks-fault-tolerant-distributed-lattice-surgery-and-10x-faster-gpu-error-sampling-with-nvidia-cuda-q/",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Quantum Computing Report. Elle mentionne : Nvidia. Aucun mouvement de cours notable n'accompagne cette actualité parmi les valeurs suivies.",
-    "tickers_ou_themes_lies": [
-      "Nvidia"
-    ],
-    "portee": "actif_direct",
-    "nouveaute": true
-  },
-  {
-    "id": "9a28f11605818d16",
-    "categorie": "quantique",
-    "titre_affiche": "Quantinuum Demonstrates Real-Time GPU-Decoded Universal Fault-Tolerant Computation on 98-Qubit Helios Processor",
-    "horodatage_utc": "2026-12-02T17:27:51+00:00",
-    "source_nom": "Quantum Computing Report",
-    "url_source": "https://quantumcomputingreport.com/quantinuum-demonstrates-real-time-gpu-decoded-universal-fault-tolerant-computation-on-98-qubit-helios-processor/",
-    "a_une_analyse_interne": true,
-    "analyse_interne": "Actualité relayée par Quantum Computing Report. Elle mentionne : Quantinuum. Aucun mouvement de cours notable n'accompagne cette actualité parmi les valeurs suivies.",
-    "tickers_ou_themes_lies": [
-      "Quantinuum"
     ],
     "portee": "actif_direct",
     "nouveaute": true
